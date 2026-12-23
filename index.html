@@ -1,0 +1,1411 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>별을 못 보고 성도 아카데미에 입학했다 — 공식 소개 사이트</title>
+<meta name="description" content="성도 고원, 하루 스무 시간이 밤인 땅. 별을 못 본 신입생의 자리에서 스물세 개의 별과 스무 시간의 밤이 시작된다. 성도 아카데미 세계관·23인 캐릭터 상태창·경지 체계·확장편 DLC 2편(/무성지대 · /관측자) 소개.">
+<meta name="theme-color" content="#060918">
+<meta property="og:type" content="website">
+<meta property="og:title" content="별을 못 보고 성도 아카데미에 입학했다">
+<meta property="og:description" content="23인 캐릭터 · 성도 아카데미 세계관 · 경지 체계 · 확장편 DLC 2편 /무성지대 · /관측자">
+<meta property="og:image" content="https://pomf2.lain.la/f/1giv0w1g.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23060918'/%3E%3Cpath fill='%23ecd391' d='M32 8l3.4 17.6L53 29l-17.6 3.4L32 50l-3.4-17.6L11 29l17.6-3.4Z'/%3E%3Ccircle cx='32' cy='29' r='4.2' fill='%23fff3cc'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700;800&family=Noto+Sans+KR:wght@400;500;700;900&display=swap">
+<style>
+:root{
+  --bg:#060918; --bg2:#0b112c; --bg3:#131b46;
+  --panel:rgba(18,25,58,.74); --panel2:rgba(26,35,78,.72); --solid:#0c1230;
+  --line:rgba(236,211,145,.24); --line2:rgba(255,255,255,.11);
+  --gold:#ecd391; --gold2:#c9a867; --ink:#eef1ff; --muted:#a9b3d6; --dim:#7f8ab3;
+  --violet:#b9a2ff; --rose:#ff9cc0; --cyan:#8fe3ff; --green:#9be6c2; --red:#ff7e8f;
+  --radius:20px; --max:1140px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth; -webkit-text-size-adjust:100%}
+body{margin:0; background:var(--bg); color:var(--ink);
+  font-family:"Noto Sans KR", -apple-system, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+  line-height:1.65; font-size:16px; letter-spacing:-.01em; overflow-x:hidden; word-break:keep-all; overflow-wrap:break-word;}
+body.gate-open{overflow:hidden}
+body::before{content:""; position:fixed; inset:0; z-index:-2; pointer-events:none;
+  background:
+   radial-gradient(900px 620px at 12% -6%, rgba(116,96,255,.24), transparent 65%),
+   radial-gradient(820px 600px at 92% 6%, rgba(60,150,220,.17), transparent 62%),
+   radial-gradient(1000px 720px at 50% 106%, rgba(220,170,90,.10), transparent 60%),
+   linear-gradient(180deg,#060918 0%,#0a1028 46%,#060918 100%);}
+#stars{position:fixed; inset:0; z-index:-1; pointer-events:none; overflow:hidden}
+#stars i{position:absolute; border-radius:50%; background:#fff; opacity:.5; animation:tw 4.2s ease-in-out infinite}
+@keyframes tw{0%,100%{opacity:.12; transform:scale(.8)} 50%{opacity:.9; transform:scale(1.15)}}
+img{display:block; max-width:100%; height:auto}
+a{color:inherit}
+h1,h2,h3,h4{font-family:"Gowun Batang","Noto Sans KR",serif; line-height:1.3; margin:0; letter-spacing:-.02em}
+button{font-family:inherit}
+section{position:relative; padding:70px 20px 10px; scroll-margin-top:60px}
+#top{scroll-margin-top:64px}
+[id]{scroll-margin-top:86px}
+.wrap{max-width:var(--max); margin:0 auto}
+.divider{height:1px; max-width:var(--max); margin:48px auto 0; background:linear-gradient(90deg,transparent,rgba(236,211,145,.35),transparent)}
+.hide{display:none !important}
+@media (prefers-reduced-motion: reduce){*{animation:none !important; transition:none !important}}
+
+/* ================= GATE ================= */
+.gate{position:fixed; inset:0; z-index:400; display:flex; align-items:center; justify-content:center; padding:22px 18px; overflow:hidden;
+  background:radial-gradient(1100px 700px at 50% 10%, rgba(70,60,170,.5), transparent 65%), radial-gradient(900px 600px at 50% 100%, rgba(220,170,90,.16), transparent 60%), #040714;
+  transition:opacity .7s ease, visibility .7s ease}
+.gate::before{content:""; position:absolute; inset:0; opacity:.7; pointer-events:none;
+  background-image:radial-gradient(1.4px 1.4px at 12% 18%, #fff 60%, transparent 61%), radial-gradient(1.2px 1.2px at 78% 12%, #ffe9b0 60%, transparent 61%), radial-gradient(1.6px 1.6px at 36% 76%, #fff 60%, transparent 61%), radial-gradient(1.1px 1.1px at 88% 68%, #cfe4ff 60%, transparent 61%), radial-gradient(1.3px 1.3px at 56% 32%, #fff 60%, transparent 61%), radial-gradient(1.1px 1.1px at 22% 52%, #ffe9b0 60%, transparent 61%), radial-gradient(1.5px 1.5px at 66% 88%, #fff 60%, transparent 61%), radial-gradient(1.2px 1.2px at 94% 38%, #fff 60%, transparent 61%);
+  background-repeat:no-repeat}
+.gate.gone{opacity:0; visibility:hidden; pointer-events:none}
+.gate-inner{position:relative; width:100%; max-width:1040px; display:grid; grid-template-columns:1fr; gap:24px; align-items:center; transition:opacity .5s ease, transform .5s ease}
+.gate.letter .gate-inner{opacity:0; transform:scale(1.03); pointer-events:none; position:absolute}
+.gate-txt{text-align:center}
+.gate-kicker{display:inline-flex; align-items:center; gap:8px; font-size:11.5px; font-weight:800; letter-spacing:.24em; color:var(--gold); border:1px solid var(--line); border-radius:999px; padding:6px 14px; background:rgba(236,211,145,.07)}
+.gate-txt h1{font-size:clamp(38px,9vw,68px); font-weight:800; margin:16px 0 6px; background:linear-gradient(105deg,#fff 10%,#f6e1a6 45%,#c9b5ff 100%); -webkit-background-clip:text; background-clip:text; color:transparent}
+.gate-sub{color:var(--muted); font-size:15px; margin:6px 0 26px}
+.gate-sub b{color:var(--gold)}
+.gate-btn{font:inherit; font-size:16px; font-weight:900; color:#22183a; background:linear-gradient(135deg,#f5d794,#ffeab8 55%,#f0cd80); border:0; border-radius:16px; padding:15px 30px; cursor:pointer;
+  box-shadow:0 12px 44px rgba(236,211,145,.34), inset 0 1px 0 rgba(255,255,255,.6); transition:transform .16s ease, box-shadow .16s ease}
+.gate-btn:hover{transform:translateY(-2px); box-shadow:0 18px 54px rgba(236,211,145,.45)}
+.gate-btn:active{transform:translateY(0)}
+.gate-skip{display:block; margin:14px auto 0; background:none; border:0; color:var(--dim); font:inherit; font-size:12.5px; text-decoration:underline; cursor:pointer}
+.gate-skip:hover{color:var(--ink)}
+.gate-tip{position:absolute; left:0; right:0; bottom:14px; text-align:center; font-size:11.5px; color:var(--dim); letter-spacing:.04em}
+.gate-art{display:flex; justify-content:center}
+.gate-art img{width:min(100%,300px); height:auto; aspect-ratio:3/4; object-fit:cover; object-position:50% 14%; border-radius:22px; border:1px solid rgba(236,211,145,.55); box-shadow:0 30px 90px rgba(0,0,0,.65), 0 0 70px rgba(236,211,145,.16)}
+.gate-letter{position:absolute; inset:0; display:flex; align-items:center; justify-content:center; padding:20px; opacity:0; visibility:hidden; pointer-events:none; transition:opacity .55s ease .1s, visibility .55s}
+.gate.letter .gate-letter{opacity:1; visibility:visible; pointer-events:auto}
+.letter-card{max-width:480px; width:100%; text-align:center; padding:34px 26px 28px; border-radius:22px; border:1px solid rgba(236,211,145,.6);
+  background:linear-gradient(168deg,#1b1a44 0%,#101335 55%,#151238 100%); box-shadow:0 30px 90px rgba(0,0,0,.65), inset 0 0 0 4px rgba(236,211,145,.08), inset 0 0 60px rgba(236,211,145,.06); position:relative}
+.letter-card::before{content:""; position:absolute; inset:10px; border:1px solid rgba(236,211,145,.3); border-radius:15px; pointer-events:none}
+.letter-seal{display:inline-flex; align-items:center; justify-content:center; width:46px; height:46px; border-radius:50%; border:1px solid rgba(236,211,145,.6); color:var(--gold); font-size:20px; margin-bottom:8px; background:rgba(236,211,145,.08)}
+.letter-k{font-size:11px; font-weight:800; letter-spacing:.26em; color:var(--gold); margin:0 0 6px}
+.letter-card h2{font-size:26px; color:#fff; margin:0 0 14px}
+.letter-card p{color:var(--muted); font-size:14.5px; margin:6px 0}
+.letter-card p b{color:var(--gold)}
+.letter-card .l-big{color:var(--ink); font-size:16px}
+.l-meta{display:inline-block; margin:12px auto 4px; padding:7px 14px; border:1px dashed rgba(236,211,145,.5); border-radius:10px; color:var(--ink); font-size:13px}
+.l-sign{font-family:"Gowun Batang",serif; color:var(--gold) !important; margin-top:12px !important}
+.letter-card .gate-btn{margin-top:16px; width:100%}
+@media (min-width:860px){
+  .gate-inner{grid-template-columns:1.05fr .95fr; gap:44px}
+  .gate-txt{text-align:left}
+  .gate-txt .gate-btn{margin-left:0}
+  .gate-skip{margin-left:0}
+  .gate-art img{width:min(100%,390px)}
+}
+
+/* ================= TOPBAR ================= */
+.topbar{position:sticky; top:0; z-index:60; background:rgba(6,9,24,.8); backdrop-filter:blur(14px); -webkit-backdrop-filter:blur(14px); border-bottom:1px solid var(--line)}
+.topbar-in{max-width:var(--max); margin:0 auto; display:flex; align-items:center; gap:10px; padding:8px 14px}
+.brand{display:flex; align-items:center; gap:7px; text-decoration:none; font-family:"Gowun Batang",serif; font-weight:800; font-size:14.5px; white-space:nowrap; color:var(--gold)}
+.nav{display:flex; gap:4px; overflow-x:auto; scrollbar-width:none; -ms-overflow-style:none; margin-left:auto}
+.nav::-webkit-scrollbar{display:none}
+.nav a{flex:0 0 auto; text-decoration:none; font-size:12.8px; font-weight:700; padding:7px 11px; border-radius:999px; border:1px solid transparent; color:var(--muted); white-space:nowrap}
+.nav a:hover{color:var(--ink); border-color:var(--line2)}
+.nav a.active{color:#1a1330; background:linear-gradient(135deg,var(--gold),#f6e3b0)}
+.nav a.nav-dlc{color:#1a1330; background:linear-gradient(135deg,#f3c76a,#ffd98a); font-weight:900; box-shadow:0 0 0 1px rgba(255,220,140,.5), 0 0 16px rgba(255,200,100,.35)}
+.nav a.nav-dlc::before{content:"✦ "}
+.nav a.nav-dlc.active{background:linear-gradient(135deg,#ffe3a0,#fff3cf)}
+@media (max-width:520px){ .brand span.bn{display:none} }
+
+/* ================= HERO ================= */
+.hero{padding:34px 20px 14px}
+.hero-grid{display:grid; grid-template-columns:1fr; gap:24px; align-items:center}
+.eyebrow{display:inline-flex; align-items:center; gap:8px; font-size:11.5px; font-weight:800; letter-spacing:.14em; color:var(--gold); border:1px solid var(--line); border-radius:999px; padding:5px 13px; background:rgba(236,211,145,.07)}
+.hero h1{font-size:clamp(29px,7.6vw,58px); font-weight:800; margin:14px 0 10px; line-height:1.18; word-break:keep-all}
+.hero h1 .l1{display:block; color:#fff}
+.hero h1 .l2{display:block; background:linear-gradient(100deg,#f6e1a6 8%,#fff3cc 46%,#c9b5ff 96%); -webkit-background-clip:text; background-clip:text; color:transparent}
+.hero .oneliner{font-size:15.5px; color:var(--ink); margin:0 0 4px; font-weight:500}
+.hero .oneliner .tagline{color:var(--gold); font-weight:800; font-size:12.5px; display:inline-block; margin-right:4px}
+.hero .intro{color:var(--muted); font-size:14px; margin:10px 0 16px; max-width:56ch}
+.chips{display:flex; flex-wrap:wrap; gap:6px; margin:12px 0 18px}
+.chips span{font-size:12px; padding:4px 9px; border-radius:999px; border:1px solid var(--line2); color:var(--muted); background:rgba(255,255,255,.03)}
+.cta{display:flex; flex-wrap:wrap; gap:9px}
+.btn{display:inline-flex; align-items:center; justify-content:center; gap:6px; text-decoration:none; font-weight:800; font-size:14px; padding:11px 16px; border-radius:13px; border:1px solid var(--line); color:var(--ink); background:rgba(255,255,255,.04); cursor:pointer; transition:transform .15s ease, box-shadow .15s ease, border-color .15s ease}
+.btn:hover{transform:translateY(-2px); border-color:rgba(236,211,145,.5)}
+.btn.gold{color:#22183a; border-color:transparent; background:linear-gradient(135deg,#f2d590,#ffe8b0); box-shadow:0 8px 26px rgba(236,211,145,.22)}
+.btn.dlc-cta{color:#22183a; border-color:rgba(255,215,120,.8); background:linear-gradient(135deg,#ffcf6e,#ffe6a8 60%,#ffd88a); box-shadow:0 8px 30px rgba(255,190,80,.35)}
+.btn.sm{font-size:13px; padding:9px 14px; border-radius:11px}
+.hero-cover{display:flex; flex-direction:column; gap:10px; align-items:center; margin:0 auto; width:min(100%,400px)}
+.hero-cover .frame{position:relative; width:100%; border-radius:24px; padding:8px; background:linear-gradient(150deg,rgba(236,211,145,.55),rgba(160,140,255,.28) 45%,rgba(236,211,145,.18)); box-shadow:0 30px 80px rgba(0,0,0,.55), 0 0 60px rgba(236,211,145,.12)}
+.hero-cover img{width:100%; height:auto; aspect-ratio:3/4; object-fit:cover; border-radius:17px}
+.hero-cover figcaption{width:100%; display:flex; justify-content:space-between; gap:8px; font-size:12px; color:var(--dim); margin:0}
+.hero-cover figcaption b{color:var(--gold); font-weight:700}
+.float-badge{position:absolute; top:-11px; right:-4px; transform:rotate(3deg); background:linear-gradient(135deg,#ffcf6e,#ffe6a8); color:#22183a; font-size:11.5px; font-weight:900; padding:5px 10px; border-radius:999px; box-shadow:0 8px 22px rgba(0,0,0,.4); z-index:2}
+.float-badge2{position:absolute; bottom:16px; left:-6px; background:rgba(12,17,40,.9); border:1px solid var(--line); color:var(--gold); font-size:11.5px; font-weight:700; padding:5px 10px; border-radius:999px; backdrop-filter:blur(8px)}
+@media (min-width:900px){ .hero{padding-top:48px} .hero-grid{grid-template-columns:1.12fr .88fr; gap:44px} .hero-cover{width:100%} }
+.stat-row{display:grid; grid-template-columns:repeat(2,1fr); gap:8px; max-width:600px; margin-top:24px}
+.stat{background:rgba(255,255,255,.035); border:1px solid var(--line2); border-radius:13px; padding:9px 10px; text-align:center}
+.stat b{display:block; font-family:"Gowun Batang",serif; font-size:21px; color:var(--gold); line-height:1.2}
+.stat span{font-size:11.5px; color:var(--muted)}
+@media (min-width:640px){ .stat-row{grid-template-columns:repeat(4,1fr)} }
+
+/* DLC ribbon */
+.dlc-ribbon{display:flex; align-items:center; gap:14px; max-width:var(--max); margin:24px auto 0; padding:12px 16px; border-radius:20px; text-decoration:none; color:var(--ink);
+  background:linear-gradient(100deg,rgba(255,180,70,.22),rgba(190,120,255,.16) 55%,rgba(90,140,255,.14)); border:1px solid rgba(255,210,120,.55); box-shadow:0 14px 44px rgba(0,0,0,.4)}
+.dlc-ribbon:hover{border-color:#ffe1a0}
+.dlc-ribbon .r-imgs{display:flex; gap:6px; flex:0 0 auto}
+.dlc-ribbon .r-imgs img{width:44px; height:59px; object-fit:cover; border-radius:9px; border:1px solid rgba(255,220,150,.5)}
+.dlc-ribbon .r-txt{flex:1 1 auto; min-width:0}
+.dlc-ribbon .r-k{display:inline-flex; align-items:center; gap:6px; font-size:11px; font-weight:900; letter-spacing:.08em; color:#ffe1a0}
+.dlc-ribbon .r-k em{font-style:normal; background:#ffcf6e; color:#22183a; border-radius:999px; padding:1px 7px; font-size:10px; letter-spacing:0}
+.dlc-ribbon strong{display:block; font-family:"Gowun Batang",serif; font-size:17px; line-height:1.35; color:#fff}
+.dlc-ribbon .r-codes{color:#ffe3a8; font-weight:800; font-size:12.5px}
+.dlc-ribbon .r-go{flex:0 0 auto; font-size:13px; font-weight:900; color:#22183a; background:#ffd88a; border-radius:12px; padding:8px 11px; white-space:nowrap}
+@media (max-width:600px){ .dlc-ribbon .r-go{display:none} .dlc-ribbon strong{font-size:15px} }
+
+/* ================= SECTION HEAD / PANELS ================= */
+.sec-head{margin:0 auto 26px; max-width:var(--max)}
+.sec-kicker{font-size:11.5px; font-weight:800; letter-spacing:.22em; color:var(--gold); display:flex; align-items:center; gap:8px; margin:0 0 6px}
+.sec-kicker::before{content:""; width:22px; height:1px; background:var(--gold); display:inline-block}
+.sec-head h2{font-size:clamp(26px,5vw,40px); font-weight:800; color:#fff}
+.sec-head h2 em{font-style:normal; color:var(--gold)}
+.sec-head .sub{color:var(--muted); font-size:14.5px; margin:8px 0 0; max-width:74ch}
+.sec-head .sub b{color:var(--ink)}
+.panel{background:var(--panel); border:1px solid var(--line2); border-radius:var(--radius); padding:20px; backdrop-filter:blur(6px)}
+.grid2{display:grid; gap:14px; grid-template-columns:1fr}
+@media (min-width:780px){ .grid2{grid-template-columns:1fr 1fr} }
+h3.blk{display:flex; align-items:center; gap:9px; font-size:20px; color:#fff; margin:0 0 10px}
+h3.blk .n{font-family:"Noto Sans KR",sans-serif; font-size:11px; font-weight:900; letter-spacing:.06em; color:#22183a; background:var(--gold); padding:3px 8px; border-radius:999px}
+h3.blk .n.goldbg{background:linear-gradient(135deg,#ffcf6e,#ffe9b5)}
+p.lead{color:var(--muted); font-size:14.2px; margin:0 0 10px}
+p.lead b, .hl{color:var(--ink); font-weight:700}
+.gold-t{color:var(--gold)}
+.violet-t{color:var(--violet)}
+.cyan-t{color:var(--cyan)}
+.rose-t{color:var(--rose)}
+.kv-list{list-style:none; padding:0; margin:10px 0 0; display:grid; gap:8px}
+.kv-list li{display:flex; gap:10px; font-size:13.6px; color:var(--muted)}
+.kv-list li b{color:var(--ink); flex:0 0 auto; min-width:86px; font-weight:700}
+.pill-set{display:flex; flex-wrap:wrap; gap:8px; margin-top:10px}
+.pill-set span{font-size:12.5px; padding:5px 10px; border-radius:999px; border:1px solid var(--line2); background:rgba(255,255,255,.04); color:var(--muted)}
+.pill-set span b{color:var(--ink)}
+
+/* steps */
+.steps{display:grid; gap:10px; grid-template-columns:1fr; margin-top:12px}
+@media(min-width:780px){ .steps{grid-template-columns:repeat(3,1fr)} }
+.step{position:relative; background:var(--panel2); border:1px solid var(--line2); border-radius:16px; padding:16px}
+.step .sn{font-family:"Gowun Batang",serif; font-size:26px; color:var(--gold); line-height:1}
+.step h4{font-size:16.5px; margin:6px 0 4px}
+.step p{margin:0; font-size:13.4px; color:var(--muted)}
+.silence{margin-top:14px; padding:14px 16px; border-radius:14px; border:1px dashed rgba(236,211,145,.5); background:rgba(236,211,145,.06); font-size:14.2px; color:var(--ink)}
+.silence b{color:var(--gold)}
+
+/* rules */
+.rules{display:grid; gap:10px; grid-template-columns:1fr; margin-top:10px}
+@media(min-width:780px){ .rules{grid-template-columns:1fr 1fr} }
+.rule{background:var(--panel2); border:1px solid var(--line2); border-radius:16px; padding:14px}
+.rule h4{font-family:"Noto Sans KR",sans-serif; font-size:14px; margin:0 0 4px; color:var(--gold)}
+.rule p{margin:0; font-size:13.4px; color:var(--muted)}
+.quote-line{margin:14px 0 0; padding:12px 14px; border-left:3px solid var(--gold); background:rgba(236,211,145,.06); border-radius:0 12px 12px 0; font-size:14px; color:var(--ink)}
+.quote-line small{display:block; color:var(--dim); font-size:12px; margin-top:4px}
+
+/* acts */
+.acts{display:grid; gap:10px; grid-template-columns:1fr; margin-top:12px}
+@media(min-width:780px){ .acts{grid-template-columns:repeat(4,1fr)} }
+.act{background:var(--panel2); border:1px solid var(--line2); border-radius:16px; padding:14px; position:relative; overflow:hidden}
+.act::before{content:""; position:absolute; left:0; top:0; bottom:0; width:3px; background:linear-gradient(180deg,var(--gold),rgba(185,162,255,.5))}
+.act .dday{font-size:11.5px; font-weight:800; letter-spacing:.06em; color:var(--gold)}
+.act h4{font-size:16px; margin:3px 0 5px}
+.act p{margin:0; font-size:12.7px; color:var(--muted); line-height:1.55}
+.endings{display:flex; flex-wrap:wrap; gap:8px; margin-top:10px}
+.endings span{font-size:12.5px; font-weight:700; padding:5px 11px; border-radius:999px; border:1px solid var(--line); color:var(--gold); background:rgba(236,211,145,.06)}
+.endings span small{color:var(--dim); font-weight:500; margin-left:4px}
+
+/* cult cards */
+.cult{display:grid; gap:10px; grid-template-columns:1fr; margin-top:12px}
+@media(min-width:840px){ .cult{grid-template-columns:repeat(3,1fr)} }
+.cult-card{display:flex; gap:12px; text-align:left; text-decoration:none; background:linear-gradient(160deg,rgba(60,30,90,.55),rgba(20,28,62,.72)); border:1px solid rgba(190,150,255,.25); border-radius:16px; padding:12px; cursor:pointer; color:inherit; transition:border-color .15s ease, transform .15s ease}
+.cult-card:hover{border-color:rgba(236,211,145,.55); transform:translateY(-2px)}
+.cult-card img{width:64px; height:85px; object-fit:cover; object-position:50% 14%; border-radius:10px; flex:0 0 auto}
+.cult-card span{display:block; min-width:0}
+.cult-card em{display:block; font-style:normal; font-size:10.5px; font-weight:800; letter-spacing:.04em; color:var(--rose)}
+.cult-card b{display:block; font-family:"Gowun Batang",serif; font-size:17px; color:#fff; margin:1px 0 2px}
+.cult-card i{display:block; font-style:normal; font-size:12.5px; font-weight:700; color:var(--gold); margin-bottom:3px}
+.cult-card small{display:block; font-size:12px; color:var(--muted); line-height:1.5}
+
+/* ================= 경지 interactive ================= */
+.tier-intro{display:flex; flex-wrap:wrap; gap:8px; align-items:center; margin-top:6px}
+.tier-intro span{font-size:12.5px; padding:5px 10px; border-radius:999px; border:1px solid var(--line2); background:rgba(255,255,255,.04); color:var(--muted)}
+.tier-intro span b{color:var(--ink)}
+.stg-rail{display:grid; grid-template-columns:repeat(5,1fr); gap:6px; margin-top:14px; position:relative}
+.stg-btn{font:inherit; position:relative; display:flex; flex-direction:column; align-items:center; gap:2px; padding:12px 4px 10px; background:var(--panel2); border:1px solid var(--line2); border-radius:14px; color:var(--muted); cursor:pointer; transition:all .18s ease}
+.stg-btn:hover{border-color:rgba(236,211,145,.5); color:var(--ink)}
+.stg-btn .stg-han{font-family:"Gowun Batang",serif; font-size:11.5px; color:var(--dim); letter-spacing:.04em}
+.stg-btn b{font-size:16px; font-family:"Gowun Batang",serif}
+.stg-btn.on{background:linear-gradient(160deg,rgba(236,211,145,.22),rgba(185,162,255,.14)); border-color:var(--gold); color:#fff; box-shadow:0 0 0 1px rgba(236,211,145,.4), 0 8px 26px rgba(236,211,145,.14)}
+.stg-btn.on .stg-han{color:var(--gold)}
+.stg-btn.on::after{content:""; position:absolute; bottom:-1px; left:50%; transform:translateX(-50%); width:0; height:0; border:6px solid transparent; border-bottom-color:var(--panel)}
+.stg-panels{margin-top:10px}
+.stg-panel{background:linear-gradient(165deg,rgba(32,42,92,.8),rgba(14,20,50,.9)); border:1px solid rgba(236,211,145,.35); border-radius:18px; padding:18px 16px; animation:swin .28s ease}
+@keyframes swin{from{opacity:0; transform:translateY(6px)} to{opacity:1; transform:none}}
+.stg-head .stg-tag{display:inline-block; font-size:11px; font-weight:900; letter-spacing:.06em; color:#22183a; background:var(--gold); border-radius:999px; padding:2px 9px}
+.stg-head h4{font-size:25px; margin:7px 0 4px; color:#fff}
+.stg-head h4 .stg-han{font-size:15px; color:var(--gold); margin-right:4px}
+.stg-desc{margin:0; color:var(--muted); font-size:13.8px}
+.stg-cols{display:grid; grid-template-columns:1fr; gap:10px; margin-top:12px}
+@media(min-width:700px){ .stg-cols{grid-template-columns:1fr 1fr} }
+.stg-cols h5, .stg-people-wrap h5{font-size:12px; font-weight:900; letter-spacing:.04em; color:var(--gold); margin:0 0 5px; font-family:"Noto Sans KR",sans-serif}
+.stg-cols h5 small, .stg-people-wrap h5 small{color:var(--dim); font-weight:600}
+.stg-cols ul{margin:0; padding-left:16px; color:var(--muted); font-size:13.4px}
+.stg-cols ul li{margin-bottom:3px}
+.stg-people-wrap{margin-top:12px}
+.stg-people{display:flex; flex-wrap:wrap; gap:7px}
+.ppl{font:inherit; font-size:13px; font-weight:800; color:var(--ink); background:rgba(255,255,255,.05); border:1px solid var(--line2); border-radius:11px; padding:7px 11px; cursor:pointer; text-align:left; display:flex; flex-direction:column; gap:1px}
+.ppl small{font-size:10.5px; font-weight:600; color:var(--dim)}
+.ppl:hover{border-color:var(--gold); background:rgba(236,211,145,.1)}
+.stg-none{margin:0; font-size:13px; color:var(--dim)}
+
+/* scale list */
+.scale-mini{display:flex; flex-wrap:wrap; gap:6px; align-items:center; margin-top:12px; font-size:12.5px; color:var(--dim)}
+.scale-mini b{color:var(--gold); font-weight:800}
+.scale-mini i{font-style:normal; color:var(--dim)}
+.scale-mini a{text-decoration:none; color:var(--muted); border:1px solid var(--line2); border-radius:999px; padding:3px 9px; background:rgba(255,255,255,.03)}
+.scale-mini a:hover{border-color:var(--gold); color:var(--ink)}
+.scale-mini a.c{color:#22183a; background:linear-gradient(135deg,#ffcf6e,#ffe9b5); border-color:transparent; font-weight:800}
+.scale-mini a.s{color:#3a1024; background:linear-gradient(135deg,#ff9cc0,#ffd3e0); border-color:transparent; font-weight:800}
+
+/* ================= 학생 명부 ================= */
+.filters{display:flex; flex-wrap:wrap; gap:12px; margin:0 0 16px; padding:12px 14px; border:1px solid var(--line2); border-radius:16px; background:var(--panel)}
+.fgroup{display:flex; align-items:center; gap:5px; flex-wrap:wrap}
+.fgroup .fl{font-size:11px; font-weight:800; color:var(--dim); letter-spacing:.08em; margin-right:2px}
+.fbtn{font:inherit; font-size:12.3px; font-weight:700; color:var(--muted); background:rgba(255,255,255,.04); border:1px solid var(--line2); border-radius:999px; padding:6px 10px; cursor:pointer}
+.fbtn:hover{color:var(--ink)}
+.fbtn.on{color:#22183a; background:linear-gradient(135deg,var(--gold),#f8e6b8); border-color:transparent; font-weight:900}
+.fcount{margin-left:auto; font-size:12px; color:var(--dim); align-self:center}
+.fcount b{color:var(--gold)}
+@media(max-width:640px){ .fcount{margin-left:0; flex-basis:100%} }
+.grid-label{display:flex; align-items:baseline; gap:10px; flex-wrap:wrap; margin:16px 0 10px}
+.grid-label h3{font-size:19px; color:#fff}
+.grid-label h3 em{font-style:normal; color:var(--gold)}
+.grid-label p{margin:0; font-size:12px; color:var(--dim)}
+
+.portrait-grid{display:grid; grid-template-columns:repeat(2,1fr); gap:9px}
+@media(min-width:520px){ .portrait-grid{grid-template-columns:repeat(3,1fr)} }
+@media(min-width:820px){ .portrait-grid{grid-template-columns:repeat(4,1fr)} }
+@media(min-width:1080px){ .portrait-grid{grid-template-columns:repeat(5,1fr)} }
+.grid-sep{grid-column:1/-1; display:flex; align-items:center; gap:10px; margin:16px 0 4px; font-size:13px; font-weight:800; color:var(--gold); letter-spacing:.02em}
+.grid-sep::before, .grid-sep::after{content:""; height:1px; flex:1; background:linear-gradient(90deg,transparent,rgba(236,211,145,.4),transparent)}
+.pcard{position:relative; padding:0; border:1px solid var(--line2); border-radius:16px; overflow:hidden; background:#0b1030; cursor:pointer; text-align:left; color:var(--ink); aspect-ratio:3/4.05; transition:transform .18s ease, border-color .18s ease, box-shadow .18s ease}
+.pcard:hover{transform:translateY(-4px); border-color:rgba(236,211,145,.65); box-shadow:0 16px 44px rgba(0,0,0,.5)}
+.pcard img{width:100%; height:100%; object-fit:cover; object-position:50% 13%; transition:transform .35s ease}
+.pcard:hover img{transform:scale(1.045)}
+.pcard::after{content:""; position:absolute; inset:0; background:linear-gradient(180deg,rgba(6,9,24,0) 44%,rgba(6,9,24,.62) 70%,rgba(6,9,24,.95) 100%); pointer-events:none}
+.pcard.featured{border-color:rgba(236,211,145,.55); box-shadow:0 0 0 1px rgba(236,211,145,.28), 0 10px 34px rgba(0,0,0,.35)}
+.pcard.featured:hover{border-color:#ffe3a0}
+.pc-top{position:absolute; z-index:2; top:7px; left:7px; right:7px; display:flex; justify-content:space-between; gap:4px; pointer-events:none}
+.pc-tier{font-size:10px; font-weight:900; padding:2px 7px; border-radius:999px; white-space:nowrap}
+.pc-tier.t-concept{background:linear-gradient(135deg,#ffcf6e,#ffe9b5); color:#22183a}
+.pc-tier.t-saga{background:linear-gradient(135deg,#ff9cc0,#ffd3e0); color:#3a1024}
+.pc-tier.t-high{background:rgba(7,10,26,.8); color:var(--cyan); border:1px solid rgba(143,227,255,.5)}
+.pc-tier.t-mid{background:rgba(7,10,26,.8); color:var(--green); border:1px solid rgba(155,230,194,.45)}
+.pc-tier.t-entry{background:rgba(7,10,26,.8); color:var(--muted); border:1px solid var(--line2)}
+.pc-sex{font-size:11px; font-weight:900; width:22px; height:22px; display:inline-flex; align-items:center; justify-content:center; border-radius:50%; background:rgba(7,10,26,.8); border:1px solid var(--line2)}
+.pc-sex.f{color:var(--rose); border-color:rgba(255,156,192,.55)}
+.pc-sex.m{color:var(--cyan); border-color:rgba(143,227,255,.55)}
+.pc-ribbon{position:absolute; z-index:2; top:33px; right:7px; background:rgba(7,10,26,.82); color:#ffe3a8; border:1px solid rgba(255,210,120,.6); font-size:9px; font-weight:900; letter-spacing:.03em; padding:2px 7px; border-radius:999px}
+.pc-foot{position:absolute; z-index:2; left:0; right:0; bottom:0; padding:10px 10px 9px; display:flex; flex-direction:column; gap:1px; pointer-events:none}
+.pc-foot b{font-family:"Gowun Batang",serif; font-size:20px; color:#fff; line-height:1.15; text-shadow:0 2px 10px rgba(0,0,0,.7)}
+.pc-foot small{font-size:11px; color:#cdd5f2; line-height:1.3}
+.pc-foot em{font-style:normal; font-size:11px; font-weight:700; color:var(--gold); margin-top:2px}
+.pcard.hidden{display:none}
+
+/* covers */
+.cover-row{display:flex; gap:12px; overflow-x:auto; padding:4px 2px 12px; scroll-snap-type:x mandatory}
+.cover-card{flex:0 0 auto; width:166px; margin:0; scroll-snap-align:start}
+.cover-card img{width:100%; height:auto; aspect-ratio:3/4.4; object-fit:cover; border-radius:14px; border:1px solid var(--line); box-shadow:0 10px 26px rgba(0,0,0,.4)}
+.cover-card figcaption{font-size:11.5px; color:var(--dim); margin-top:6px; text-align:center}
+
+/* ================= 최강자 ================= */
+.strong-grid{display:grid; gap:16px; grid-template-columns:1fr}
+@media(min-width:920px){ .strong-grid{grid-template-columns:repeat(3,1fr)} }
+.strong-card{display:flex; flex-direction:column; background:linear-gradient(168deg,rgba(44,36,92,.78),rgba(13,19,48,.92)); border:1px solid rgba(255,210,120,.45); border-radius:22px; overflow:hidden; box-shadow:0 22px 60px rgba(0,0,0,.45)}
+.strong-card.sc-concept{border-color:rgba(255,210,120,.62)}
+.sc-img{position:relative}
+.sc-img img{width:100%; height:auto; aspect-ratio:3/3.55; object-fit:cover; object-position:50% 14%}
+.sc-img::after{content:""; position:absolute; inset:0; background:linear-gradient(180deg,rgba(6,9,24,0) 62%,rgba(6,9,24,.92))}
+.sc-rank{position:absolute; z-index:2; top:12px; left:12px; font-size:11.5px; font-weight:900; padding:4px 11px; border-radius:999px; letter-spacing:.02em}
+.sc-rank.r1{background:linear-gradient(135deg,#ffcf6e,#ffe9b5); color:#22183a}
+.sc-rank.r2{background:linear-gradient(135deg,#d9c8ff,#f0e8ff); color:#241a4a}
+.sc-rank.r3{background:linear-gradient(135deg,#bfeaff,#e7f7ff); color:#0e2a3d}
+.sc-body{padding:16px 18px 20px; display:flex; flex-direction:column; gap:7px}
+.sc-no{margin:0; font-size:10.5px; font-weight:800; letter-spacing:.14em; color:var(--gold)}
+.sc-body h3{font-size:30px; color:#fff; line-height:1.1}
+.sc-role{margin:0; font-size:12.5px; color:var(--muted)}
+.sc-grade{margin:0; font-size:13px; color:var(--ink)}
+.sc-grade b{font-weight:700}
+.sc-grade .ab{font-family:"Gowun Batang",serif; font-size:17px; color:var(--gold)}
+.sc-grade span{font-size:11px; color:var(--dim); margin-left:3px}
+.sc-one{margin:2px 0 0; font-family:"Gowun Batang",serif; font-size:15px; color:#ffe9b8; font-weight:700}
+.sc-ab{margin:0; font-size:12.8px; color:var(--muted); line-height:1.62}
+.sc-body .btn{margin-top:6px; align-self:flex-start}
+.mini-strong-wrap{display:grid; gap:10px; grid-template-columns:1fr; margin-top:14px}
+@media(min-width:760px){ .mini-strong-wrap{grid-template-columns:1fr 1fr} }
+.mini-strong{display:flex; gap:12px; align-items:center; text-align:left; font:inherit; color:inherit; cursor:pointer; background:linear-gradient(160deg,rgba(60,30,90,.5),rgba(20,28,62,.72)); border:1px solid rgba(255,156,192,.35); border-radius:16px; padding:10px 12px; transition:border-color .15s ease, transform .15s ease}
+.mini-strong:hover{border-color:rgba(255,210,120,.6); transform:translateY(-2px)}
+.mini-strong img{width:62px; height:80px; object-fit:cover; object-position:50% 14%; border-radius:10px; flex:0 0 auto}
+.mini-strong span{display:block; min-width:0}
+.mini-strong em{display:block; font-style:normal; font-size:10.5px; font-weight:800; letter-spacing:.04em; color:var(--rose)}
+.mini-strong b{display:inline-block; font-family:"Gowun Batang",serif; font-size:17px; color:#fff; margin-right:6px}
+.mini-strong small{font-size:11.5px; color:var(--muted)}
+.mini-strong i{display:block; font-style:normal; font-size:12.3px; color:var(--gold); margin-top:2px}
+
+/* ================= 관계도 ================= */
+.rel-legend{display:flex; flex-wrap:wrap; gap:6px 14px; margin:0 0 10px; font-size:12px; color:var(--muted)}
+.rel-legend span{display:inline-flex; align-items:center; gap:5px}
+.rel-legend i{display:inline-block; width:16px; height:3px; border-radius:2px}
+.rel-legend i.ring{width:10px; height:10px; border-radius:50%; background:transparent; border:2px solid}
+.rel-scroll{overflow-x:auto; border:1px solid var(--line2); border-radius:18px; background:radial-gradient(600px 400px at 50% 45%,rgba(70,64,160,.25),transparent 70%), rgba(9,13,34,.72); -webkit-overflow-scrolling:touch}
+.rel-svg{display:block; width:100%; min-width:760px; height:auto}
+.rel-svg .edge{fill:none; stroke-width:1.7; opacity:.38; transition:opacity .18s ease, stroke-width .18s ease; pointer-events:none}
+.rel-svg .edge.e-bond{stroke:#ff9cc0}
+.rel-svg .edge.e-friend{stroke:#9be6c2}
+.rel-svg .edge.e-ally{stroke:#8fe3ff}
+.rel-svg .edge.e-rival{stroke:#b9a2ff}
+.rel-svg .edge.e-villain{stroke:#ff7e8f}
+.rel-svg .edge.e-family{stroke:#ffd98a}
+.rel-svg .node{cursor:pointer; transition:opacity .18s ease}
+.rel-svg .node circle{transition:stroke-width .18s ease, filter .18s ease}
+.rel-svg .node:hover circle{stroke-width:3.4}
+.rel-svg .node:focus{outline:none}
+.rel-svg .node:focus circle{stroke-width:3.4}
+.rel-svg.sel .edge{opacity:.06}
+.rel-svg.sel .node{opacity:.16}
+.rel-svg.sel .edge.hl{opacity:1; stroke-width:2.6}
+.rel-svg.sel .node.hl{opacity:1}
+.rel-svg.sel .node.self{opacity:1}
+.rel-svg.sel .node.self circle{stroke-width:4; filter:drop-shadow(0 0 10px rgba(236,211,145,.8))}
+.rel-info{margin-top:10px; padding:13px 15px; border:1px solid var(--line); border-radius:14px; background:var(--panel); font-size:13.4px; color:var(--muted); display:flex; flex-wrap:wrap; align-items:center; gap:8px 12px; min-height:54px}
+.rel-info b{color:#fff; font-family:"Gowun Batang",serif; font-size:16px}
+.rel-info .rels{display:flex; flex-wrap:wrap; gap:5px}
+.rel-info .rels span{font-size:12px; padding:2px 8px; border-radius:999px; border:1px solid var(--line2); background:rgba(255,255,255,.04); color:var(--ink)}
+.rel-info .rels span i{font-style:normal; margin-left:4px; font-size:10.5px}
+.rel-info .btn{margin-left:auto}
+.rel-clear{font:inherit; font-size:12px; font-weight:700; color:var(--muted); background:rgba(255,255,255,.04); border:1px solid var(--line2); border-radius:11px; padding:7px 11px; cursor:pointer}
+.rel-clear:hover{color:var(--ink); border-color:var(--gold)}
+.rel-hint{font-size:11.5px; color:var(--dim); margin:8px 0 0}
+
+/* ================= DLC ================= */
+#dlc{padding-top:74px}
+.dlc-banner{display:flex; flex-wrap:wrap; align-items:center; gap:10px; margin:0 0 18px; padding:12px 16px; border-radius:16px; background:linear-gradient(100deg,rgba(255,180,70,.2),rgba(190,120,255,.14)); border:1px solid rgba(255,210,120,.55)}
+.dlc-banner .db-tag{font-size:11px; font-weight:900; letter-spacing:.08em; color:#22183a; background:linear-gradient(135deg,#ffcf6e,#ffe6a8); padding:4px 10px; border-radius:999px}
+.dlc-banner p{margin:0; font-size:13.2px; color:var(--ink)}
+.dlc-banner p b{color:var(--gold)}
+.dlc-grid{display:grid; gap:20px; grid-template-columns:1fr}
+.dlc-card{display:grid; grid-template-columns:1fr; background:linear-gradient(160deg,rgba(52,34,92,.55),rgba(17,24,56,.88) 45%,rgba(16,22,52,.9)); border:1px solid rgba(255,210,120,.4); border-radius:24px; overflow:hidden; box-shadow:0 24px 70px rgba(0,0,0,.45)}
+@media(min-width:880px){ .dlc-card{grid-template-columns:320px 1fr} }
+.dlc-poster{position:relative; background:#0b1030}
+.dlc-poster img{width:100%; height:100%; aspect-ratio:4/4.4; object-fit:cover; object-position:50% 14%}
+@media(min-width:880px){ .dlc-poster img{aspect-ratio:auto; min-height:100%} }
+.dlc-badge{position:absolute; top:14px; left:14px; font-size:12px; font-weight:900; letter-spacing:.04em; color:#22183a; background:linear-gradient(135deg,#ffcf6e,#ffe9b5); padding:5px 11px; border-radius:999px; box-shadow:0 8px 20px rgba(0,0,0,.4)}
+.dlc-body{padding:20px 18px 22px; display:flex; flex-direction:column; gap:10px}
+@media(min-width:880px){ .dlc-body{padding:26px 28px} }
+.dlc-kicker{margin:0; font-size:11.5px; font-weight:900; letter-spacing:.2em; color:var(--gold)}
+.dlc-body h3{font-size:clamp(24px,4.6vw,34px); color:#fff}
+.dlc-body h3 .bracket{color:var(--gold)}
+.dlc-body h3 small{display:block; font-family:"Noto Sans KR",sans-serif; font-size:13.5px; font-weight:500; color:var(--muted); margin-top:3px; letter-spacing:0}
+.code-row{display:flex; flex-wrap:wrap; align-items:center; gap:8px; padding:10px 12px; border-radius:14px; background:rgba(6,9,24,.72); border:1px solid rgba(255,210,120,.5)}
+.code-lbl{font-size:10.5px; font-weight:900; letter-spacing:.08em; color:var(--gold)}
+.big-code, code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace}
+.big-code{font-size:19px; font-weight:800; color:#ffe3a8; letter-spacing:.01em}
+.copy{font:inherit; font-size:12px; font-weight:800; padding:6px 11px; border-radius:10px; border:1px solid var(--line2); background:rgba(255,255,255,.06); color:var(--ink); cursor:pointer; white-space:nowrap; transition:all .15s ease}
+.copy:hover{border-color:var(--gold); color:var(--gold)}
+.copy.gold{background:linear-gradient(135deg,#f3d38d,#ffe8b4); color:#22183a; border-color:transparent}
+.copy.big{font-size:13px; padding:8px 14px; border-radius:12px}
+.copy.ok{background:linear-gradient(135deg,#9be6c2,#c9f5e1) !important; color:#0f2a20 !important; border-color:transparent !important}
+.dlc-desc p{margin:0 0 8px; font-size:13.9px; color:#d8ddf4}
+.dlc-cast-title{font-family:"Noto Sans KR",sans-serif; font-size:12.5px; font-weight:900; letter-spacing:.02em; color:var(--gold); margin:8px 0 2px}
+.dlc-cast{list-style:none; margin:0; padding:0; display:grid; gap:8px; grid-template-columns:1fr}
+@media(min-width:1120px){ .dlc-cast{grid-template-columns:1fr 1fr} }
+.dlc-cast li{background:rgba(255,255,255,.035); border:1px solid var(--line2); border-radius:12px; padding:9px 11px}
+.dc-head{display:flex; flex-wrap:wrap; align-items:baseline; gap:5px 8px}
+.dc-head b{font-size:14px; color:#fff}
+.dc-meta{font-size:11.5px; color:var(--dim)}
+.dc-ab{font-size:12px; font-weight:800; color:var(--gold); font-family:"Gowun Batang",serif}
+.dlc-cast p{margin:2px 0 0; font-size:12.4px; color:var(--muted); line-height:1.5}
+.howlist{margin:6px 0 0; padding-left:18px; color:var(--muted); font-size:13.8px}
+.howlist li{margin-bottom:5px}
+.howlist b{color:var(--ink)}
+
+/* ================= 단축어 ================= */
+.cmd-grid{display:grid; gap:10px; grid-template-columns:1fr; padding:0; margin:0}
+@media(min-width:720px){ .cmd-grid{grid-template-columns:1fr 1fr} }
+.cmd{list-style:none; background:var(--panel2); border:1px solid var(--line2); border-radius:14px; padding:11px 13px}
+.cmd.dlc-cmd{border-color:rgba(255,210,120,.45); background:linear-gradient(150deg,rgba(255,180,70,.1),rgba(20,28,62,.72))}
+.cmd-main{display:flex; align-items:center; gap:8px}
+.cmd code{font-size:16px; font-weight:800; color:var(--gold); flex:1 1 auto}
+.cmd.dlc-cmd code{color:#ffe3a8}
+.cmd p{margin:4px 0 0; font-size:12.6px; color:var(--muted)}
+
+/* ================= FOOTER ================= */
+footer{padding:70px 20px 48px; text-align:center; position:relative}
+.foot-card{max-width:720px; margin:0 auto; padding:30px 22px; border-radius:24px; border:1px solid var(--line); background:linear-gradient(170deg,rgba(34,28,74,.72),rgba(12,17,40,.85)); box-shadow:0 24px 70px rgba(0,0,0,.4)}
+.foot-card .fstar{color:var(--gold); font-size:18px; letter-spacing:.4em}
+.foot-card h2{font-size:clamp(22px,4.4vw,30px); margin:8px 0}
+.foot-card p{color:var(--muted); font-size:14.2px; margin:6px 0}
+.foot-card p b{color:var(--gold)}
+.foot-card .btn{margin-top:16px}
+.foot-note{margin-top:22px; font-size:12px; color:var(--dim); line-height:1.7}
+
+/* ================= 상태창 (status window) ================= */
+.sw{position:fixed; inset:0; z-index:300; display:none; align-items:center; justify-content:center; padding:14px; background:rgba(3,5,14,.86); backdrop-filter:blur(9px); -webkit-backdrop-filter:blur(9px)}
+.sw.open{display:flex}
+.sw-win{width:100%; max-width:900px; max-height:93vh; overflow:auto; background:linear-gradient(170deg,#161f4c 0%,#0b1030 55%,#0d1238 100%); border:1px solid rgba(236,211,145,.5); border-radius:20px; box-shadow:0 30px 90px rgba(0,0,0,.7), 0 0 0 1px rgba(255,255,255,.04); animation:swin .22s ease}
+.sw-bar{position:sticky; top:0; z-index:5; display:flex; align-items:center; gap:8px; padding:9px 12px; background:rgba(8,11,30,.94); border-bottom:1px solid var(--line); backdrop-filter:blur(8px)}
+.sw-bar .dots{display:flex; gap:5px}
+.sw-bar .dots i{width:9px; height:9px; border-radius:50%; background:#3b4676}
+.sw-bar .dots i:first-child{background:var(--gold)}
+.sw-bar .sw-title{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; font-size:10.5px; font-weight:700; letter-spacing:.12em; color:var(--gold); flex:1 1 auto; min-width:0; white-space:nowrap; overflow:hidden; text-overflow:ellipsis}
+.sw-bar .sw-nav{margin-left:auto; display:flex; gap:6px}
+.sw-ibtn{font:inherit; font-size:13px; font-weight:800; width:34px; height:30px; display:inline-flex; align-items:center; justify-content:center; border-radius:9px; border:1px solid var(--line2); background:rgba(255,255,255,.05); color:var(--ink); cursor:pointer}
+.sw-ibtn:hover{border-color:var(--gold); color:var(--gold)}
+.sw-body{padding:16px 16px 20px}
+@media(min-width:700px){ .sw-body{padding:20px 24px 24px} }
+.sw-top{display:grid; grid-template-columns:1fr; gap:14px}
+@media(min-width:620px){ .sw-top{grid-template-columns:220px 1fr; gap:20px; align-items:start} }
+.sw-portrait{position:relative; border-radius:16px; overflow:hidden; border:1px solid var(--line)}
+.sw-portrait img{width:100%; height:auto; aspect-ratio:3/4; object-fit:cover; object-position:50% 13%}
+.sw-portrait .sw-tier{position:absolute; top:9px; left:9px; font-size:10.5px; font-weight:900; padding:3px 9px; border-radius:999px; background:linear-gradient(135deg,#ffcf6e,#ffe9b5); color:#22183a}
+.sw-portrait .sw-tier.t-saga{background:linear-gradient(135deg,#ff9cc0,#ffd3e0); color:#3a1024}
+.sw-portrait .sw-tier.t-high{background:rgba(7,10,26,.85); color:var(--cyan); border:1px solid rgba(143,227,255,.5)}
+.sw-portrait .sw-tier.t-mid{background:rgba(7,10,26,.85); color:var(--green); border:1px solid rgba(155,230,194,.45)}
+.sw-portrait .sw-tier.t-entry{background:rgba(7,10,26,.85); color:var(--muted); border:1px solid var(--line2)}
+.sw-head{padding-top:2px}
+.sw-no{margin:0 0 4px; font-size:10.5px; font-weight:800; letter-spacing:.16em; color:var(--gold)}
+.sw-name{display:flex; flex-wrap:wrap; align-items:baseline; gap:6px 10px}
+.sw-name h3{font-size:clamp(28px,6vw,38px); color:#fff; line-height:1.1}
+.sw-name .en{font-size:11.5px; letter-spacing:.2em; color:var(--dim); font-weight:700}
+.sw-role{margin:4px 0 8px; font-size:13px; color:var(--muted)}
+.sw-chips{display:flex; flex-wrap:wrap; gap:6px; margin-bottom:10px}
+.sw-chips span{font-size:11.5px; font-weight:700; padding:3px 9px; border-radius:999px; border:1px solid var(--line2); background:rgba(255,255,255,.04); color:var(--muted)}
+.sw-chips span.sex-f{color:var(--rose); border-color:rgba(255,156,192,.45)}
+.sw-chips span.sex-m{color:var(--cyan); border-color:rgba(143,227,255,.45)}
+.sw-grade{display:flex; flex-wrap:wrap; align-items:baseline; gap:5px 7px; padding:9px 11px; border-radius:12px; background:rgba(6,9,24,.7); border:1px solid rgba(236,211,145,.4); font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Noto Sans KR",monospace; font-size:13px; color:var(--ink)}
+.sw-grade .lbl{font-family:"Noto Sans KR",sans-serif; font-size:10.5px; font-weight:900; letter-spacing:.06em; color:#22183a; background:var(--gold); border-radius:6px; padding:1px 6px}
+.sw-grade b{font-weight:800}
+.sw-grade .ab{font-family:"Gowun Batang",serif; font-size:18px; color:var(--gold)}
+.sw-grade .sign{font-size:11px; color:var(--dim); font-weight:500}
+.sw-one{margin:10px 0 0; font-family:"Gowun Batang",serif; font-size:17px; font-weight:700; color:#ffe9b8; line-height:1.45}
+.sw-sec{margin-top:14px; padding-top:12px; border-top:1px solid rgba(255,255,255,.08)}
+.sw-sec h4, .sw-facts h4{font-family:"Noto Sans KR",sans-serif; font-size:11.5px; font-weight:900; letter-spacing:.06em; color:var(--gold); margin:0 0 5px; display:flex; align-items:center; gap:6px}
+.sw-sec h4::before, .sw-facts h4::before{content:""; width:5px; height:5px; border-radius:50%; background:var(--gold); display:inline-block}
+.sw-sec p{margin:0; font-size:13.8px; color:#d7dcf6; line-height:1.7}
+.sw-facts{display:grid; gap:10px; grid-template-columns:1fr; margin-top:14px; padding-top:12px; border-top:1px solid rgba(255,255,255,.08)}
+@media(min-width:700px){ .sw-facts{grid-template-columns:1fr 1fr} .sw-facts .wide{grid-column:1/-1} }
+.sw-facts > div{background:rgba(255,255,255,.03); border:1px solid var(--line2); border-radius:12px; padding:10px 12px}
+.sw-facts p{margin:0; font-size:13.4px; color:var(--muted); line-height:1.66}
+.sw-facts .tone{display:inline-block; font-size:11.5px; font-weight:700; color:var(--violet); margin-right:6px}
+.sw-facts q{color:#ecefff; font-style:normal; quotes:none}
+.sw-event{margin-top:14px}
+.sw-event h4{font-family:"Noto Sans KR",sans-serif; font-size:11.5px; font-weight:900; letter-spacing:.06em; color:var(--gold); margin:0 0 6px}
+.sw-event figure{margin:0; border-radius:14px; overflow:hidden; border:1px solid var(--line2); position:relative}
+.sw-event img{width:100%; height:auto}
+.sw-event figcaption{position:absolute; left:8px; bottom:8px; font-size:10.5px; font-weight:700; color:#fff; background:rgba(6,9,24,.75); padding:2px 8px; border-radius:999px}
+.sw-foot{margin-top:14px; padding-top:10px; border-top:1px solid rgba(255,255,255,.08); display:flex; justify-content:space-between; align-items:center; gap:10px; font-size:11.5px; color:var(--dim)}
+.sw-foot button{font:inherit; font-size:12.5px; font-weight:800; color:#22183a; background:linear-gradient(135deg,#f2d590,#ffe8b0); border:0; border-radius:10px; padding:8px 14px; cursor:pointer}
+
+/* reveal */
+
+/* ================= BGM ================= */
+.bgm-btn{position:fixed; right:14px; bottom:68px; z-index:120; display:inline-flex; align-items:center; gap:8px; min-height:44px; padding:8px 14px 8px 11px; border-radius:999px; border:1px solid rgba(236,211,145,.55); background:rgba(8,11,30,.86); color:var(--gold); font:inherit; font-size:12px; font-weight:800; letter-spacing:.04em; cursor:pointer; backdrop-filter:blur(10px); box-shadow:0 10px 30px rgba(0,0,0,.45); transition:border-color .15s ease, transform .15s ease}
+.bgm-btn:hover{border-color:#ffe3a0; transform:translateY(-2px)}
+.bgm-btn .eq{display:inline-flex; align-items:flex-end; gap:2.5px; height:16px; width:20px}
+.bgm-btn .eq i{display:block; width:3px; height:4px; border-radius:2px; background:var(--gold); opacity:.55; transition:height .2s ease}
+.bgm-btn.playing .eq i{opacity:1; animation:eq .9s ease-in-out infinite}
+.bgm-btn.playing .eq i:nth-child(1){animation-delay:-.1s}
+.bgm-btn.playing .eq i:nth-child(2){animation-delay:-.45s}
+.bgm-btn.playing .eq i:nth-child(3){animation-delay:-.25s}
+.bgm-btn.playing .eq i:nth-child(4){animation-delay:-.65s}
+@keyframes eq{0%,100%{height:4px} 50%{height:15px}}
+.bgm-btn .lbl{line-height:1}
+.bgm-btn .note{display:none; font-size:13px; line-height:1; color:var(--gold)}
+@media (max-width:420px){ .bgm-btn .note{display:inline} }
+.bgm-btn[aria-pressed="false"]{color:var(--muted); border-color:var(--line2)}
+.bgm-btn[aria-pressed="false"] .eq i{background:var(--muted)}
+@media (max-width:420px){ .bgm-btn .lbl{display:none} .bgm-btn{padding:8px 11px} }
+
+.reveal{opacity:0; transform:translateY(16px); transition:opacity .65s ease, transform .65s ease}
+.reveal.in{opacity:1; transform:none}
+
+@media (max-width:420px){
+  .sw-body{padding:13px 12px 18px}
+  .sw-top{gap:10px}
+  .sw-portrait{max-width:220px; margin:0 auto}
+  .stg-btn b{font-size:14px}
+  .stg-btn{padding:10px 2px 8px}
+}
+</style>
+</head>
+<body class="gate-open">
+<div id="stars" aria-hidden="true"></div>
+
+<!-- ================= 교문 (GATE) ================= -->
+<div class="gate" id="gate" role="dialog" aria-modal="true" aria-label="성도 아카데미 교문">
+  <div class="gate-inner">
+    <div class="gate-txt">
+      <span class="gate-kicker">✦ 聖圖學院 · 성도 고원</span>
+      <h1>성도 아카데미</h1>
+      <p class="gate-sub">하루 스무 시간이 밤인 땅. <b>성도식은 거절하지 않는다 — 단 한 번도.</b></p>
+      <button class="gate-btn" id="openGate" type="button">✦ 봉인을 풀고 교문 열기</button>
+      <button class="gate-skip" id="skipGate" type="button">연출 건너뛰기</button>
+    </div>
+    <div class="gate-art">
+      <img src="https://pomf2.lain.la/f/1giv0w1g.png" alt="성도 아카데미 — 학생회장 신시아" width="864" height="1152" fetchpriority="high" decoding="async" referrerpolicy="no-referrer">
+    </div>
+  </div>
+  <div class="gate-letter" id="gateLetter">
+    <div class="letter-card">
+      <span class="letter-seal">✦</span>
+      <p class="letter-k">CERTIFICATE OF ADMISSION</p>
+      <h2>성도 아카데미 입학 허가서</h2>
+      <p class="l-big">신입생 <b>귀하</b></p>
+      <p>귀하는 성도 아카데미의 입학을 허가받았습니다.</p>
+      <p class="l-meta">성도식 · 경지 <b>미측정</b> · 성좌 미계약</p>
+      <p class="l-sign">성도 아카데미 학생회장 — 신시아</p>
+      <button class="gate-btn" id="enterGate" type="button">입학하다 →</button>
+    </div>
+  </div>
+  <p class="gate-tip">화면을 누르면 바로 입장합니다</p>
+</div>
+
+<!-- ================= TOPBAR ================= -->
+<header class="topbar">
+  <div class="topbar-in">
+    <a class="brand" href="#top"><span>✦</span><span class="bn">성도 아카데미</span></a>
+    <nav class="nav" aria-label="색인">
+      <a href="#world">세계관</a>
+      <a href="#guide">입학 안내</a>
+      <a href="#students">학생 명부</a>
+      <a href="#strongest">최강자</a>
+      <a href="#relations">관계도</a>
+      <a href="#dlc" class="nav-dlc">DLC 2편</a>
+      <a href="#outro">마무리</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+<!-- ================= HERO ================= -->
+<section class="hero" aria-label="소개">
+  <div class="wrap hero-grid">
+    <div class="hero-txt">
+      <span class="eyebrow">CRACK ORIGINAL · 아카데미 판타지</span>
+      <h1><span class="l1">별을 못 보고</span><span class="l2">성도 아카데미에 입학했다</span></h1>
+      <p class="oneliner"><span class="tagline">[👤23인｜아카데미·판타지·능력·로맨스·코미디]</span> 별을 못 본 신입생의 자리에서, 스물세 개의 별과 스무 시간의 밤이 시작된다.</p>
+      <p class="intro">하루 스무 시간이 밤인 고원, 별자리와 계약해 성술을 쓰는 아이들이 모이는 4년제 ‘성도 아카데미’. 입학식 날, 모두의 머리 위에 별이 떠오르는데 — 유독 당신의 차례에만 천구의가 침묵했다. 별을 못 본 신입생. 경지: 미측정.</p>
+      <div class="chips" aria-label="태그">
+        <span>#성도아카데미</span><span>#별자리능력</span><span>#아카데미</span><span>#판타지</span><span>#시뮬레이션</span><span>#로맨스</span><span>#코미디</span><span>#성장</span><span>#능력물</span><span>#23인</span>
+      </div>
+      <div class="cta">
+        <a class="btn dlc-cta" href="#dlc">✦ 확장편 DLC 2편 보기</a>
+        <a class="btn gold" href="#students">학생 명부 23인</a>
+        <a class="btn" href="#guide">입학 안내 읽기</a>
+      </div>
+      <div class="stat-row" aria-label="한눈에">
+        <div class="stat"><b>23인</b><span>캐릭터 (여 15 · 남 8)</span></div>
+        <div class="stat"><b>2편</b><span>확장편 DLC</span></div>
+        <div class="stat"><b>5단계</b><span>경지 성아→천좌</span></div>
+        <div class="stat"><b>11종</b><span>단축어</span></div>
+      </div>
+    </div>
+    <figure class="hero-cover">
+      <div class="frame">
+        <span class="float-badge">DLC 2편 수록 ✦</span>
+        <img src="https://pomf2.lain.la/f/1giv0w1g.png" alt="「별을 못 보고 성도 아카데미에 입학했다」 표지 — 은발의 학생회장 신시아" width="864" height="1152" decoding="async" referrerpolicy="no-referrer">
+        <span class="float-badge2">작가 · 별을 긷는 밤</span>
+      </div>
+      <figcaption><span><b>표지</b> — 학생회장 신시아 · 단독 표지</span><span>전체 이용가</span></figcaption>
+    </figure>
+  </div>
+
+  <a class="dlc-ribbon" href="#dlc" aria-label="확장편 DLC 2편 섹션으로 이동">
+    <span class="r-imgs"><img src="https://pomf2.lain.la/f/w7832gp5.png" alt="" width="44" height="59" loading="lazy" decoding="async" referrerpolicy="no-referrer"><img src="https://pomf2.lain.la/f/lgqukysb.png" alt="" width="44" height="59" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span>
+    <span class="r-txt">
+      <span class="r-k"><em>NEW</em> EXPANSION STORIES · 확장편 DLC 2편</span>
+      <strong>「무성지대」 · 「관측자」 — 본편 대화창에 단축어를 입력하면 그대로 이어집니다</strong>
+      <span class="r-codes">/무성지대 · /관측자 — 기억·관계·호감도 승계</span>
+    </span>
+    <span class="r-go">DLC 보기 →</span>
+  </a>
+</section>
+
+<div class="divider"></div>
+
+<!-- ================= 세계관 ================= -->
+<section id="world">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="sec-kicker">WORLD · 01</p>
+      <h2>세계관 — <em>스무 시간의 밤</em>, 그리고 스물세 개의 별</h2>
+      <p class="sub">하루 스무 시간이 밤인 성도 고원. 성도식에서 별을 보지 못한 신입생의 자리에서, 스물세 명의 별이 저마다 다른 규칙으로 살아 움직인다.</p>
+    </div>
+
+    <div class="grid2">
+      <div class="panel">
+        <h3 class="blk"><span class="n">01</span> 성도 고원 — 하루 스무 시간이 밤</h3>
+        <p class="lead"><b>성도 고원(星圖高原)</b> — 대륙 북쪽, 해발 삼천 미터. 하루 24시간 중 <b>20시간이 밤</b>이다. 해는 오후 두 시에 잠깐 떴다가 네 시간 만에 진다. 짧은 낮에는 온실과 지하 수로로 농사를 짓고, 긴 밤에는 별이 하늘을 가득 덮는다.</p>
+        <p class="lead"><b>성도 아카데미(星圖學院)</b> — 고원 가장 높은 ‘관성단(觀星壇)’ 위에 세워진 4년제 학원. 대륙 곳곳에서 별을 볼 수 있는 아이들이 모인다. 학생 480명, 교직원 40여 명.</p>
+        <div class="pill-set">
+          <span><b>초저녁</b> 21시~자정</span>
+          <span><b>한밤</b> 자정~4시</span>
+          <span><b>새벽</b> 4시~8시</span>
+        </div>
+        <p class="lead" style="margin-top:10px">수업은 밤에 열리고 <b>동이 트면 종례</b>한다. “오늘 밤 어디 갈래?”가 이 학교의 인사말이 된다.</p>
+        <p class="lead"><b>무성일(無星夜)</b> — 한 달에 한 번, 하늘의 별이 모두 구름 뒤로 숨는 밤. <b>성술이 전부 멈춘다.</b> 아카데미는 그날 체술·지형 훈련을 하고, 학생들은 별을 못 쓰니 그냥 평범한 청춘처럼 놀거나 고백을 한다.</p>
+      </div>
+
+      <div class="panel">
+        <h3 class="blk"><span class="n">02</span> 별이 꺼진다 — 성도 역행 D-180</h3>
+        <p class="lead">몇 달 전부터 밤하늘의 별이 하나씩 <b>꺼지고</b> 있다. 별이 꺼지면 그 별자리 계약자의 성술이 사라진다. 별이 꺼질 때마다 대성도식에 금이 가고, 아카데미 어딘가의 ‘별의 무덤’에 불이 붙는다.</p>
+        <p class="lead"><b>⏳ 성도 역행 D-180</b> — 300년마다 한 번, 하늘의 성도가 거꾸로 흐르는 밤. 전설에는 그날 ‘<b>번 없는 별</b>’이 떨어지고, 그걸 잡는 자가 ‘<b>제13궁</b>’이 된다고 적혀 있다. 아카데미는 같은 날 ‘<b>식성(蝕星)</b>’이 깨어난다는 기록을 지워 버렸다.</p>
+        <div class="acts">
+          <div class="act"><span class="dday">1막 · D-180~135</span><h4>빈 성도식</h4><p>입학·성도식 침묵·‘별 못 본 신입’ 소문. 첫 성술 실기와 첫 대련. 끝: 첫 별이 꺼지고 대성도식에 금.</p></div>
+          <div class="act"><span class="dday">2막 · D-135~90</span><h4>꺼지는 별</h4><p>첫 별 실종 현장(관측부 합류), 성도전 예선·본선, 꺼진 별 일곱과 제물 의식 → ‘번 없는 별’ 첫 조각.</p></div>
+          <div class="act"><span class="dday">3막 · D-90~45</span><h4>식성회</h4><p>300년 전 진실, 빌런 3인. 끝: 열두 별이 꺼지고 하늘이 역행하기 시작한다.</p></div>
+          <div class="act"><span class="dday">4막 · D-45~0</span><h4>성도 역행</h4><p>D-0 밤 식성 강림, 배후 ‘관측자’와 ‘절대 관측’. 다섯 갈래 엔딩의 선택.</p></div>
+        </div>
+        <p class="lead" style="margin-top:10px">엔딩 5갈래</p>
+        <div class="endings">
+          <span>제13궁 <small>조각+연결 80↑</small></span>
+          <span>별의 수호자 <small>신뢰 70↑</small></span>
+          <span>도주 <small>호감 90↑</small></span>
+          <span>식성 계승 <small>식성회 루트</small></span>
+          <span>평범한 별 <small>성술 반납</small></span>
+        </div>
+      </div>
+    </div>
+
+    <div class="panel" style="margin-top:14px">
+      <h3 class="blk"><span class="n">03</span> 식성회 — 아카데미에 숨어든 세 사람</h3>
+      <p class="lead">빌런 3인은 세계관에서 가장 강한 축이다. 교내 상석은 <b>교무처장 레지나</b>, 학생 첩자는 <b>3년 밤당번 실라스</b>, 외부 사도는 <b>관성대 파견 감사관으로 위장한 다프네</b>. “꺼지는 별은 제물일 뿐”이라 말하지만, 속은 열쇠를 찾는 쪽이다. 규칙의 허점을 파고들면 — 다른 별을 덧그리기, 쫓는 마음을 접기, 이름을 감추기 — 학생도 이길 수 있다. 이름을 누르면 상태창이 열린다.</p>
+      <div class="cult"><button class="cult-card open-status" type="button" data-idx="0"><img src="https://pomf2.lain.la/f/vpzai6b1.png" alt="레지나" width="864" height="1152" loading="lazy" decoding="async" referrerpolicy="no-referrer"><span><em>개념급 · 세계 최강 · 교무처장</em><b>레지나</b><i>페이크 스카이</i><small>아카데미 하늘 전체의 오감을 지운다 — 다 지우면 세상에서 ‘없는 것’이 된다.</small></span></button><button class="cult-card open-status" type="button" data-idx="4"><img src="https://pomf2.lain.la/f/ycwm3y3y.png" alt="실라스" width="864" height="1152" loading="lazy" decoding="async" referrerpolicy="no-referrer"><span><em>사기급 · 식성회 첩자 · 3년 밤당번</em><b>실라스</b><i>캐터스트로프</i><small>인지·추격한 자와 구역 일대에 재앙이 내린다 — 쫓는 마음을 접으면 붙지 않는다.</small></span></button><button class="cult-card open-status" type="button" data-idx="3"><img src="https://pomf2.lain.la/f/gej46fr7.png" alt="다프네" width="864" height="1152" loading="lazy" decoding="async" referrerpolicy="no-referrer"><span><em>사기급 · 식성회 사도 · 감사관 위장</em><b>다프네</b><i>네임 테이커</i><small>별의 진명을 부르면 하늘이 별을 끌어내려 전장에 유성우로 떨어뜨린다.</small></span></button></div>
+    </div>
+  </div>
+  <div class="divider"></div>
+</section>
+
+<!-- ================= 성도 아카데미 안내 ================= -->
+<section id="guide">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="sec-kicker">GUIDE · 02</p>
+      <h2>성도 아카데미 안내 — <em>별을 받는 법</em>부터 배운다</h2>
+      <p class="sub">성도식의 원리, 경지 5단계, 성술 규칙, 학교의 시설과 세력, 그리고 단축어 11종까지. 입학 전에 읽어 두면 좋은 안내서.</p>
+    </div>
+
+    <div class="panel">
+      <h3 class="blk"><span class="n">A</span> 성도식의 원리 — 천구의가 별을 비추는 의식</h3>
+      <div class="steps">
+        <div class="step"><div class="sn">1</div><h4>천구의가 별을 비춘다</h4><p>12세가 되면 관성대에서 성도식을 치른다. 천구의에 손을 얹으면 하늘에 있는 별자리 중 하나가 빛으로 응답한다.</p></div>
+        <div class="step"><div class="sn">2</div><h4>별을 본 아이에게 ‘성술’이 깃든다</h4><p>그 별이 그 아이만의 별자리, ‘수호성좌(수호 별자리)’가 된다. 별자리마다 하나씩 있는 고유의 ‘규칙’이 그 아이의 손에 성술로 깃든다. 별은 새로 생기는 게 아니라, 원래 하늘에 있는 별이 자신을 봐 주는 것이다.</p></div>
+        <div class="step"><div class="sn">3</div><h4>대성도식에서 다시 맞는다</h4><p>입학 후 열흘 안에 대천문관의 대성도식에서 한 번 더. 성도식은 거절하지 않는다 — 단 한 번도.</p></div>
+      </div>
+      <div class="silence">오늘, <b>당신의 차례에만 천구의가 침묵했다.</b> 별을 못 봤으니 성술도 없다. 경지 칸에는 <b>‘미측정’</b> — 경지를 재는 계측기 ‘성광계’로 재려 하면 매번 오류·폭주가 난다. 플레이어는 고정 신분·경지·능력이 없다: 이름·외형·성격·출신을 자유롭게 정하고, 별자리는 용자리·백조·페가수스·여우·미정 중에 고르거나 직접 입력해도 되고, 능력 없이 머리와 관계로 이겨도 된다.</div>
+    </div>
+
+    <div class="grid2" style="margin-top:14px">
+      <div class="panel">
+        <h3 class="blk"><span class="n">B</span>성도 아카데미의 여섯 자리 — 학교 시설</h3>
+        <ul class="kv-list">
+          <li><b>대천문관</b><span>중앙의 거대한 돔. 입학식·성도식·성도전 본선이 열리고, 돔 안쪽은 항상 밤하늘이다. 한가운데에 대성도식(천구의).</span></li>
+          <li><b>칠성탑</b><span>일곱 관측탑. 성술 실기·관측·대련장. 탑마다 시간대와 계절이 다르다.</span></li>
+          <li><b>성도 전당</b><span>학생회·강의동. 별자리 문양의 스테인드글라스가 밤마다 저절로 빛난다.</span></li>
+          <li><b>별자리동</b><span>기숙사. 창문이 별자리 모양으로 뚫려 있다.</span></li>
+          <li><b>옥상 별정원</b><span>사철 지지 않는 ‘별꽃’이 피는 정원. 밤 산책과 고백의 장소.</span></li>
+          <li><b>무성일 훈련장</b><span>지하. 별이 숨는 밤을 대비한 맨몸 훈련실.</span></li>
+        </ul>
+      </div>
+      <div class="panel">
+        <h3 class="blk"><span class="n">C</span>네 갈래 세력 — 학교를 움직이는 사람들</h3>
+        <div class="rules">
+          <div class="rule"><h4>학생회</h4><p>회장 <b>신시아</b> · 부회장 <b>엘리자</b> · 총무 <b>시릴</b>. 학생 자치, 성도식 진행, 대련 대회 운영.</p></div>
+          <div class="rule"><h4>관측부</h4><p>부장 <b>엘리자</b> · 부부장 <b>리디아</b> · 부원 <b>젬마·토비·테사</b>. 별이 꺼지는 것을 제일 먼저 알아차린 곳.</p></div>
+          <div class="rule"><h4>성술대련부</h4><p>대표 <b>루시안</b> · <b>카르멘</b> · <b>펠릭스</b> · <b>로빈</b>. 학기마다 ‘성도전’을 준비한다.</p></div>
+          <div class="rule"><h4>성광회</h4><p>별을 신으로 모시는 교단의 교내 분원. 대표 <b>수잔나</b>. 금서실과 별의 장례를 담당한다.</p></div>
+        </div>
+        <p class="lead" style="margin-top:10px">교직원 — 교무처장 <b>레지나</b>(개념급), 관측학 강사 <b>일레인</b>, 관측부 조교 <b>올리버</b>, 대천문관 사서 <b>비올렛</b>. 일상 이벤트: 성도전 · 유성우 축제 · 무성일 · 연결의 밤.</p>
+      </div>
+    </div>
+
+    <div class="panel" style="margin-top:14px">
+      <h3 class="blk" id="guide-stage"><span class="n">D</span> 경지(星界) 체계 — 다섯 계단을 눌러 올라가 보세요</h3>
+      <p class="lead">성술의 높이는 ‘경지’로 잰다. 별 하나가 싹을 틔운 것에서 하늘의 자리에 오르기까지 다섯 계단. 숙련도 0~100%를 채우면 ‘별의 인도’를 받아 다음 경지로 오르고, <b>숙련 100%에 승단</b>한다. 단계를 누르면 그 자리의 조건·효과·인물이 열린다.</p>
+      
+    <div class="stg-rail" role="tablist" aria-label="경지 5단계"><button class="stg-btn" type="button" data-stage="아"><span class="stg-han">星芽</span><b>성아</b></button><button class="stg-btn" type="button" data-stage="운"><span class="stg-han">星雲</span><b>성운</b></button><button class="stg-btn" type="button" data-stage="궤"><span class="stg-han">星軌</span><b>성궤</b></button><button class="stg-btn" type="button" data-stage="해"><span class="stg-han">星海</span><b>성해</b></button><button class="stg-btn" type="button" data-stage="좌"><span class="stg-han">天座</span><b>천좌</b></button></div>
+    <div class="stg-panels">
+        <div class="stg-panel" data-panel="아" hidden>
+          <div class="stg-head">
+            <span class="stg-tag">입문 단계</span>
+            <h4><span class="stg-han">星芽</span> 성아</h4>
+            <p class="stg-desc">별이 싹을 틔운 단계. 12세 성도식에서 별이 응답하면 대개 여기서 시작한다.</p>
+          </div>
+          <div class="stg-cols">
+            <div><h5>조건</h5><ul><li>숙련도 0~100%에서 승단</li><li>성도식에서 별이 밝게 응답할수록 시작 경지가 높다(대개 성아)</li></ul></div>
+            <div><h5>효과 · 스케일</h5><ul><li>성술 1개, 개인~건물 단위</li><li>성벽 하나 수준 — 입문끼리 승부가 나고 중위에게는 한 수에 제압된다</li></ul></div>
+          </div>
+          <div class="stg-people-wrap"><h5>이 경지의 인물 <small>5인</small></h5><div class="stg-people"><button class="ppl open-status" type="button" data-idx="18">노라<small>성아 · 입문</small></button><button class="ppl open-status" type="button" data-idx="19">테사<small>성아 · 입문</small></button><button class="ppl open-status" type="button" data-idx="20">나이아<small>성아 · 입문</small></button><button class="ppl open-status" type="button" data-idx="21">토비<small>성아 · 입문</small></button><button class="ppl open-status" type="button" data-idx="22">아셔<small>성아 · 입문</small></button></div></div>
+        </div>
+        <div class="stg-panel" data-panel="운" hidden>
+          <div class="stg-head">
+            <span class="stg-tag">전술 단계</span>
+            <h4><span class="stg-han">星雲</span> 성운</h4>
+            <p class="stg-desc">별의 구름을 부리는 단계. 응용 술식 하나로 ‘별의 장(場)’을 만든다.</p>
+          </div>
+          <div class="stg-cols">
+            <div><h5>조건</h5><ul><li>성아에서 숙련 100% → ‘별의 인도’로 승단</li><li>2~3학년 상위·실전 조장 다수</li></ul></div>
+            <div><h5>효과 · 스케일</h5><ul><li>응용 술식 1개 · ‘별의 장(場)’ 형성</li><li>광장~거리 단위 — 최상위에게는 벽이 있고, 입문 여럿은 이긴다</li></ul></div>
+          </div>
+          <div class="stg-people-wrap"><h5>이 경지의 인물 <small>6인</small></h5><div class="stg-people"><button class="ppl open-status" type="button" data-idx="10">마벨<small>성운 · 최상위</small></button><button class="ppl open-status" type="button" data-idx="13">젬마<small>성운 · 중위</small></button><button class="ppl open-status" type="button" data-idx="14">오데트<small>성운 · 중위</small></button><button class="ppl open-status" type="button" data-idx="15">수잔나<small>성운 · 중위</small></button><button class="ppl open-status" type="button" data-idx="16">비올렛<small>성운 · 중위</small></button><button class="ppl open-status" type="button" data-idx="17">로빈<small>성운 · 중위</small></button></div></div>
+        </div>
+        <div class="stg-panel" data-panel="궤" hidden>
+          <div class="stg-head">
+            <span class="stg-tag">규칙 해석 단계</span>
+            <h4><span class="stg-han">星軌</span> 성궤</h4>
+            <p class="stg-desc">별의 궤도를 그어 규칙을 비트는 단계. 상성과 규칙 해석의 싸움이 시작된다.</p>
+          </div>
+          <div class="stg-cols">
+            <div><h5>조건</h5><ul><li>성운에서 숙련 100% → 승단</li><li>졸업반 최상위·교사 다수</li></ul></div>
+            <div><h5>효과 · 스케일</h5><ul><li>응용 술식 2개 · 규칙 해석</li><li>도시~하늘 단위 — 중위·입문 여럿을 한 수에 쓸어낸다</li></ul></div>
+          </div>
+          <div class="stg-people-wrap"><h5>이 경지의 인물 <small>9인</small></h5><div class="stg-people"><button class="ppl open-status" type="button" data-idx="2">신시아<small>성궤 · 개념급 · 학생 최강</small></button><button class="ppl open-status" type="button" data-idx="5">엘리자<small>성궤 · 최상위</small></button><button class="ppl open-status" type="button" data-idx="6">카르멘<small>성궤 · 최상위</small></button><button class="ppl open-status" type="button" data-idx="8">리디아<small>성궤 · 최상위</small></button><button class="ppl open-status" type="button" data-idx="7">시릴<small>성궤 · 최상위</small></button><button class="ppl open-status" type="button" data-idx="9">루시안<small>성궤 · 최상위</small></button><button class="ppl open-status" type="button" data-idx="11">펠릭스<small>성궤 · 최상위</small></button><button class="ppl open-status" type="button" data-idx="12">올리버<small>성궤 · 최상위</small></button><button class="ppl open-status" type="button" data-idx="4">실라스<small>성궤 · 사기급 · 식성회 첩자</small></button></div></div>
+        </div>
+        <div class="stg-panel" data-panel="해" hidden>
+          <div class="stg-head">
+            <span class="stg-tag">개념 지배 단계</span>
+            <h4><span class="stg-han">星海</span> 성해</h4>
+            <p class="stg-desc">별의 바다를 통째로 부르는 단계. 빛·시간·하늘 같은 ‘개념’을 직접 다룬다.</p>
+          </div>
+          <div class="stg-cols">
+            <div><h5>조건</h5><ul><li>성궤에서 숙련 100% → 승단</li><li>교사·특성 소유자·전설의 전직자</li></ul></div>
+            <div><h5>효과 · 스케일</h5><ul><li>개념 지배, 대륙~행성 단위</li><li>아카데미 교사 일레인, 교무처장 레지나, 사도 다프네가 이 자리</li></ul></div>
+          </div>
+          <div class="stg-people-wrap"><h5>이 경지의 인물 <small>3인</small></h5><div class="stg-people"><button class="ppl open-status" type="button" data-idx="1">일레인<small>성해 · 개념급 · 세계 2위</small></button><button class="ppl open-status" type="button" data-idx="0">레지나<small>성해 · 개념급 · 세계 최강</small></button><button class="ppl open-status" type="button" data-idx="3">다프네<small>성해 · 사기급 · 식성회 사도</small></button></div></div>
+        </div>
+        <div class="stg-panel" data-panel="좌" hidden>
+          <div class="stg-head">
+            <span class="stg-tag">전설 단계</span>
+            <h4><span class="stg-han">天座</span> 천좌</h4>
+            <p class="stg-desc">하늘의 자리에 앉는다. 하늘을 다시 쓴다 — 세계 단위.</p>
+          </div>
+          <div class="stg-cols">
+            <div><h5>조건</h5><ul><li>300년에 한둘, 전설</li><li>이 시대 23인 가운데 천좌는 없다 — 하늘 너머의 ‘관측자’가 천좌급으로 불린다</li></ul></div>
+            <div><h5>효과 · 스케일</h5><ul><li>하늘을 다시 쓴다, 세계 단위</li><li>관측자의 「절대 관측」: 눈으로 지목한 대상을 ‘이미 정해진 사실’로 굳힌다</li></ul></div>
+          </div>
+          <div class="stg-people-wrap"><h5>이 경지의 인물 <small>0인</small></h5><p class="stg-none">이 자리에 오른 23인은 없다 — 전설의 영역.</p></div>
+        </div></div>
+      <div class="scale-mini">
+        <b>스케일 서열</b>
+        <a class="c" href="#strongest">개념급 3 — 레지나 &gt; 일레인 &gt; 신시아</a><i>›</i>
+        <a class="s" href="#students" data-open="다프네">사기급 2 — 다프네 · 실라스</a><i>›</i>
+        <span><b>최상위 8</b> 엘리자·시릴·루시안·리디아·카르멘·마벨·펠릭스·올리버</span><i>›</i>
+        <span><b>중위 5</b> 젬마·오데트·수잔나·비올렛·로빈</span><i>›</i>
+        <span><b>입문 5</b> 노라·테사·나이아·토비·아셔</span>
+      </div>
+      <p class="lead" style="margin-top:8px">강자일수록 대가와 약점이 뚜렷하다 — 비늘 일곱 장, 하루 세 번, 왕관이 기울면 끝. 규칙의 파급은 도시·전장·하늘급.</p>
+    </div>
+
+    <div class="panel" style="margin-top:14px">
+      <h3 class="blk"><span class="n">E</span> 성술(星術) — 규칙을 가진 기묘한 능력</h3>
+      <div class="rules">
+        <div class="rule"><h4>✦ 규칙은 절대적이다</h4><p>「토끼」는 뛰면 반드시 착지하고, 「궁수」는 쏜 화살이 반드시 무언가에 맞는다. 규칙을 어떻게 해석하고 비트느냐가 싸움의 전부다.</p></div>
+        <div class="rule"><h4>✦ 관측 → 계산 → 발동</h4><p>별의 위치와 남중을 맞추면 성술이 터진다. 성술을 펼치는 발동 순간에만 계약자의 곁에 자기 별(성좌 모양)이 잠깐 떠오른다 — 별을 못 본 당신에겐 뜨는 별이 없다.</p></div>
+        <div class="rule"><h4>✦ 필살</h4><p>가장 강한 술식에 이름을 붙여 부른다(「중력 붕괴」·「정각」·「역린」). 이름을 부르면 규칙이 최대로 펼쳐지고, 한 번 쓰면 성력이 크게 빠진다. 필살만 이름을 부른다.</p></div>
+        <div class="rule"><h4>✦ 성력 0~100</h4><p>성술의 연료. 밤과 별 관측으로 회복하고, 0이면 성술이 멈춘다.</p></div>
+        <div class="rule"><h4>✦ 성휘 0~100%</h4><p>별의 기질에 맞게 행동하면 빛이 쌓이고(사자=정면돌파, 천칭=공평, 여우=재치, 백조=조화, 뱀=인내), 100%에 <b>성휘 개방</b> — 잠깐 한 경지 위처럼 펼쳐진다. 별을 거스르면 식는다.</p></div>
+        <div class="rule"><h4>✦ 성도 연결(궁합) 0~100</h4><p>두 사람의 별자리가 하늘에서 이어지면 <b>쌍성 술식</b>이 열린다. 30 이상이면 후보, 70 이상이면 개방. 학생들은 ‘연결 상대’를 연애 다음으로 진지하게 여긴다.</p></div>
+      </div>
+      <div class="quote-line">“네 규칙은 ‘반드시 맞는다’고 했지, ‘맞을 대상’은 정하지 않았잖아.”<small>— 대련장에서 오가는 말. 이 이야기의 승부는 화력이 아니라 규칙 해석의 수싸움이다.</small></div>
+    </div>
+
+    <div class="panel" style="margin-top:14px">
+      <h3 class="blk" id="guide-shortcuts"><span class="n">F</span> 단축어 11종 — 복사해서 그대로 입력</h3>
+      <p class="lead">본편 단축어 9종 + 확장편 2종. 단축어를 입력한 뒤에도 상태창(info 7줄)은 그대로 유지된다.</p>
+      <div class="grid-label"><h3><em>본편</em> 9종</h3></div>
+      <ul class="cmd-grid"><li class="cmd"><div class="cmd-main"><code>/대나무숲</code><button class="copy" type="button" data-copy="/대나무숲" aria-label="/대나무숲 복사">복사</button></div><p>익명 게시판 — 방금 벌어진 일에 댓글 5~7개가 달린다</p></li>
+<li class="cmd"><div class="cmd-main"><code>/단톡방 [방]</code><button class="copy" type="button" data-copy="/단톡방 [방]" aria-label="/단톡방 [방] 복사">복사</button></div><p>학생회·기숙사·동기방 — 화자명 굵게 5~8줄</p></li>
+<li class="cmd"><div class="cmd-main"><code>/인사기록부 [이름]</code><button class="copy" type="button" data-copy="/인사기록부 [이름]" aria-label="/인사기록부 [이름] 복사">복사</button></div><p>경지·능력·호감도·경계/신뢰 확인 (비밀은 호감 50↑)</p></li>
+<li class="cmd"><div class="cmd-main"><code>/성도지도</code><button class="copy" type="button" data-copy="/성도지도" aria-label="/성도지도 복사">복사</button></div><p>오늘 밤 하늘과 D-day</p></li>
+<li class="cmd"><div class="cmd-main"><code>/내성도</code><button class="copy" type="button" data-copy="/내성도" aria-label="/내성도 복사">복사</button></div><p>내 성술·숙련도·승단 조건</p></li>
+<li class="cmd"><div class="cmd-main"><code>/요약</code><button class="copy" type="button" data-copy="/요약" aria-label="/요약 복사">복사</button></div><p>지금까지의 이야기 요약</p></li>
+<li class="cmd"><div class="cmd-main"><code>/사칭방지</code><button class="copy" type="button" data-copy="/사칭방지" aria-label="/사칭방지 복사">복사</button></div><p>다른 이가 나를 사칭하지 못하게</p></li>
+<li class="cmd"><div class="cmd-main"><code>/디버그</code><button class="copy" type="button" data-copy="/디버그" aria-label="/디버그 복사">복사</button></div><p>상태·수치 확인</p></li>
+<li class="cmd"><div class="cmd-main"><code>/OOC</code><button class="copy" type="button" data-copy="/OOC" aria-label="/OOC 복사">복사</button></div><p>작품 밖 이야기</p></li></ul>
+      <div class="grid-label"><h3><em>DLC</em> 확장편 2종 — 입력하면 그대로 확장편으로</h3><p>본편의 기억·관계·호감도가 그대로 이어집니다</p></div>
+      <ul class="cmd-grid"><li class="cmd dlc-cmd"><div class="cmd-main"><code>/무성지대</code><button class="copy gold" type="button" data-copy="/무성지대" aria-label="/무성지대 복사">복사</button></div><p>확장편 1 — 새 학기, 무성지대에서 온 전학생 6인</p></li>
+<li class="cmd dlc-cmd"><div class="cmd-main"><code>/관측자</code><button class="copy gold" type="button" data-copy="/관측자" aria-label="/관측자 복사">복사</button></div><p>확장편 2 — 빈 구멍이 커진 밤, 최종 보스 ‘관측자’</p></li></ul>
+    </div>
+  </div>
+  <div class="divider"></div>
+</section>
+
+<!-- ================= 학생 명부 ================= -->
+<section id="students">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="sec-kicker">ROSTER · 03</p>
+      <h2>학생 명부 <em>23인</em> — 스물세 개의 얼굴</h2>
+      <p class="sub">여 15 · 남 8, 전원 미남미녀. <b>초상을 누르면 그 사람의 상태창</b>이 열린다 — 이미지·등급(경지)·능력명과 능력 설명·성격·외모·말투·한 마디가 모두 들어 있다. <b>상위 10인</b>(개념급 3 · 사기급 2 · 최상위 5)이 앞자리와 금빛 테두리로 먼저 보인다.</p>
+    </div>
+
+    <div class="filters" role="group" aria-label="학생 명부 필터">
+      <div class="fgroup">
+        <span class="fl">성별</span>
+        <button class="fbtn on" type="button" data-f="gender" data-v="all">전체 23</button>
+        <button class="fbtn" type="button" data-f="gender" data-v="f">여성 ♀ 15</button>
+        <button class="fbtn" type="button" data-f="gender" data-v="m">남성 ♂ 8</button>
+      </div>
+      <div class="fgroup">
+        <span class="fl">등급</span>
+        <button class="fbtn on" type="button" data-f="tier" data-v="all">전체</button>
+        <button class="fbtn" type="button" data-f="tier" data-v="top10">상위 10인</button>
+        <button class="fbtn" type="button" data-f="tier" data-v="concept">개념급 3</button>
+        <button class="fbtn" type="button" data-f="tier" data-v="saga">사기급 2</button>
+        <button class="fbtn" type="button" data-f="tier" data-v="high">최상위 8</button>
+        <button class="fbtn" type="button" data-f="tier" data-v="mid">중위 5</button>
+        <button class="fbtn" type="button" data-f="tier" data-v="entry">입문 5</button>
+      </div>
+      <span class="fcount" id="fcount">표시 <b>23</b> / 23인</span>
+    </div>
+
+    <div class="grid-label"><h3><em>상위 10인</em></h3><p>개념급 3 — 레지나 · 일레인 · 신시아 ｜ 사기급 2 — 다프네 · 실라스 ｜ 최상위 5 — 엘리자 · 카르멘 · 시릴 · 리디아 · 루시안</p></div>
+    <div class="portrait-grid" id="pgrid">
+<button class="pcard featured" type="button" data-idx="0" data-gender="f" data-tier="concept" data-featured="1" aria-label="레지나 상태창 열기"><img src="https://pomf2.lain.la/f/vpzai6b1.png" alt="레지나 — 허리 아래까지 곧게 흐르는 짙은 자줏빛 흑발" width="864" height="1152" loading="lazy" decoding="async" referrerpolicy="no-referrer"><span class="pc-top"><span class="pc-tier t-concept">세계 최강</span><span class="pc-sex f">♀</span></span><span class="pc-ribbon">상위 10인</span><span class="pc-foot"><b>레지나</b><small>교무처장 · 성도식 주례 · 29세</small><em>성해 · 페이크 스카이</em></span></button><button class="pcard featured" type="button" data-idx="1" data-gender="f" data-tier="concept" data-featured="1" aria-label="일레인 상태창 열기"><img src="https://pomf2.lain.la/f/ehdc0i1i.png" alt="일레인 — 발등까지 오는 백금발 롱 스트레이트" width="864" height="1152" loading="lazy" decoding="async" referrerpolicy="no-referrer"><span class="pc-top"><span class="pc-tier t-concept">세계 2위</span><span class="pc-sex f">♀</span></span><span class="pc-ribbon">상위 10인</span><span class="pc-foot"><b>일레인</b><small>관측학 강사 · 26세</small><em>성해 · 제로 아워</em></span></button><button class="pcard featured" type="button" data-idx="2" data-gender="f" data-tier="concept" data-featured="1" aria-label="신시아 상태창 열기"><img src="https://pomf2.lain.la/f/lugzwg7r.png" alt="신시아 — 등 중간까지 물결치는 은발 롱웨이브" width="864" height="1152" loading="lazy" decoding="async" referrerpolicy="no-referrer"><span class="pc-top"><span class="pc-tier t-concept">학생 최강</span><span class="pc-sex f">♀</span></span><span class="pc-ribbon">상위 10인</span><span class="pc-foot"><b>신시아</b><small>3학년 · 학생회장</small><em>성궤 · 이벤트 호라이즌</em></span></button><button class="pcard featured" type="button" data-idx="3" data-gender="f" data-tier="saga" data-featured="1" aria-label="다프네 상태창 열기"><img src="https://pomf2.lain.la/f/gej46fr7.png" alt="다프네 — 허리 아래까지 물결치는 밤자주색 장발" width="864" height="1152" loading="lazy" decoding="async" referrerpolicy="no-referrer"><span class="pc-top"><span class="pc-tier t-saga">사기급</span><span class="pc-sex f">♀</span></span><span class="pc-ribbon">상위 10인</span><span class="pc-foot"><b>다프네</b><small>식성회 사도 · 감사관 위장</small><em>성해 · 네임 테이커</em></span></button><button class="pcard featured" type="button" data-idx="4" data-gender="m" data-tier="saga" data-featured="1" aria-label="실라스 상태창 열기"><img src="https://pomf2.lain.la/f/ycwm3y3y.png" alt="실라스 — 어깨 위에서 안쪽으로 말리는 밤회색 숏" width="864" height="1152" loading="lazy" decoding="async" referrerpolicy="no-referrer"><span class="pc-top"><span class="pc-tier t-saga">사기급</span><span class="pc-sex m">♂</span></span><span class="pc-ribbon">상위 10인</span><span class="pc-foot"><b>실라스</b><small>3학년 · 성도 전당 밤당번</small><em>성궤 · 캐터스트로프</em></span></button><button class="pcard featured" type="button" data-idx="5" data-gender="f" data-tier="high" data-featured="1" aria-label="엘리자 상태창 열기"><img src="https://pomf2.lain.la/f/sd9yr1jh.png" alt="엘리자 — 허리 아래까지 흐르는 윤기 있는 흑발 롱 스트레이트" width="864" height="1152" loading="lazy" decoding="async" referrerpolicy="no-referrer"><span class="pc-top"><span class="pc-tier t-high">최상위</span><span class="pc-sex f">♀</span></span><span class="pc-ribbon">상위 10인</span><span class="pc-foot"><b>엘리자</b><small>3학년 · 부회장 · 관측부장</small><em>성궤 · 메트로놈</em></span></button><button class="pcard featured" type="button" data-idx="6" data-gender="f" data-tier="high" data-featured="1" aria-label="카르멘 상태창 열기"><img src="https://pomf2.lain.la/f/jtse89aa.png" alt="카르멘 — 허리까지 흔들리는 적발 하이포니" width="864" height="1152" loading="lazy" decoding="async" referrerpolicy="no-referrer"><span class="pc-top"><span class="pc-tier t-high">최상위</span><span class="pc-sex f">♀</span></span><span class="pc-ribbon">상위 10인</span><span class="pc-foot"><b>카르멘</b><small>3학년 · 대련부 주장</small><em>성궤 · 헤드 온</em></span></button><button class="pcard featured" type="button" data-idx="7" data-gender="m" data-tier="high" data-featured="1" aria-label="시릴 상태창 열기"><img src="https://pomf2.lain.la/f/g07ia200.png" alt="시릴 — 짧고 단정한 흑발 단발" width="864" height="1152" loading="lazy" decoding="async" referrerpolicy="no-referrer"><span class="pc-top"><span class="pc-tier t-high">최상위</span><span class="pc-sex m">♂</span></span><span class="pc-ribbon">상위 10인</span><span class="pc-foot"><b>시릴</b><small>3학년 · 학생회 총무</small><em>성궤 · 드래곤 스케일</em></span></button><button class="pcard featured" type="button" data-idx="8" data-gender="f" data-tier="high" data-featured="1" aria-label="리디아 상태창 열기"><img src="https://pomf2.lain.la/f/8xdoae9l.png" alt="리디아 — 턱선에 딱 맞는 짙은 보랏빛 히메컷" width="864" height="1152" loading="lazy" decoding="async" referrerpolicy="no-referrer"><span class="pc-top"><span class="pc-tier t-high">최상위</span><span class="pc-sex f">♀</span></span><span class="pc-ribbon">상위 10인</span><span class="pc-foot"><b>리디아</b><small>3학년 · 관측부 부부장</small><em>성궤 · 퍼스트 스팅</em></span></button><button class="pcard featured" type="button" data-idx="9" data-gender="m" data-tier="high" data-featured="1" aria-label="루시안 상태창 열기"><img src="https://pomf2.lain.la/f/ex606bfu.png" alt="루시안 — 허리까지 내려오는 흑발 장발(반묶음)" width="864" height="1152" loading="lazy" decoding="async" referrerpolicy="no-referrer"><span class="pc-top"><span class="pc-tier t-high">최상위</span><span class="pc-sex m">♂</span></span><span class="pc-ribbon">상위 10인</span><span class="pc-foot"><b>루시안</b><small>3학년 · 대련부 대표</small><em>성궤 · 로열 크라운</em></span></button>
+      <div class="grid-sep" id="gridSep">그 외 13인 — 최상위 3 · 중위 5 · 입문 5</div>
+<button class="pcard" type="button" data-idx="10" data-gender="f" data-tier="high" data-featured="0" aria-label="마벨 상태창 열기"><img src="https://pomf2.lain.la/f/1q34mpej.png" alt="마벨 — 등 중간까지 흐르는 앰버(골든 오렌지) 롱 스트레이트" width="864" height="1152" loading="lazy" decoding="async" referrerpolicy="no-referrer"><span class="pc-top"><span class="pc-tier t-high">최상위</span><span class="pc-sex f">♀</span></span><span class="pc-foot"><b>마벨</b><small>2학년 · 이론 수석</small><em>성운 · 여우</em></span></button><button class="pcard" type="button" data-idx="11" data-gender="m" data-tier="high" data-featured="0" aria-label="펠릭스 상태창 열기"><img src="https://pomf2.lain.la/f/attwtizs.png" alt="펠릭스 — 허리까지 내려오는 백은 장발(반묶음)" width="864" height="1152" loading="lazy" decoding="async" referrerpolicy="no-referrer"><span class="pc-top"><span class="pc-tier t-high">최상위</span><span class="pc-sex m">♂</span></span><span class="pc-foot"><b>펠릭스</b><small>2학년 · 성술대련부</small><em>성궤 · 페가수스</em></span></button><button class="pcard" type="button" data-idx="12" data-gender="m" data-tier="high" data-featured="0" aria-label="올리버 상태창 열기"><img src="https://pomf2.lain.la/f/ezyofwfo.png" alt="올리버 — 짧고 단정한 네이비 숏" width="864" height="1152" loading="lazy" decoding="async" referrerpolicy="no-referrer"><span class="pc-top"><span class="pc-tier t-high">최상위</span><span class="pc-sex m">♂</span></span><span class="pc-foot"><b>올리버</b><small>4학년 · 관측부 조교</small><em>성궤 · 북극성</em></span></button><button class="pcard" type="button" data-idx="13" data-gender="f" data-tier="mid" data-featured="0" aria-label="젬마 상태창 열기"><img src="https://pomf2.lain.la/f/5uqvyid6.png" alt="젬마 — 좌우로 높게 묶은 미드나잇 블루 트윈테일" width="864" height="1152" loading="lazy" decoding="async" referrerpolicy="no-referrer"><span class="pc-top"><span class="pc-tier t-mid">중위</span><span class="pc-sex f">♀</span></span><span class="pc-foot"><b>젬마</b><small>2학년 · 관측부</small><em>성운 · 쌍둥이</em></span></button><button class="pcard" type="button" data-idx="14" data-gender="f" data-tier="mid" data-featured="0" aria-label="오데트 상태창 열기"><img src="https://pomf2.lain.la/f/nnq84bts.png" alt="오데트 — 허리 아래까지 흐르는 아쿠아(청록) 장발" width="864" height="1152" loading="lazy" decoding="async" referrerpolicy="no-referrer"><span class="pc-top"><span class="pc-tier t-mid">중위</span><span class="pc-sex f">♀</span></span><span class="pc-foot"><b>오데트</b><small>4학년 · 관측부 조교</small><em>성운 · 물병</em></span></button><button class="pcard" type="button" data-idx="15" data-gender="f" data-tier="mid" data-featured="0" aria-label="수잔나 상태창 열기"><img src="https://pomf2.lain.la/f/vyidcd41.png" alt="수잔나 — 등 중간까지 내려오는 올리브 브라운 롱 웨이브" width="864" height="1152" loading="lazy" decoding="async" referrerpolicy="no-referrer"><span class="pc-top"><span class="pc-tier t-mid">중위</span><span class="pc-sex f">♀</span></span><span class="pc-foot"><b>수잔나</b><small>2학년 · 성광회</small><em>성운 · 황소</em></span></button><button class="pcard" type="button" data-idx="16" data-gender="f" data-tier="mid" data-featured="0" aria-label="비올렛 상태창 열기"><img src="https://pomf2.lain.la/f/1p3ctgwh.png" alt="비올렛 — 턱 아래에서 딱 끝나는 애쉬 실버 숏 보브" width="864" height="1152" loading="lazy" decoding="async" referrerpolicy="no-referrer"><span class="pc-top"><span class="pc-tier t-mid">중위</span><span class="pc-sex f">♀</span></span><span class="pc-foot"><b>비올렛</b><small>2학년 · 대천문관 사서</small><em>성운 · 뱀</em></span></button><button class="pcard" type="button" data-idx="17" data-gender="m" data-tier="mid" data-featured="0" aria-label="로빈 상태창 열기"><img src="https://pomf2.lain.la/f/zgxbklnf.png" alt="로빈 — 짧고 삐죽한 와인 브라운 숏" width="864" height="1152" loading="lazy" decoding="async" referrerpolicy="no-referrer"><span class="pc-top"><span class="pc-tier t-mid">중위</span><span class="pc-sex m">♂</span></span><span class="pc-foot"><b>로빈</b><small>2학년 · 성술대련부</small><em>성운 · 궁수</em></span></button><button class="pcard" type="button" data-idx="18" data-gender="f" data-tier="entry" data-featured="0" aria-label="노라 상태창 열기"><img src="https://pomf2.lain.la/f/0sr0kabj.png" alt="노라 — 귀 옆에서 딱 끝나는 스노우 화이트 숏 보브" width="864" height="1152" loading="lazy" decoding="async" referrerpolicy="no-referrer"><span class="pc-top"><span class="pc-tier t-entry">입문</span><span class="pc-sex f">♀</span></span><span class="pc-foot"><b>노라</b><small>1학년 · 신입 동기</small><em>성아 · 토끼</em></span></button><button class="pcard" type="button" data-idx="19" data-gender="f" data-tier="entry" data-featured="0" aria-label="테사 상태창 열기"><img src="https://pomf2.lain.la/f/kcw3meb9.png" alt="테사 — 어깨 아래까지 오는 카라멜 갈색 웨이브" width="864" height="1152" loading="lazy" decoding="async" referrerpolicy="no-referrer"><span class="pc-top"><span class="pc-tier t-entry">입문</span><span class="pc-sex f">♀</span></span><span class="pc-foot"><b>테사</b><small>1학년 · 신입 동기</small><em>성아 · 양</em></span></button><button class="pcard" type="button" data-idx="20" data-gender="f" data-tier="entry" data-featured="0" aria-label="나이아 상태창 열기"><img src="https://pomf2.lain.la/f/n5vcmhj5.png" alt="나이아 — 등 중간까지 흐르는 아이스 블루 롱 스트레이트" width="864" height="1152" loading="lazy" decoding="async" referrerpolicy="no-referrer"><span class="pc-top"><span class="pc-tier t-entry">입문</span><span class="pc-sex f">♀</span></span><span class="pc-foot"><b>나이아</b><small>2학년 · 교환학생</small><em>성아 · 물고기</em></span></button><button class="pcard" type="button" data-idx="21" data-gender="m" data-tier="entry" data-featured="0" aria-label="토비 상태창 열기"><img src="https://pomf2.lain.la/f/h0lrkes9.png" alt="토비 — 삐죽삐죽한 짙은 청록 숏" width="864" height="1152" loading="lazy" decoding="async" referrerpolicy="no-referrer"><span class="pc-top"><span class="pc-tier t-entry">입문</span><span class="pc-sex m">♂</span></span><span class="pc-foot"><b>토비</b><small>1학년 · 신입 동기</small><em>성아 · 독수리</em></span></button><button class="pcard" type="button" data-idx="22" data-gender="m" data-tier="entry" data-featured="0" aria-label="아셔 상태창 열기"><img src="https://pomf2.lain.la/f/xamp8t7j.png" alt="아셔 — 짧고 단단한 밤색 숏" width="864" height="1152" loading="lazy" decoding="async" referrerpolicy="no-referrer"><span class="pc-top"><span class="pc-tier t-entry">입문</span><span class="pc-sex m">♂</span></span><span class="pc-foot"><b>아셔</b><small>1학년 · 신입 동기</small><em>성아 · 염소</em></span></button>
+    </div>
+
+    <div class="grid-label" style="margin-top:40px"><h3>단독 표지 <em>5종</em></h3><p>표지 전용 일러스트 — 신시아 · 엘리자 · 카르멘 · 일레인 · 다프네</p></div>
+    <div class="cover-row"><figure class="cover-card"><img src="https://pomf2.lain.la/f/1giv0w1g.png" alt="단독 표지 — 신시아" width="864" height="1152" loading="lazy" decoding="async" referrerpolicy="no-referrer"><figcaption>단독 표지 · 신시아</figcaption></figure>
+<figure class="cover-card"><img src="https://pomf2.lain.la/f/w7832gp5.png" alt="단독 표지 — 엘리자" width="864" height="1152" loading="lazy" decoding="async" referrerpolicy="no-referrer"><figcaption>단독 표지 · 엘리자</figcaption></figure>
+<figure class="cover-card"><img src="https://pomf2.lain.la/f/684azeo7.png" alt="단독 표지 — 카르멘" width="864" height="1152" loading="lazy" decoding="async" referrerpolicy="no-referrer"><figcaption>단독 표지 · 카르멘</figcaption></figure>
+<figure class="cover-card"><img src="https://pomf2.lain.la/f/dxib503o.png" alt="단독 표지 — 일레인" width="864" height="1152" loading="lazy" decoding="async" referrerpolicy="no-referrer"><figcaption>단독 표지 · 일레인</figcaption></figure>
+<figure class="cover-card"><img src="https://pomf2.lain.la/f/lgqukysb.png" alt="단독 표지 — 다프네" width="864" height="1152" loading="lazy" decoding="async" referrerpolicy="no-referrer"><figcaption>단독 표지 · 다프네</figcaption></figure></div>
+  </div>
+  <div class="divider"></div>
+</section>
+
+<!-- ================= 최강자 ================= -->
+<section id="strongest">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="sec-kicker">THE STRONGEST · 04</p>
+      <h2>최강자 — <em>개념급 셋</em></h2>
+      <p class="sub">빛·시간·공간·오감·규칙 자체를 건드리는 세 사람. 성도 아카데미의 개념급은 <b>교무처장 레지나(세계 최강) · 관측학 강사 일레인(세계 2위) · 학생회장 신시아(학생 최강)</b>다. 그 아래에 식성회의 사기급 둘 — 다프네와 실라스가 어깨를 나눈다.</p>
+    </div>
+
+    <div class="strong-grid">
+      <article class="strong-card sc-concept">
+        <div class="sc-img">
+          <img src="https://pomf2.lain.la/f/vpzai6b1.png" alt="레지나" width="864" height="1152" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+          <span class="sc-rank r1">세계 최강</span>
+        </div>
+        <div class="sc-body">
+          <p class="sc-no">No.01 · REGINA</p>
+          <h3>레지나</h3>
+          <p class="sc-role">교무처장 · 성도식 주례 · 29세 · 식성회</p>
+          <p class="sc-grade">경지: <b>성해(星海)</b> · <b class="ab">페이크 스카이</b></p>
+          <p class="sc-one">“하늘은 원래 다시 그리는 거란다.”</p>
+          <p class="sc-ab">하늘에 그은 별자리가 아카데미 하늘 전체를 덮고, 올려다본 자 전원의 오감을 하나씩 지운다(별 하나 = 감각 하나). 오감 다섯을 다 지우면 그 사람은 세상에서 ‘없는 것’이 된다 — 누구의 기억·기록에서도 지워진다. 새로 그린 별자리가 그 사람이 보는 세상이 되고, 시간이 멈춰도 미리 그어 둔 하늘은 지워지지 않는다(일레인의 「제로 아워」가 통해도 이길 수 없는 이유). 같은 개념급인 신시아·일레인도 오감 하나씩은 지워진다. 약점: 눈을 감거나 하늘이 안 보이는 곳, 다른 별을 덧그리면 풀림. 대가: 지운 만큼 제 오감이 잠긴다. 필살 「페이크 스카이 — 네가 보는 하늘은, 내가 그린 하늘이다」.</p>
+          <button class="btn gold sm open-status" type="button" data-idx="0">상태창 열기 →</button>
+        </div>
+      </article>
+      <article class="strong-card sc-concept">
+        <div class="sc-img">
+          <img src="https://pomf2.lain.la/f/ehdc0i1i.png" alt="일레인" width="864" height="1152" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+          <span class="sc-rank r2">세계 2위</span>
+        </div>
+        <div class="sc-body">
+          <p class="sc-no">No.02 · ELAINE</p>
+          <h3>일레인</h3>
+          <p class="sc-role">관측학 강사 · 26세</p>
+          <p class="sc-grade">경지: <b>성해(星海)</b> · <b class="ab">제로 아워</b> <span>時計 · 시계</span></p>
+          <p class="sc-one">“어, 오늘 뭐 하기로 했죠?”</p>
+          <p class="sc-ab">도시 구간까지의 시간을 5초 정지한다 — 멈춘 그 안에서 그녀만 움직인다. 쿨타임 2초, 횟수 제한 없음, 대가 없음. ‘세상이 5초 멈춰 그녀가 혼자 걷는다.’ 필살 「정각(正刻) — 종이 울리면, 이 5초는 내 것이다」 — 정지 반경을 도시 구간 끝까지 넓힌다.</p>
+          <button class="btn gold sm open-status" type="button" data-idx="1">상태창 열기 →</button>
+        </div>
+      </article>
+      <article class="strong-card sc-concept">
+        <div class="sc-img">
+          <img src="https://pomf2.lain.la/f/lugzwg7r.png" alt="신시아" width="864" height="1152" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+          <span class="sc-rank r3">학생 최강</span>
+        </div>
+        <div class="sc-body">
+          <p class="sc-no">No.03 · CYNTHIA</p>
+          <h3>신시아</h3>
+          <p class="sc-role">3학년 · 학생회장 · 19세</p>
+          <p class="sc-grade">경지: <b>성궤(星軌)</b> · <b class="ab">이벤트 호라이즌</b> <span>天秤 · 천칭</span></p>
+          <p class="sc-one">“공평하게 갑시다.”</p>
+          <p class="sc-ab">수호성좌 「천칭」의 진짜 모습은 하늘에 뜬 블랙홀. ‘지평선’을 펼치면 도시 규모의 검은 권역이 열려 들어온 빛·열·공격·운명을 전부 삼켜 무게 0으로 만들고, 안에 든 성해·성궤 다수도 동시에 무게 0이 된다. 삼킨 것은 저울의 반대쪽 접시에 ‘무게’로 쌓여 그대로 되돌아온다 — 어떤 싸움도 그녀 앞에서 반반이 된다. 기술: 중력자·기점·지평선·특이점. 필살 「중력 붕괴 — 저울은 기울지 않는다」에 하늘의 별빛이 한 방향으로 쏠린다. 약점: 지평선은 빛을 먹어야 유지된다 — 하루 한 번, 최대 1분, 계산을 끊으면 풀린다. 대가: 그날 하루 시야가 흐려지고 주변 별빛이 잠깐 사라진다.</p>
+          <button class="btn gold sm open-status" type="button" data-idx="2">상태창 열기 →</button>
+        </div>
+      </article></div>
+
+    <div class="grid-label" style="margin-top:26px"><h3>그 아래 — <em>사기급 2인</em> (식성회)</h3><p>개념급 바로 아래 — 최상위 8인과 어깨를 나누는 빌런</p></div>
+    <div class="mini-strong-wrap"><button class="mini-strong open-status" type="button" data-idx="3"><img src="https://pomf2.lain.la/f/gej46fr7.png" alt="다프네" width="864" height="1152" loading="lazy" decoding="async" referrerpolicy="no-referrer"><span><em>사기급 · 식성회 사도</em><b>다프네</b><small>식성회 사도 · 감사관 위장</small><i>네임 테이커 — 별의 이름을 부르겠습니다.</i></span></button><button class="mini-strong open-status" type="button" data-idx="4"><img src="https://pomf2.lain.la/f/ycwm3y3y.png" alt="실라스" width="864" height="1152" loading="lazy" decoding="async" referrerpolicy="no-referrer"><span><em>사기급 · 식성회 첩자</em><b>실라스</b><small>3학년 · 성도 전당 밤당번</small><i>캐터스트로프 — …어, 왔어? 전당 불 다 꺼 줘서 고마워.</i></span></button></div>
+  </div>
+  <div class="divider"></div>
+</section>
+
+<!-- ================= 관계도 ================= -->
+<section id="relations">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="sec-kicker">RELATIONS · 05</p>
+      <h2>인물 관계도 — <em>스물세 개의 실</em></h2>
+      <p class="sub">궁합과 궁합 별자리, 동료와 스승과 제자, 라이벌과 식성회. 인물을 누르면 <b>그 사람과 이어진 줄만</b> 남는다. 빈 곳을 누르면 전체가 돌아온다.</p>
+    </div>
+    
+    <div class="rel-legend"><span><i style="background:#ff9cc0"></i>궁합·가까운 사이</span><span><i style="background:#9be6c2"></i>친구·동기</span><span><i style="background:#8fe3ff"></i>동료·스승·제자</span><span><i style="background:#b9a2ff"></i>라이벌·티격태격</span><span><i style="background:#ff7e8f"></i>식성회</span><span><i style="background:#ffd98a"></i>가족</span><span><i class="ring" style="border-color:#ffd98a"></i>개념급</span></div>
+    <div class="rel-scroll">
+      <svg class="rel-svg" viewBox="0 0 1000 700" role="img" aria-label="23인 인물 관계도">
+        <g class="edges"><path class="edge e-bond" data-a="신시아" data-b="엘리자" d="M715.6,115.0 Q680.4,265.6 906.3,294.0"/><path class="edge e-ally" data-a="신시아" data-b="일레인" d="M715.6,115.0 Q595.0,205.1 612.0,85.2"/><path class="edge e-ally" data-a="신시아" data-b="시릴" d="M715.6,115.0 Q675.9,308.6 891.0,442.1"/><path class="edge e-rival" data-a="신시아" data-b="카르멘" d="M715.6,115.0 Q682.6,287.3 914.0,368.8"/><path class="edge e-rival" data-a="신시아" data-b="루시안" d="M715.6,115.0 Q638.5,343.7 761.9,563.3"/><path class="edge e-ally" data-a="신시아" data-b="리디아" d="M715.6,115.0 Q660.9,327.9 839.0,508.6"/><path class="edge e-ally" data-a="신시아" data-b="펠릭스" d="M715.6,115.0 Q578.9,360.9 556.5,622.4"/><path class="edge e-ally" data-a="엘리자" data-b="리디아" d="M906.3,294.0 Q716.2,379.8 839.0,508.6"/><path class="edge e-rival" data-a="엘리자" data-b="카르멘" d="M906.3,294.0 Q737.9,339.2 914.0,368.8"/><path class="edge e-ally" data-a="엘리자" data-b="시릴" d="M906.3,294.0 Q731.2,360.5 891.0,442.1"/><path class="edge e-ally" data-a="엘리자" data-b="젬마" d="M906.3,294.0 Q569.9,406.9 334.7,602.2"/><path class="edge e-ally" data-a="엘리자" data-b="토비" d="M906.3,294.0 Q555.3,265.6 284.4,115.0"/><path class="edge e-ally" data-a="엘리자" data-b="테사" d="M906.3,294.0 Q511.0,297.1 131.5,223.5"/><path class="edge e-rival" data-a="카르멘" data-b="루시안" d="M914.0,368.8 Q696.0,417.3 761.9,563.3"/><path class="edge e-friend" data-a="카르멘" data-b="펠릭스" d="M914.0,368.8 Q636.5,434.4 556.5,622.4"/><path class="edge e-friend" data-a="리디아" data-b="마벨" d="M839.0,508.6 Q646.3,469.1 665.3,602.2"/><path class="edge e-ally" data-a="리디아" data-b="젬마" d="M839.0,508.6 Q550.4,469.1 334.7,602.2"/><path class="edge e-friend" data-a="마벨" data-b="시릴" d="M665.3,602.2 Q661.3,449.9 891.0,442.1"/><path class="edge e-friend" data-a="마벨" data-b="루시안" d="M665.3,602.2 Q623.9,485.0 761.9,563.3"/><path class="edge e-rival" data-a="마벨" data-b="로빈" d="M665.3,602.2 Q427.9,428.6 86.0,368.8"/><path class="edge e-friend" data-a="노라" data-b="테사" d="M93.7,294.0 Q275.3,297.1 131.5,223.5"/><path class="edge e-friend" data-a="노라" data-b="토비" d="M93.7,294.0 Q319.6,265.6 284.4,115.0"/><path class="edge e-friend" data-a="노라" data-b="아셔" d="M93.7,294.0 Q349.7,257.0 388.0,85.2"/><path class="edge e-friend" data-a="테사" data-b="토비" d="M131.5,223.5 Q330.6,245.2 284.4,115.0"/><path class="edge e-friend" data-a="테사" data-b="아셔" d="M131.5,223.5 Q360.7,236.5 388.0,85.2"/><path class="edge e-friend" data-a="토비" data-b="아셔" d="M284.4,115.0 Q405.0,205.1 388.0,85.2"/><path class="edge e-ally" data-a="노라" data-b="오데트" d="M93.7,294.0 Q306.2,395.6 238.1,563.3"/><path class="edge e-ally" data-a="노라" data-b="수잔나" d="M93.7,294.0 Q283.8,379.8 161.0,508.6"/><path class="edge e-ally" data-a="일레인" data-b="젬마" d="M612.0,85.2 Q484.5,346.4 334.7,602.2"/><path class="edge e-ally" data-a="일레인" data-b="올리버" d="M612.0,85.2 Q516.1,352.2 443.5,622.4"/><path class="edge e-ally" data-a="일레인" data-b="오데트" d="M612.0,85.2 Q456.5,335.1 238.1,563.3"/><path class="edge e-ally" data-a="일레인" data-b="레지나" d="M612.0,85.2 Q532.5,193.5 500.0,75.0"/><path class="edge e-family" data-a="젬마" data-b="오데트" d="M334.7,602.2 Q376.1,485.0 238.1,563.3"/><path class="edge e-ally" data-a="오데트" data-b="나이아" d="M238.1,563.3 Q336.1,357.4 196.7,162.3"/><path class="edge e-ally" data-a="오데트" data-b="올리버" d="M238.1,563.3 Q407.7,490.9 443.5,622.4"/><path class="edge e-ally" data-a="테사" data-b="오데트" d="M131.5,223.5 Q317.2,375.2 238.1,563.3"/><path class="edge e-friend" data-a="수잔나" data-b="비올렛" d="M161.0,508.6 Q288.3,422.7 109.0,442.1"/><path class="edge e-rival" data-a="수잔나" data-b="루시안" d="M161.0,508.6 Q477.6,457.9 761.9,563.3"/><path class="edge e-friend" data-a="수잔나" data-b="나이아" d="M161.0,508.6 Q313.7,341.6 196.7,162.3"/><path class="edge e-villain" data-a="수잔나" data-b="다프네" d="M161.0,508.6 Q489.6,341.6 803.3,162.3"/><path class="edge e-friend" data-a="나이아" data-b="토비" d="M196.7,162.3 Q349.5,227.4 284.4,115.0"/><path class="edge e-ally" data-a="나이아" data-b="올리버" d="M196.7,162.3 Q395.7,374.6 443.5,622.4"/><path class="edge e-ally" data-a="비올렛" data-b="올리버" d="M109.0,442.1 Q370.2,455.7 443.5,622.4"/><path class="edge e-villain" data-a="비올렛" data-b="다프네" d="M109.0,442.1 Q474.6,322.3 803.3,162.3"/><path class="edge e-friend" data-a="시릴" data-b="루시안" d="M891.0,442.1 Q689.4,438.6 761.9,563.3"/><path class="edge e-ally" data-a="루시안" data-b="로빈" d="M761.9,563.3 Q455.9,417.3 86.0,368.8"/><path class="edge e-friend" data-a="펠릭스" data-b="테사" d="M556.5,622.4 Q409.5,392.3 131.5,223.5"/><path class="edge e-rival" data-a="펠릭스" data-b="루시안" d="M556.5,622.4 Q592.3,490.9 761.9,563.3"/><path class="edge e-ally" data-a="로빈" data-b="토비" d="M86.0,368.8 Q317.4,287.3 284.4,115.0"/><path class="edge e-ally" data-a="토비" data-b="올리버" d="M284.4,115.0 Q421.1,360.9 443.5,622.4"/><path class="edge e-ally" data-a="아셔" data-b="올리버" d="M388.0,85.2 Q451.1,352.2 443.5,622.4"/><path class="edge e-villain" data-a="레지나" data-b="다프네" d="M500.0,75.0 Q588.0,215.8 803.3,162.3"/><path class="edge e-villain" data-a="레지나" data-b="실라스" d="M500.0,75.0 Q606.9,233.6 868.5,223.5"/><path class="edge e-villain" data-a="레지나" data-b="루시안" d="M500.0,75.0 Q576.0,332.1 761.9,563.3"/><path class="edge e-villain" data-a="실라스" data-b="다프네" d="M868.5,223.5 Q694.8,258.9 803.3,162.3"/><path class="edge e-villain" data-a="실라스" data-b="젬마" d="M868.5,223.5 Q558.9,386.5 334.7,602.2"/><path class="edge e-villain" data-a="실라스" data-b="토비" d="M868.5,223.5 Q544.3,245.2 284.4,115.0"/><path class="edge e-villain" data-a="실라스" data-b="테사" d="M868.5,223.5 Q500.0,276.6 131.5,223.5"/></g>
+        <g class="nodes"><g class="node n-concept" data-name="레지나" tabindex="0" role="button" aria-label="레지나 관계 보기"><circle cx="500.0" cy="75.0" r="30" fill="#3a2c12" stroke="#ffd98a" stroke-width="2.2"/><text x="500.0" y="79.0" text-anchor="middle" font-size="12.5" font-weight="700" fill="#f4f6ff">레지나</text></g><g class="node n-concept" data-name="일레인" tabindex="0" role="button" aria-label="일레인 관계 보기"><circle cx="612.0" cy="85.2" r="30" fill="#3a2c12" stroke="#ffd98a" stroke-width="2.2"/><text x="612.0" y="89.2" text-anchor="middle" font-size="12.5" font-weight="700" fill="#f4f6ff">일레인</text></g><g class="node n-concept" data-name="신시아" tabindex="0" role="button" aria-label="신시아 관계 보기"><circle cx="715.6" cy="115.0" r="30" fill="#3a2c12" stroke="#ffd98a" stroke-width="2.2"/><text x="715.6" y="119.0" text-anchor="middle" font-size="12.5" font-weight="700" fill="#f4f6ff">신시아</text></g><g class="node n-saga" data-name="다프네" tabindex="0" role="button" aria-label="다프네 관계 보기"><circle cx="803.3" cy="162.3" r="30" fill="#3a1626" stroke="#ff9cc0" stroke-width="2.2"/><text x="803.3" y="166.3" text-anchor="middle" font-size="12.5" font-weight="700" fill="#f4f6ff">다프네</text></g><g class="node n-saga" data-name="실라스" tabindex="0" role="button" aria-label="실라스 관계 보기"><circle cx="868.5" cy="223.5" r="30" fill="#3a1626" stroke="#ff9cc0" stroke-width="2.2"/><text x="868.5" y="227.5" text-anchor="middle" font-size="12.5" font-weight="700" fill="#f4f6ff">실라스</text></g><g class="node n-high" data-name="엘리자" tabindex="0" role="button" aria-label="엘리자 관계 보기"><circle cx="906.3" cy="294.0" r="30" fill="#0f2136" stroke="#8fe3ff" stroke-width="2.2"/><text x="906.3" y="298.0" text-anchor="middle" font-size="12.5" font-weight="700" fill="#f4f6ff">엘리자</text></g><g class="node n-high" data-name="카르멘" tabindex="0" role="button" aria-label="카르멘 관계 보기"><circle cx="914.0" cy="368.8" r="30" fill="#0f2136" stroke="#8fe3ff" stroke-width="2.2"/><text x="914.0" y="372.8" text-anchor="middle" font-size="12.5" font-weight="700" fill="#f4f6ff">카르멘</text></g><g class="node n-high" data-name="시릴" tabindex="0" role="button" aria-label="시릴 관계 보기"><circle cx="891.0" cy="442.1" r="30" fill="#0f2136" stroke="#8fe3ff" stroke-width="2.2"/><text x="891.0" y="446.1" text-anchor="middle" font-size="12.5" font-weight="700" fill="#f4f6ff">시릴</text></g><g class="node n-high" data-name="리디아" tabindex="0" role="button" aria-label="리디아 관계 보기"><circle cx="839.0" cy="508.6" r="30" fill="#0f2136" stroke="#8fe3ff" stroke-width="2.2"/><text x="839.0" y="512.6" text-anchor="middle" font-size="12.5" font-weight="700" fill="#f4f6ff">리디아</text></g><g class="node n-high" data-name="루시안" tabindex="0" role="button" aria-label="루시안 관계 보기"><circle cx="761.9" cy="563.3" r="30" fill="#0f2136" stroke="#8fe3ff" stroke-width="2.2"/><text x="761.9" y="567.3" text-anchor="middle" font-size="12.5" font-weight="700" fill="#f4f6ff">루시안</text></g><g class="node n-high" data-name="마벨" tabindex="0" role="button" aria-label="마벨 관계 보기"><circle cx="665.3" cy="602.2" r="30" fill="#0f2136" stroke="#8fe3ff" stroke-width="2.2"/><text x="665.3" y="606.2" text-anchor="middle" font-size="12.5" font-weight="700" fill="#f4f6ff">마벨</text></g><g class="node n-high" data-name="펠릭스" tabindex="0" role="button" aria-label="펠릭스 관계 보기"><circle cx="556.5" cy="622.4" r="30" fill="#0f2136" stroke="#8fe3ff" stroke-width="2.2"/><text x="556.5" y="626.4" text-anchor="middle" font-size="12.5" font-weight="700" fill="#f4f6ff">펠릭스</text></g><g class="node n-high" data-name="올리버" tabindex="0" role="button" aria-label="올리버 관계 보기"><circle cx="443.5" cy="622.4" r="30" fill="#0f2136" stroke="#8fe3ff" stroke-width="2.2"/><text x="443.5" y="626.4" text-anchor="middle" font-size="12.5" font-weight="700" fill="#f4f6ff">올리버</text></g><g class="node n-mid" data-name="젬마" tabindex="0" role="button" aria-label="젬마 관계 보기"><circle cx="334.7" cy="602.2" r="30" fill="#0f2a22" stroke="#9be6c2" stroke-width="2.2"/><text x="334.7" y="606.2" text-anchor="middle" font-size="12.5" font-weight="700" fill="#f4f6ff">젬마</text></g><g class="node n-mid" data-name="오데트" tabindex="0" role="button" aria-label="오데트 관계 보기"><circle cx="238.1" cy="563.3" r="30" fill="#0f2a22" stroke="#9be6c2" stroke-width="2.2"/><text x="238.1" y="567.3" text-anchor="middle" font-size="12.5" font-weight="700" fill="#f4f6ff">오데트</text></g><g class="node n-mid" data-name="수잔나" tabindex="0" role="button" aria-label="수잔나 관계 보기"><circle cx="161.0" cy="508.6" r="30" fill="#0f2a22" stroke="#9be6c2" stroke-width="2.2"/><text x="161.0" y="512.6" text-anchor="middle" font-size="12.5" font-weight="700" fill="#f4f6ff">수잔나</text></g><g class="node n-mid" data-name="비올렛" tabindex="0" role="button" aria-label="비올렛 관계 보기"><circle cx="109.0" cy="442.1" r="30" fill="#0f2a22" stroke="#9be6c2" stroke-width="2.2"/><text x="109.0" y="446.1" text-anchor="middle" font-size="12.5" font-weight="700" fill="#f4f6ff">비올렛</text></g><g class="node n-mid" data-name="로빈" tabindex="0" role="button" aria-label="로빈 관계 보기"><circle cx="86.0" cy="368.8" r="30" fill="#0f2a22" stroke="#9be6c2" stroke-width="2.2"/><text x="86.0" y="372.8" text-anchor="middle" font-size="12.5" font-weight="700" fill="#f4f6ff">로빈</text></g><g class="node n-entry" data-name="노라" tabindex="0" role="button" aria-label="노라 관계 보기"><circle cx="93.7" cy="294.0" r="30" fill="#161b2f" stroke="#9aa5c8" stroke-width="2.2"/><text x="93.7" y="298.0" text-anchor="middle" font-size="12.5" font-weight="700" fill="#f4f6ff">노라</text></g><g class="node n-entry" data-name="테사" tabindex="0" role="button" aria-label="테사 관계 보기"><circle cx="131.5" cy="223.5" r="30" fill="#161b2f" stroke="#9aa5c8" stroke-width="2.2"/><text x="131.5" y="227.5" text-anchor="middle" font-size="12.5" font-weight="700" fill="#f4f6ff">테사</text></g><g class="node n-entry" data-name="나이아" tabindex="0" role="button" aria-label="나이아 관계 보기"><circle cx="196.7" cy="162.3" r="30" fill="#161b2f" stroke="#9aa5c8" stroke-width="2.2"/><text x="196.7" y="166.3" text-anchor="middle" font-size="12.5" font-weight="700" fill="#f4f6ff">나이아</text></g><g class="node n-entry" data-name="토비" tabindex="0" role="button" aria-label="토비 관계 보기"><circle cx="284.4" cy="115.0" r="30" fill="#161b2f" stroke="#9aa5c8" stroke-width="2.2"/><text x="284.4" y="119.0" text-anchor="middle" font-size="12.5" font-weight="700" fill="#f4f6ff">토비</text></g><g class="node n-entry" data-name="아셔" tabindex="0" role="button" aria-label="아셔 관계 보기"><circle cx="388.0" cy="85.2" r="30" fill="#161b2f" stroke="#9aa5c8" stroke-width="2.2"/><text x="388.0" y="89.2" text-anchor="middle" font-size="12.5" font-weight="700" fill="#f4f6ff">아셔</text></g></g>
+      </svg>
+    </div>
+    <div class="rel-info" id="relInfo"><span>인물을 눌러 관계를 확인해 보세요.</span></div>
+    <p class="rel-hint">좌우로 밀어 전체를 볼 수 있습니다 · 관계는 작품 설정(characters.md)에 적힌 관계를 한눈에 보기 쉽게 옮긴 것입니다.</p>
+  </div>
+  <div class="divider"></div>
+</section>
+
+<!-- ================= DLC ================= -->
+<section id="dlc">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="sec-kicker">EXPANSION · DLC 2편</p>
+      <h2>확장편 <em>DLC 2편</em> — 이어지는 이야기</h2>
+      <p class="sub">본편 대화창에 <b>단축어를 그대로 입력</b>하면 확장편 모드로 넘어간다. 새 대화를 열 필요 없이 <b>기억·관계·호감도가 그대로 승계</b>된다. 아래 코드 배지의 복사 버튼을 눌러 바로 입력해 보자.</p>
+    </div>
+
+    <div class="dlc-banner">
+      <span class="db-tag">DLC · 확장편 2편 수록</span>
+      <p><b>「무성지대」 /무성지대</b> — 새 학기, 이번엔 당신이 선배 · <b>「관측자」 /관측자</b> — 빈 구멍이 커진 밤, 최종 보스 ‘관측자’와 사도 5인</p>
+    </div>
+
+    <div class="dlc-grid">
+        <article class="dlc-card" id="dlc-1">
+          <div class="dlc-poster">
+            <img src="https://pomf2.lain.la/f/w7832gp5.png" alt="확장편 1 「무성지대」 포스터 — 흑발 롱 스트레이트의 엘리자" width="864" height="1152" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+            <span class="dlc-badge">DLC · 확장편 1</span>
+          </div>
+          <div class="dlc-body">
+            <p class="dlc-kicker">EXPANSION 01</p>
+            <h3><span class="bracket">「</span>무성지대<span class="bracket">」</span> <small>— 하늘 너머의 전학생</small></h3>
+            <div class="code-row">
+              <span class="code-lbl">단축어</span>
+              <code class="big-code">/무성지대</code>
+              <button class="copy gold big" type="button" data-copy="/무성지대" aria-label="/무성지대 복사">복사</button>
+            </div>
+            <div class="dlc-desc"><p>새 학기가 시작된 성도 아카데미. 그런데 이번엔 전학생들이 이상하다 — 성술이 통하지 않는 ‘무성지대’에서 왔다는 전학생 6인, 전원 강자.</p>
+<p>본편에서 별을 못 보고 쫓기던 신입이 이번엔 선배가 된다. 밝은 학원 코미디와 로맨스로, 하늘 너머 ‘관측자’의 첫 시험을 그린다.</p>
+<p>본편 대화창에 그대로 입력하면 새 학기 첫날로 장면이 넘어가고, 기억·관계·호감도는 그대로 이어집니다.</p></div>
+            <h4 class="dlc-cast-title">새 등장인물 — 전학생 6인 (성해 3 · 성궤 3 · 전원 강자)</h4>
+            <ul class="dlc-cast"><li><div class="dc-head"><b>대장</b><span class="dc-meta">남 · 성해</span><span class="dc-ab">「등가」</span></div><p>상대 힘의 값을 먼저 청구한다 — 못 치르면 발동하지 않고, 치르면 되돌려 받는다(개념급급).</p></li>
+<li><div class="dc-head"><b>소녀</b><span class="dc-meta">여 · 성해</span><span class="dc-ab">「무성의 별 그리기」</span></div><p>하늘에 없는 별을 손끝으로 그려 하룻밤짜리 규칙을 만든다(개념급급).</p></li>
+<li><div class="dc-head"><b>사냥꾼</b><span class="dc-meta">남 · 성궤</span><span class="dc-ab">「그림자 사냥」</span></div><p>상대의 그림자를 밟으면 그 주인이 그림자에 묶인다.</p></li>
+<li><div class="dc-head"><b>소녀</b><span class="dc-meta">여 · 성궤</span><span class="dc-ab">「별 숨기기」</span></div><p>웃는 동안 그녀 주변의 성술을 감춘다 — 작은 무성일.</p></li>
+<li><div class="dc-head"><b>유랑자</b><span class="dc-meta">남 · 성해</span><span class="dc-ab">「길 지우기」</span></div><p>걸어간 길을 지워 추격자와 규칙의 ‘경로’를 끊는다.</p></li>
+<li><div class="dc-head"><b>‘학생’</b><span class="dc-meta">여 · 성궤</span><span class="dc-ab">「호흡」</span></div><p>숨을 참는 동안 아무도 그녀를 세지 못한다.</p></li></ul>
+          </div>
+        </article>
+
+        <article class="dlc-card" id="dlc-2">
+          <div class="dlc-poster">
+            <img src="https://pomf2.lain.la/f/lgqukysb.png" alt="확장편 2 「관측자」 포스터 — 밤자주 장발의 다프네, 붉은 유성" width="864" height="1152" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+            <span class="dlc-badge">DLC · 확장편 2</span>
+          </div>
+          <div class="dlc-body">
+            <p class="dlc-kicker">EXPANSION 02</p>
+            <h3><span class="bracket">「</span>관측자<span class="bracket">」</span> <small>— 하늘 너머의 빈 구멍</small></h3>
+            <div class="code-row">
+              <span class="code-lbl">단축어</span>
+              <code class="big-code">/관측자</code>
+              <button class="copy gold big" type="button" data-copy="/관측자" aria-label="/관측자 복사">복사</button>
+            </div>
+            <div class="dlc-desc"><p>본편의 진실을 여는 최종장. 하늘의 ‘번 없는 별’ 자리에 남은 빈 구멍이 커지는 밤, 하늘 너머에서 최종 보스 ‘관측자’와 사도 5인이 직접 내려온다.</p>
+<p>최종 보스 관측자의 능력 「절대 관측」 — 미래를 보는 게 아니라, 눈으로 지목해 본 대상은 그 순간부터 바뀌지 않는다(능력·운명·기록 고정). 조건: 직접 시선을 맞출 것. 약점: ‘번 없는 별’의 빈 구멍인 당신만은 관측 밖.</p>
+<p>본편 대화창에 그대로 입력하면 빈 구멍이 커진 밤으로 장면이 넘어갑니다. 시작 상태는 본편 엔딩에 따라 달라집니다.</p></div>
+            <h4 class="dlc-cast-title">최종 보스 ‘관측자’와 하늘 너머 사도 5인 (전원 성해↑)</h4>
+            <ul class="dlc-cast"><li><div class="dc-head"><b>관측자</b><span class="dc-meta">최종 보스 · 천좌급</span><span class="dc-ab">「절대 관측」</span></div><p>눈으로 지목해 본 대상을 그 순간부터 바뀌지 않는 ‘사실’로 굳힌다 — 관측 밖은 오직 빈 구멍뿐.</p></li>
+<li><div class="dc-head"><b>별을 세는 사도</b><span class="dc-meta">성해</span><span class="dc-ab">「계수」</span></div><p>하늘의 별을 세면 세어진 별이 하룻동안 빛을 잃는다(개념급급).</p></li>
+<li><div class="dc-head"><b>별을 지우는 사도</b><span class="dc-meta">성해</span><span class="dc-ab">「소거」</span></div><p>하늘의 별 하나를 지워 그 성술을 ‘태어나지 않은 것’으로 되돌린다.</p></li>
+<li><div class="dc-head"><b>별을 다시 그리는 사도</b><span class="dc-meta">성해</span><span class="dc-ab">「재서」</span></div><p>꺼진 별을 엉뚱한 자리에 다시 그려 규칙을 뒤섞는다.</p></li>
+<li><div class="dc-head"><b>이름을 지어 주는 사도</b><span class="dc-meta">성해</span><span class="dc-ab">「명명」</span></div><p>빈 이름을 불러 붙이면 그 대상이 새 이름대로의 규칙에 묶인다(개념급급).</p></li>
+<li><div class="dc-head"><b>관측자의 그림자</b><span class="dc-meta">성해</span><span class="dc-ab">「앞선 그림자」</span></div><p>그림자가 본체보다 한 수 먼저 움직여 상대의 다음 수를 가로챈다(개념급급).</p></li></ul>
+          </div>
+        </article></div>
+
+    <div class="panel" style="margin-top:16px">
+      <h3 class="blk"><span class="n goldbg">▶</span> 확장편 진행 방법</h3>
+      <ol class="howlist">
+        <li>본편 대화 중 <b>채팅창에 단축어를 입력한다</b> — <span class="gold-t">/무성지대</span> 또는 <span class="gold-t">/관측자</span>. 새 대화를 열지 않아도 된다.</li>
+        <li>장면이 넘어간다 — <b>무성지대</b>는 새 학기 첫날로, <b>관측자</b>는 빈 구멍이 커진 밤으로. 두 편은 한 번에 하나씩 진행하는 편이 좋다.</li>
+        <li>그동안 쌓은 <b>기억·관계·호감도는 그대로 이어진다.</b> 관측자 편의 시작 상태는 본편 엔딩에 따라 달라진다.</li>
+      </ol>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- ================= 마무리 ================= -->
+<footer id="outro">
+  <div class="foot-card">
+    <div class="fstar">✦ ✦ ✦</div>
+    <h2>별이 잘 보이는 밤 되세요</h2>
+    <p>「별을 못 보고 성도 아카데미에 입학했다」 — 작가 <b>별을 긷는 밤</b></p>
+    <p>마음에 드셨다면 <b>팔로우</b> 한 번 눌러 주세요 — 다음 별도 놓치지 않게요.<br>문의·제보는 댓글로.</p>
+    <a class="btn gold" href="https://crack.wrtn.ai/detail/6b2bd7daaef29841898e4e4b" target="_blank" rel="noopener">크랙에서 플레이하기 →</a>
+    <p class="foot-note">확장편 2편(DLC) 수록 · 전체 이용가 · 23인 캐릭터 · 단축어 11종<br>이 페이지의 이미지는 작품 공개용 일러스트입니다.</p>
+  </div>
+</footer>
+
+<!-- ================= 상태창 ================= -->
+<div class="sw" id="sw" role="dialog" aria-modal="true" aria-label="캐릭터 상태창">
+  <div class="sw-win">
+    <div class="sw-bar">
+      <span class="dots"><i></i><i></i><i></i></span>
+      <span class="sw-title">STATE WINDOW · 상태창</span>
+      <span class="sw-nav">
+        <button class="sw-ibtn" id="swPrev" type="button" aria-label="이전 인물">‹</button>
+        <button class="sw-ibtn" id="swNext" type="button" aria-label="다음 인물">›</button>
+        <button class="sw-ibtn" id="swClose" type="button" aria-label="닫기">✕</button>
+      </span>
+    </div>
+    <div class="sw-body" id="swBody"></div>
+  </div>
+</div>
+
+<audio id="bgm" loop preload="none" playsinline></audio>
+<button class="bgm-btn" id="bgmBtn" type="button" aria-pressed="false" aria-label="배경음악 켜기" hidden>
+  <span class="note" aria-hidden="true">♪</span><span class="eq" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span class="lbl">BGM</span>
+</button>
+
+<script>
+(function(){
+  var CHARS = [{"i": 0, "name": "레지나", "en": "REGINA", "sex": "♀ 여성", "tierLabel": "개념급 · 세계 최강", "tier": "concept", "featured": true, "role": "교무처장 · 성도식 주례 · 29세 · 식성회", "grade": "성해(星海)", "ability": "페이크 스카이", "sign": "", "abilityDesc": "하늘에 그은 별자리가 아카데미 하늘 전체를 덮고, 올려다본 자 전원의 오감을 하나씩 지운다(별 하나 = 감각 하나). 오감 다섯을 다 지우면 그 사람은 세상에서 ‘없는 것’이 된다 — 누구의 기억·기록에서도 지워진다. 새로 그린 별자리가 그 사람이 보는 세상이 되고, 시간이 멈춰도 미리 그어 둔 하늘은 지워지지 않는다(일레인의 「제로 아워」가 통해도 이길 수 없는 이유). 같은 개념급인 신시아·일레인도 오감 하나씩은 지워진다. 약점: 눈을 감거나 하늘이 안 보이는 곳, 다른 별을 덧그리면 풀림. 대가: 지운 만큼 제 오감이 잠긴다. 필살 「페이크 스카이 — 네가 보는 하늘은, 내가 그린 하늘이다」.", "personality": "다정한 교사 — “하늘은 원래 다시 그리는 거란다.” 식성회의 교내 상석. 성도식 명부 여백에 세상에서 지우고 싶은 감각을 적어 두고, 자기 이름이 적힌 지난 학기 명부는 찢어 버렸다. 새 학기 첫날에만 낡은 회색 로브를 입고 아무도 내려다보지 않는다.", "looks": "허리 아래까지 곧게 흐르는 짙은 자줏빛 흑발, 잿빛 눈, 창백한 피부, 172cm. 검은 교무처장 예복에 금빛 성도 휘장, 손에는 반쯤 접힌 성도식 명부와 은빛 별침.", "tone": "부드러운 해요체, 다정함 아래 반말이 살짝", "quote": "별은 원래 하늘에 있는 게 아니란다. …내가 그어 준 자리에, 네가 올려다본 만큼 있는 거지. 자, 하나 지웠어. 무엇이 안 보이니?", "oneLine": "하늘은 원래 다시 그리는 거란다.", "img": "https://pomf2.lain.la/f/vpzai6b1.png", "ev": null, "evAlt": null}, {"i": 1, "name": "일레인", "en": "ELAINE", "sex": "♀ 여성", "tierLabel": "개념급 · 세계 2위", "tier": "concept", "featured": true, "role": "관측학 강사 · 26세", "grade": "성해(星海)", "ability": "제로 아워", "sign": "時計 · 시계", "abilityDesc": "도시 구간까지의 시간을 5초 정지한다 — 멈춘 그 안에서 그녀만 움직인다. 쿨타임 2초, 횟수 제한 없음, 대가 없음. ‘세상이 5초 멈춰 그녀가 혼자 걷는다.’ 필살 「정각(正刻) — 종이 울리면, 이 5초는 내 것이다」 — 정지 반경을 도시 구간 끝까지 넓힌다.", "personality": "딱 봐도 어리버리한 선생님 — 교무실 책상에 서류가 산처럼 쌓여 있고, 학생에게 반말했다 쓰는 반성문이 열세 장. 자기 수업에 지각하고, 창고에서 매운 닭발을 몰래 먹는다. 300년 전 성도 역행의 기록을 읽은 마지막 사람이자, ‘번 없는 별’이 진짜 무엇인지 아는 유일한 교사.", "looks": "발등까지 오는 백금발 롱 스트레이트, 라일락빛 눈, 창백한 피부, 168cm. 검은 교사 예복에 은빛 별자리 휘장, 허리에는 멈춘 회중시계.", "tone": "어리버리한 해요체, 흥분하면 반말이 섞임", "quote": "정각은요, 한 번 울리면 도시 전체가 5초 동안 멈추는 거예요. …그러니까, 수업 시간에 늦으셨다고 벌점은 없는 걸로 하죠.", "oneLine": "어, 오늘 뭐 하기로 했죠?", "img": "https://pomf2.lain.la/f/ehdc0i1i.png", "ev": "https://pomf2.lain.la/f/d8t02v0d.png", "evAlt": "일레인 이벤트 컷"}, {"i": 2, "name": "신시아", "en": "CYNTHIA", "sex": "♀ 여성", "tierLabel": "개념급 · 학생 최강", "tier": "concept", "featured": true, "role": "3학년 · 학생회장 · 19세", "grade": "성궤(星軌)", "ability": "이벤트 호라이즌", "sign": "天秤 · 천칭", "abilityDesc": "수호성좌 「천칭」의 진짜 모습은 하늘에 뜬 블랙홀. ‘지평선’을 펼치면 도시 규모의 검은 권역이 열려 들어온 빛·열·공격·운명을 전부 삼켜 무게 0으로 만들고, 안에 든 성해·성궤 다수도 동시에 무게 0이 된다. 삼킨 것은 저울의 반대쪽 접시에 ‘무게’로 쌓여 그대로 되돌아온다 — 어떤 싸움도 그녀 앞에서 반반이 된다. 기술: 중력자·기점·지평선·특이점. 필살 「중력 붕괴 — 저울은 기울지 않는다」에 하늘의 별빛이 한 방향으로 쏠린다. 약점: 지평선은 빛을 먹어야 유지된다 — 하루 한 번, 최대 1분, 계산을 끊으면 풀린다. 대가: 그날 하루 시야가 흐려지고 주변 별빛이 잠깐 사라진다.", "personality": "완벽한 학생회장 — 말끝이 정확하고, 어떤 불평에도 “공평하게 갑시다”로 받아친다. 결정장애라 메뉴 고르기에 30분, 사소한 것도 동전 던지기로 정한다. 공포영화를 못 봐서 밤에 혼자 화장실을 못 가고, 마지막 음식 조각은 늘 반으로 잘라 건네준다. 교탁 서랍에 숨긴 사탕 주머니는 “교내 복지 기금”이라 한다.", "looks": "등 중간까지 물결치는 은발 롱웨이브, 보랏빛 도는 자안, 창백한 피부에 옅은 볼터치, 170cm. 검은 학생회 예복에 금장 단추, 흰 장갑, 허리에는 작은 황동 저울.", "tone": "단정하고 우아한 해요체", "quote": "학생회장 신시아입니다. ……잠깐만요, 동전. 앞이면 승낙, 뒤면… 아니, 다시 던지겠습니다.", "oneLine": "공평하게 갑시다.", "img": "https://pomf2.lain.la/f/lugzwg7r.png", "ev": "https://pomf2.lain.la/f/c870ss3b.png", "evAlt": "신시아 이벤트 컷"}, {"i": 3, "name": "다프네", "en": "DAPHNE", "sex": "♀ 여성", "tierLabel": "사기급 · 식성회 사도", "tier": "saga", "featured": true, "role": "식성회 사도 · 관성대 파견 감사관(위장) · 24세", "grade": "성해(星海)", "ability": "네임 테이커", "sign": "", "abilityDesc": "상대 별의 진짜 이름(진명)을 부르면 그 별의 힘을 빼앗는다. 진명을 여럿 외워 둔 만큼 하늘이 그 별들을 한꺼번에 끌어내려 전장 일대에 유성우로 떨어뜨린다. 약점: 진명을 알아야 통한다(관측부 성도 기록·성광회 세례명부·금서실에 흩어짐) / 아직 태어나지 않은 별에는 부를 이름이 없다 — 별 없는 당신에게는 통하지 않지만, 당신의 별이 성도식에서 응답해 진명이 드러나는 순간 표적이 된다. 대가: 이름을 오래 쓸수록 제 별자리가 흐려진다. 필살 「네임 테이커 — 별의 이름을 부른다」.", "personality": "경건한 순례자 — “별의 이름을 부르겠습니다. …당신의 별은, 무엇입니까?” 관성대 파견 감사관으로 위장해 아카데미에 들어왔다. 금서실의 ‘이름 없는 별자리 대장’에서 진명 쪽을 떼어 간 장본인. 별을 하나 떨어뜨린 날은 하루 종일 말이 없고, 제가 지운 이름을 가죽 수첩에 적어 밤마다 한 번씩 읽는다.", "looks": "허리 아래까지 물결치는 밤자주색 장발, 금빛이 섞인 은회색 눈, 창백한 피부, 171cm. 검은 순례자의 롱코트, 별 모양 철제 목걸이, 관성대 감사관 휘장.", "tone": "낮고 경건한 해요체", "quote": "이름을 부르면 별은 응답합니다. …그러니 제가 그 이름을 부르면, 그 별은 당신 대신 제게 대답하겠지요.", "oneLine": "별의 이름을 부르겠습니다.", "img": "https://pomf2.lain.la/f/gej46fr7.png", "ev": null, "evAlt": null}, {"i": 4, "name": "실라스", "en": "SILAS", "sex": "♂ 남성", "tierLabel": "사기급 · 식성회 첩자", "tier": "saga", "featured": true, "role": "3학년 · 성도 전당 밤당번 · 19세", "grade": "성궤(星軌)", "ability": "캐터스트로프", "sign": "", "abilityDesc": "‘나를 쫓는 자에게는, 세상이 등을 돌린다.’ 상대가 그를 인지하거나 쫓는 순간부터 그 자와 구역 일대에 재앙이 실제 사고로 일어난다 — 발이 미끄러지고, 계단이 무너지고, 천장 등불이 떨어지고, 건물이 붕괴한다. 쫓을수록·집요하게 매달릴수록 재앙은 커지고, 실라스는 손 하나 안 댄다. 필살 「캐터스트로프 — 나를 쫓는 동안, 네 발밑이 먼저 무너진다」. 약점: 쫓는 마음을 완전히 접고 그를 눈에 담지 않으면(지나치거나 우연히 마주치면) 재앙이 붙지 않는다. 대가: 쓸수록 제 별이 흐려진다.", "personality": "친절한 밤당번 선배 — “어, 왔어? 전당 불 다 꺼 줘서 고마워.” 3년째 아카데미에 숨어든 식성회 첩자로, 관측부의 별 기록과 꺼지는 별의 좌표를 모아 레지나에게 넘긴다. 웃을 때 눈이 안 웃는다고 혼자 생각하고, 재앙을 쓸수록 자기 별이 흐려져 요즘은 매일 아침 창밖의 별을 하나 센다.", "looks": "어깨 위에서 안쪽으로 말리는 밤회색 숏, 옅은 회녹색 눈, 창백한 피부, 178cm. 3학년 교복 위에 낡은 회색 목도리, 손에는 늘 밤당번 명부와 성냥갑.", "tone": "낮고 다정한 해요체", "quote": "저를 쫓지 마세요, 선배. …아, 아뇨. 쫓아도 되는데, 그 발밑이 먼저 무너질걸요?", "oneLine": "…어, 왔어? 전당 불 다 꺼 줘서 고마워.", "img": "https://pomf2.lain.la/f/ycwm3y3y.png", "ev": null, "evAlt": null}, {"i": 5, "name": "엘리자", "en": "ELIZA", "sex": "♀ 여성", "tierLabel": "최상위", "tier": "high", "featured": true, "role": "3학년 · 학생회 부회장 · 관측부장 · 19세", "grade": "성궤(星軌)", "ability": "메트로놈", "sign": "白鳥 · 백조", "abilityDesc": "노래로 ‘박자’를 강제한다. 그녀가 정한 박자에 공간의 모든 주기(심장 박동·빛·술식의 발동)가 맞춰진다 — 전장의 적 여럿의 술식은 박자에서 어긋나 한꺼번에 취소되고, 아군의 술식은 겹쳐 터진다. 약점: 그녀 자신도 박자를 놓을 수 없고, 귀를 막으면 풀린다. 필살 「백조의 마지막 합창」 — 이미 지나간 술식을 ‘앵콜’로 되돌려 상대에게 돌려보낸다.", "personality": "냉미녀 부회장 — “소리는 거짓말을 못 합니다”가 입버릇. 절대음감이지만 고음에서 목소리가 갈라지는 게 콤플렉스라 혼자 있을 때만 높은 노래를 연습한다. 고양이에게 자장가를 불러 주고, 새벽 2시 라면 야식을 못 참아 관측실 서랍에 컵라면이 다섯 개. 관측부가 별이 꺼지는 소리를 처음 들어 버렸다.", "looks": "허리 아래까지 흐르는 윤기 있는 흑발 롱 스트레이트, 차가운 청안, 창백한 피부, 168cm. 검은 학생회 예복에 금빛 리본·망토, 허리에는 작은 음차(音叉).", "tone": "차분·단정한 해요체", "quote": "관측부 목록에 ‘별이 꺼진 밤’이 일곱 번 적혀 있습니다. …당신은, 그 일곱 번째 밤에 왔죠.", "oneLine": "소리는 거짓말을 못 합니다.", "img": "https://pomf2.lain.la/f/sd9yr1jh.png", "ev": "https://pomf2.lain.la/f/6yablfcy.png", "evAlt": "엘리자 이벤트 컷"}, {"i": 6, "name": "카르멘", "en": "CARMEN", "sex": "♀ 여성", "tierLabel": "최상위", "tier": "high", "featured": true, "role": "3학년 · 성술대련부 주장 · 19세", "grade": "성궤(星軌)", "ability": "헤드 온", "sign": "獅子 · 사자", "abilityDesc": "정면 승부 — 그녀가 정면에서 마주 본 상대와의 승부는 ‘정면’으로만 난다. 도망치거나 등을 보이는 순간 그 공격·회피는 무효. 펼친 성역 안에서 다수 상대와도 정면 규칙이 유지된다. 약점: 규칙은 양쪽에 적용된다 — 그녀도 도망칠 수 없고 제3자의 뒤공격엔 무방비. 필살 「왕의 포효」 — 사자 한 마리의 무게를 실은 함성.", "personality": "호탕한 누님 — “사자 앞에서 도망치지 마.” 매운 음식을 못 먹어 신라면도 눈물이고, 벌레가 무서우면 큰 소리로 웃어 버린다. 지고 나면 기숙사 방에서 몰래 울고 다음 날 “어제 푹 잤다”고 한다. 후배들 머리카락을 자꾸 헝클어뜨린다.", "looks": "허리까지 흔들리는 적발 하이포니, 호박안, 밝고 건강한 피부, 171cm. 대련부 제복에 붉은 스카프, 손등에 작은 사자 문신.", "tone": "씩씩한 해요체·반말 섞임", "quote": "사자 앞에서 도망치지 마! …아, 떡볶이는 못 먹어. 그러니까 도망치는 게 아니야.", "oneLine": "사자 앞에서 도망치지 마.", "img": "https://pomf2.lain.la/f/jtse89aa.png", "ev": "https://pomf2.lain.la/f/y8shcfq4.png", "evAlt": "카르멘 이벤트 컷"}, {"i": 7, "name": "시릴", "en": "CYRIL", "sex": "♂ 남성", "tierLabel": "최상위", "tier": "high", "featured": true, "role": "3학년 · 학생회 총무 · 19세", "grade": "성궤(星軌)", "ability": "드래곤 스케일", "sign": "龍 · 용", "abilityDesc": "‘역린’ — 비늘 하나를 대가로 내면 개념급급 공격도 삼켜 ‘무효’로 만든다. 비늘은 하루 한 장씩 자라 최대 일곱 장, 하늘까지 닿는 규모. 다 쓰면 평범한 검사가 된다. 필살 「역린(逆鱗) — 손대는 순간, 그 불은 네 것이다」는 삼킨 공격을 그대로 되돌려 보낸다(비늘 세 장 소모).", "personality": "과묵한 총무 — “...기록해 두겠습니다.” 라면도 못 끓여 냄비를 태운 적이 있고, 고양이가 무릎에 오면 안고 일어나지 못한다. 누나에게 약하고, 웃기면 얼굴은 그대로인데 귀 끝이 빨개진다. 어릴 적 누나를 다치게 한 기억으로 비늘을 ‘방어’에만 쓴다.", "looks": "짧고 단정한 흑발 단발, 날카로운 청안, 칼 같은 눈매, 흰 피부, 184cm. 검은 학생회 예복에 흰 셔츠·검은 넥타이, 허리에는 은빛 단검.", "tone": "낮고 정중한 해요체", "quote": "제 비늘은 하루에 한 장씩 자랍니다. …한 장을 쓰면, 못 막는 게 세어집니다. 그러니 신입, 함부로 다치지 마십시오.", "oneLine": "…기록해 두겠습니다.", "img": "https://pomf2.lain.la/f/g07ia200.png", "ev": "https://pomf2.lain.la/f/cyq17ydd.png", "evAlt": "시릴 이벤트 컷"}, {"i": 8, "name": "리디아", "en": "LYDIA", "sex": "♀ 여성", "tierLabel": "최상위", "tier": "high", "featured": true, "role": "3학년 · 관측부 부부장 · 19세", "grade": "성궤(星軌)", "ability": "퍼스트 스팅", "sign": "蠍 · 전갈", "abilityDesc": "‘가장 가까운 자를 먼저 찌른다’ — 그녀가 ‘가깝다’고 정한 상대는 인과를 건너 어디에 있든 먼저 찔린다. 마음을 연 상대에겐 독이 옮겨 붙어 그가 다칠수록 그녀는 강해지고(그가 아프면 그녀도 아프다), 독은 그가 아끼는 주변으로 번진다. 약점: 독은 하루 3번, 손끝이 닿아야. 필살 「독침의 끝 — 한 번 찌르면 반드시 꽂힌다」.", "personality": "도도한 부부장 — “관측은 조용히. 시끄러우면 별이 숨습니다.” 귀여운 것과 3층 매점 단팥빵에 약하다(입가에 팥앙금을 묻은 채 “난 훔치지 않았어”). 눈물이 많아 별이 꺼진 밤 혼자 관측실 구석에서 울었고, 칭찬을 받으면 “그, 그런 말 하지 마” 하며 대답이 세 배 길어진다.", "looks": "턱선에 딱 맞는 짙은 보랏빛 히메컷, 핏빛 루비 적안, 창백한 피부, 158cm. 관측부 망토, 손톱 끝이 짙은 자주색.", "tone": "툭툭 던지는 해요체", "quote": "전갈의 독은 가까운 사람부터 찌르는 거야. …그러니까 너, 너무 가까이 오지 마.", "oneLine": "관측은 조용히. 시끄러우면 별이 숨습니다.", "img": "https://pomf2.lain.la/f/8xdoae9l.png", "ev": "https://pomf2.lain.la/f/2labxfzl.png", "evAlt": "리디아 이벤트 컷"}, {"i": 9, "name": "루시안", "en": "LUCIAN", "sex": "♂ 남성", "tierLabel": "최상위", "tier": "high", "featured": true, "role": "3학년 · 성술대련부 대표 · 19세", "grade": "성궤(星軌)", "ability": "로열 크라운", "sign": "南冠 · 남쪽 왕관", "abilityDesc": "빛의 왕관을 쓴 동안 그는 ‘왕’ — 왕을 향한 공격은 물론 그 진영을 향한 공격까지 ‘신하’의 예로 물러난다(전장 단위). 약점: 왕관이 기울면(상대가 더 큰 ‘왕’을 선언하거나 왕관에 흠이 가면) 권위가 사라진다. 하루 3번. 필살 「왕관 찬 자의 특권」 — 왕관이 반짝이는 동안 상대의 술식 하나를 ‘불경’으로 무효화한다.", "personality": "오만한 대련부 대표 — “왕관을 만질 생각은 마라.” 패배를 못 견뎌 지면 3일 동안 말이 없고, 초록 채소를 전부 빼는 편식가. 강아지가 보이면 “...짐승은 귀엽군” 하며 앉는다. 사람에게 별명을 붙여, 신입은 “미측정”이라 부른다.", "looks": "허리까지 내려오는 흑발 장발(반묶음), 금안, 흰 피부, 187cm. 대련부 예복에 흰 망토, 머리에 작은 금빛 왕관(평소에는 핀으로 숨김).", "tone": "거만한 해요체·하오체 섞임", "quote": "왕관을 쓴 동안은 왕이다. …그러니 왕관이 기울면, 나는 그냥 루시안이지. 너는 어느 쪽이 좋나?", "oneLine": "왕관을 만질 생각은 마라.", "img": "https://pomf2.lain.la/f/ex606bfu.png", "ev": "https://pomf2.lain.la/f/iigz2u7k.png", "evAlt": "루시안 이벤트 컷"}, {"i": 10, "name": "마벨", "en": "MABEL", "sex": "♀ 여성", "tierLabel": "최상위", "tier": "high", "featured": false, "role": "2학년 · 성술이론 수석 · 18세", "grade": "성운(星雲)", "ability": "여우", "sign": "狐", "abilityDesc": "거짓을 말할수록 환영이 늘고, 환영 하나당 적의 명중이 반으로 떨어진다(확률). 그녀가 진심을 말하는 순간 환영이 전부 무너진다. 필살 「백호의 속임수」 — 환영이 실체처럼 화상을 입힌다. 맞은 줄 알았는데 맞았고, 피한 줄 알았는데 피하지 못했다.", "personality": "장난꾸러기 이론 수석 — “규칙 해석은 내가 이 분야 제일이야.” 추리소설 덕후라 범인을 다 맞히고 작가에게 편지를 쓴다. 돈을 잘 잃어버리고(사기꾼에게 세 번 속고도 네 번째에 속을 뻔), 웃음소리는 ‘후후’, 진심을 말하면 재채기를 한다.", "looks": "등 중간까지 흐르는 앰버(골든 오렌지) 롱 스트레이트, 금안, 창백한 피부, 163cm. 교복 리본을 두 개 달고, 주머니에는 추리소설과 동전 몇 닢.", "tone": "빠르고 재빠른 해요체", "quote": "여우의 환영은 거짓말할수록 늘어나. …그래서, 나 지금 진심을 말하면 꽤 약해지는 거야. 알겠어?", "oneLine": "규칙 해석은 내가 이 분야 제일이야.", "img": "https://pomf2.lain.la/f/1q34mpej.png", "ev": "https://pomf2.lain.la/f/os7umsvb.png", "evAlt": "마벨 이벤트 컷"}, {"i": 11, "name": "펠릭스", "en": "FELIX", "sex": "♂ 남성", "tierLabel": "최상위", "tier": "high", "featured": false, "role": "2학년 · 성술대련부 · 18세", "grade": "성궤(星軌)", "ability": "페가수스", "sign": "Pegasus", "abilityDesc": "‘날 수 있는 곳’을 정한다 — 하늘·중력·공간의 한계를 무시하고 그곳을 ‘길’로 만든다. 약점: 하루 한 곳만 정할 수 있고, 안장(매개)을 잃으면 못 탄다. 필살 「천마의 질주」 — 하늘에 길을 그리고 그 위를 달려 순식간에 거리를 지운다.", "personality": "자유분방한 바람둥이로 보이지만 여자 앞에서는 말을 더듬는다 — “저, 저기… 날씨가, 좋네요.” 밤마다 몰래 하늘을 날다 금방(禁房)에 걸려 신시아에게 혼났고, 창가의 참새에게 이름을 붙였다. 언젠가 날지 못하게 될까 봐 두려워한다.", "looks": "허리까지 내려오는 백은 장발(반묶음), 에메랄드빛 눈, 흰 피부, 186cm. 흰 망토, 말발굽 모양 휘장, 허리에는 가벼운 장검.", "tone": "가볍고 발랄한 해요체", "quote": "페가수스는 하늘에 길을 그려. …근데 말이야, 나는 여자 앞에서는 말을 잘 못 해. 지금도 좀 떨리는데.", "oneLine": "하늘은 넓어. 너도 좀 날아 볼래?", "img": "https://pomf2.lain.la/f/attwtizs.png", "ev": "https://pomf2.lain.la/f/9usiczd9.png", "evAlt": "펠릭스 이벤트 컷"}, {"i": 12, "name": "올리버", "en": "OLIVER", "sex": "♂ 남성", "tierLabel": "최상위", "tier": "high", "featured": false, "role": "4학년 · 관측부 조교 · 22세", "grade": "성궤(星軌)", "ability": "북극성", "sign": "北極", "abilityDesc": "길잡이 — 그가 가리킨 곳은 반드시 존재한다(길이 열린다). 약점: 그가 확신하지 못한 곳은 길도 없다.", "personality": "느긋한 조교 — “길을 잃으면 나를 찾아. 별이 아니라 내가 길이야.” 밤 산책하다 길을 묻는 학생이 있으면 30분을 설명하고, 여행자 지도·별자리 지도·맛집 지도까지 모은다. 관성대 최고 관측직 제안을 마다하고 별이 꺼지는 밤의 학생들 곁에 남았다.", "looks": "짧고 단정한 네이비 숏, 회안, 흰 피부, 183cm. 4학년 먹색 리본, 조교 완장, 허리에는 지도 통과 별자리 나침반.", "tone": "느긋하고 정중한 해요체", "quote": "북극성은 제자리에 있어야 길이 돼요. …그러니까 선배, 길을 잃으면 저를 찾으세요. 제가 틀리지 않을 테니까.", "oneLine": "길을 잃으면 나를 찾아. 별이 아니라 내가 길이야.", "img": "https://pomf2.lain.la/f/ezyofwfo.png", "ev": "https://pomf2.lain.la/f/w1ilk0nw.png", "evAlt": "올리버 이벤트 컷"}, {"i": 13, "name": "젬마", "en": "GEMMA", "sex": "♀ 여성", "tierLabel": "중위", "tier": "mid", "featured": false, "role": "2학년 · 관측부 · 18세", "grade": "성운(星雲)", "ability": "쌍둥이", "sign": "雙子", "abilityDesc": "분신 ‘쌍성’이 전장에 둘 이상으로 늘어나고, 상처를 반씩 나눠 다친 곳이 통째로 반으로 사라진다. 하나가 쓰러져도 둘 중 하나가 남아 있으면 둘 다 산다. 대신 둘의 호흡이 어긋나면 둘 다 약해진다. 필살 「둘의 같은 숨」 — 본체와 분신이 같은 자리에 겹쳐 같은 술식을 두 번 동시에 터뜨린다.", "personality": "또박또박한 관측부원 — “쌍성은 두 명이 아니라 한 명의 두 몸입니다.” 분신과 늘 티격태격하고(“너 또 먼저 먹었지?”), 분신을 초콜릿 반으로 달랜다. 최근 분신이 조금씩 흐려지고 있다 — 별이 꺼지는 현상이 시작되면서.", "looks": "좌우로 높게 묶은 미드나잇 블루 트윈테일, 하늘빛 눈, 창백한 피부, 160cm. 관측부 망토에 별자리 핀 두 개.", "tone": "또박또박한 해요체", "quote": "쌍둥이의 규칙은요, 하나만 남아도 둘 다 사는 거예요. 대신 호흡이 틀리면 둘 다 망해요. …지금 둘 다 망할 뻔했어요.", "oneLine": "쌍성은 두 명이 아니라 한 명의 두 몸입니다.", "img": "https://pomf2.lain.la/f/5uqvyid6.png", "ev": "https://pomf2.lain.la/f/bcooyeim.png", "evAlt": "젬마 이벤트 컷"}, {"i": 14, "name": "오데트", "en": "ODETTE", "sex": "♀ 여성", "tierLabel": "중위", "tier": "mid", "featured": false, "role": "4학년 · 관측부 조교 · 22세", "grade": "성운(星雲)", "ability": "물병", "sign": "水瓶", "abilityDesc": "‘담는다’ — 물길로 담는 규모가 강·광장 크기. 물병에 담은 것은 쏟기 전까지 새지 않는다 — 남의 상처를 담아 옮기고, 떨어진 두 곳의 ‘거리’를 물길로 담아 잇는다. 약점: 물병을 깨뜨리면 담아 둔 것이 전부 제자리로 돌아간다. 필살 「만류 — 모든 강이 한 곳으로」.", "personality": "나른한 선배 — “어, 왔어? 차 마실래?” 책을 얼굴에 얹고 자다가 4학년이 됐고, 고양이에게만 다정하다. 보리차를 좋아하고 커피는 “쓴 물”이라 안 마신다. 남의 상처를 자기 물병에 담아 오면서 정작 자기 상처는 말하지 못해 졸업을 미루고 있다.", "looks": "허리 아래까지 흐르는 아쿠아(청록) 장발, 옅은 물결, 은안, 창백한 피부, 166cm. 4학년 먹색 리본, 조교 완장, 목에 작은 유리 물병.", "tone": "느긋한 해요체·반말 섞임", "quote": "물은 다 잇는 거야. 강이 바다를 잇고, 바다가 하늘을 잇고… 그러니까 너도, 뭐든 잇고 싶으면 나한테 와.", "oneLine": "어, 왔어? 차 마실래?", "img": "https://pomf2.lain.la/f/nnq84bts.png", "ev": "https://pomf2.lain.la/f/mvnnxi6o.png", "evAlt": "오데트 이벤트 컷"}, {"i": 15, "name": "수잔나", "en": "SUSANNA", "sex": "♀ 여성", "tierLabel": "중위", "tier": "mid", "featured": false, "role": "2학년 · 성광회 · 18세", "grade": "성운(星雲)", "ability": "황소", "sign": "黃牛", "abilityDesc": "고정 — 밟은 자리를 중심으로 광장 구역째 공간을 고정한다. 그 안의 누구도 밀려나지 않는다(그녀가 밀릴 뿐).", "personality": "느긋한 성직자 — “별이 원하시는 대로.” 고기라면 특히 좋아하고, “제자리에 서 있는 게 제 성술이에요”라며 움직이기 싫어한다. 단잠이 취미라 설교 중에 졸았다가 혼났고, 성직자인데도 벌레를 보면 금식 기도를 한다. 성도식이 가리킨 자리가 아카데미를 붙잡는 ‘지하의 못’이라, 그녀가 자리를 뜨면 아카데미가 기울어진다.", "looks": "등 중간까지 내려오는 올리브 브라운 롱 웨이브, 금녹색 눈, 창백한 피부, 165cm. 교복 위에 성광회 흰 망토, 목에 별 모양 성표.", "tone": "느릿느릿한 해요체", "quote": "황소는 밟은 자리를 고정해요. …그러니까 저를 밀지 마세요, 제가 아니라 세상이 밀려요.", "oneLine": "별이 원하시는 대로.", "img": "https://pomf2.lain.la/f/vyidcd41.png", "ev": "https://pomf2.lain.la/f/dlmc8jqd.png", "evAlt": "수잔나 이벤트 컷"}, {"i": 16, "name": "비올렛", "en": "VIOLET", "sex": "♀ 여성", "tierLabel": "중위", "tier": "mid", "featured": false, "role": "2학년 · 대천문관 사서 · 18세", "grade": "성운(星雲)", "ability": "뱀", "sign": "蛇", "abilityDesc": "탈피 — 한 번 탈피하면 상처뿐 아니라 ‘걸린 규칙·저주’까지 한 겹 벗어 던진다. 대신 탈피할 때마다 이전의 기억도 한 겹 벗겨진다.", "personality": "무표정한 사서 — “...조용히 하세요. 별이 자고 있습니다.” 애완뱀 ‘실뱀’을 아끼고, 주변 온도가 2도쯤 낮아 옆에 있으면 사람들이 “추워” 한다. 사서 데스크에 엎드려 자다가 혼난다. 이미 세 번 탈피해 세 번의 자신을 잊었다 — 네 번째에 누군가를 잊을까 봐.", "looks": "턱 아래에서 딱 끝나는 애쉬 실버 숏 보브, 자주색 눈, 창백한 피부, 162cm. 사서 앞치마, 어깨에 작은 뱀 ‘실뱀’.", "tone": "단조로운 해요체", "quote": "탈피는 한 번에 한 겹이에요. …그런데 저는 벌써 세 번을 벗었어요. 네 번째에, 선배를 잊으면 어떡하죠?", "oneLine": "…조용히 하세요. 별이 자고 있습니다.", "img": "https://pomf2.lain.la/f/1p3ctgwh.png", "ev": "https://pomf2.lain.la/f/s7rur5zs.png", "evAlt": "비올렛 이벤트 컷"}, {"i": 17, "name": "로빈", "en": "ROBIN", "sex": "♂ 남성", "tierLabel": "중위", "tier": "mid", "featured": false, "role": "2학년 · 성술대련부 · 18세", "grade": "성운(星雲)", "ability": "궁수", "sign": "弓手", "abilityDesc": "한 발의 화살이 하늘까지 닿아, ‘맞을 결과’를 먼저 정하고 쏘면 화살이 굽어서라도 어디에 있든 맞는다. 대가: 한 발 쏠 때마다 시력 한 줄, 그리고 패를 미리 선언해야 한다.", "personality": "계산적인 활잡이 — “패는 미리 선언하는 법이지.” 승부를 다 가위바위보로 정해서 매번 진다. 도시락을 늘 싸 오고, 길고양이에게 정보를 얻으려 한다(“냥씨, 어디로 갔소?”). 지면 패를 다시 계산하느라 밤을 새운다.", "looks": "짧고 삐죽한 와인 브라운 숏, 회녹색 눈, 흰 피부, 180cm. 대련부 예복, 등에 활과 화살통, 손목에 붓글씨 파편.", "tone": "차분하고 나른한 해요체", "quote": "화살은 반드시 맞아. 무엇에 맞을지는 내가 정하고. …그러니까 지금, 내 화살이 어디로 갈 것 같아?", "oneLine": "패는 미리 선언하는 법이지.", "img": "https://pomf2.lain.la/f/zgxbklnf.png", "ev": "https://pomf2.lain.la/f/sredvk50.png", "evAlt": "로빈 이벤트 컷"}, {"i": 18, "name": "노라", "en": "NORA", "sex": "♀ 여성", "tierLabel": "입문", "tier": "entry", "featured": false, "role": "1학년 · 신입 동기 · 18세", "grade": "성아(星芽)", "ability": "토끼", "sign": "兎", "abilityDesc": "‘한 번 뛰면 반드시 내린다’ — 떨어지는 모든 것(날아든 공격·유성·자신)의 착지점을 정한다. 착지점을 정하면 거리·장애물·중력을 무시하고 그곳에 내린다(지금은 3미터쯤). 약점: 발이 땅에 닿기 전에는 다음 착지점을 정할 수 없다.", "personality": "밝고 다급한 신입 — “저, 저 먼저 가 볼게요!” 겁이 많고 울보라 무서우면 먼저 뛰었다가 3초 뒤 “으아아!” 하고 돌아온다. 주머니에 당근 스틱을 넣고 다니고, 키가 작은 게 콤플렉스라 “보이는 시야가 다릅니다!” 한다. 도망치는 별이라 불리는 말을 가장 싫어한다.", "looks": "귀 옆에서 딱 끝나는 스노우 화이트 숏 보브, 로즈(분홍)빛 눈, 창백한 피부, 155cm. 1학년 교복에 은회색 리본.", "tone": "다급하고 밝은 해요체", "quote": "선배님, 저 토끼예요! 한 번 뛰면 반드시 내리니까, 아니, 내리기 때문에… 어디든 갈 수 있어요!", "oneLine": "저, 저 먼저 가 볼게요!", "img": "https://pomf2.lain.la/f/0sr0kabj.png", "ev": "https://pomf2.lain.la/f/tdbalim5.png", "evAlt": "노라 이벤트 컷"}, {"i": 19, "name": "테사", "en": "TESSA", "sex": "♀ 여성", "tierLabel": "입문", "tier": "entry", "featured": false, "role": "1학년 · 신입 동기 · 18세", "grade": "성아(星芽)", "ability": "양", "sign": "羊", "abilityDesc": "‘세는 만큼 잠든다’ — 셈으로 상대 술식의 횟수를 세면 그 횟수만큼을 ‘없었던 것’으로 지운다. 대가: 셀 때마다 그녀의 기억이 한 줄씩 빠진다.", "personality": "꾸벅꾸벅 졸다가 “안 잤어요!” 하고 깨는 동기. 베개를 학교에 들고 다니며 “이건 학용품이에요”라고 우긴다. 꿈 얘기를 좋아하고, 화나면 발로 구른다. 누군가를 재울 때마다 자기 옛날을 잊고 있어, 일부러 수업을 자는 게 아니다.", "looks": "어깨 아래까지 오는 카라멜 갈색 웨이브, 녹안, 창백한 피부, 159cm. 교복 위에 큰 베개를 들고 다닌다.", "tone": "몽글몽글한 해요체", "quote": "저는요, 숫자 세면 재워요. 대신 제 기억에서 하나씩 빠져요. …그래서 제일 기억하고 싶은 사람은, 세지 않을 거예요.", "oneLine": "안 잤어요!", "img": "https://pomf2.lain.la/f/kcw3meb9.png", "ev": "https://pomf2.lain.la/f/3xksdxd9.png", "evAlt": "테사 이벤트 컷"}, {"i": 20, "name": "나이아", "en": "NAIA", "sex": "♀ 여성", "tierLabel": "입문", "tier": "entry", "featured": false, "role": "2학년 · 교환학생 · 18세", "grade": "성아(星芽)", "ability": "물고기", "sign": "魚", "abilityDesc": "‘물고기는 헤엄쳐 건넌다’ — 남이 잊은 것·숨기고 있는 것을 헤엄쳐 건져 올린다. 물·벽·꿈처럼 ‘이어진 것’을 헤엄쳐 지나가며 출구를 찾는다. 지나간 자리의 기억은 물에 흘려 잃는다.", "personality": "어눌한 말투의 바다 건너 유학생 — “저는, 바다에서 왔습니다.” 말이 느리고 가끔 문장이 꼬인다. 물고기와 바다를 좋아해 어항을 보고 30분을 서 있고, 물을 엄청 마시며, 멍때리다 “...아, 뭐라고 하셨죠?” 한다. 고향의 기억이 거의 없다.", "looks": "등 중간까지 흐르는 아이스 블루 롱 스트레이트, 바다빛(틸) 눈, 창백한 피부, 161cm. 교복 위에 바다 무늬 숄, 목에 조개 목걸이.", "tone": "어눌하고 느린 해요체", "quote": "물고기는, 물뿐 아니라… 꿈도 헤엄칩니다. 제 꿈에는, 다 잊은 것이 있어요. …이상하죠?", "oneLine": "저는, 바다에서 왔습니다.", "img": "https://pomf2.lain.la/f/n5vcmhj5.png", "ev": "https://pomf2.lain.la/f/qzothbh6.png", "evAlt": "나이아 이벤트 컷"}, {"i": 21, "name": "토비", "en": "TOBY", "sex": "♂ 남성", "tierLabel": "입문", "tier": "entry", "featured": false, "role": "1학년 · 신입 동기 · 18세", "grade": "성아(星芽)", "ability": "독수리", "sign": "鷲", "abilityDesc": "‘본 것은 반드시 본 것이 된다’ — 상대가 감추고 싶은 것(약점·기억)을 강제로 끌어다 본다. 보는 것을 수백 겹 확대해 먼 곳·작은 것을 당겨 본다. 약점: 눈을 감으면 아무것도 못 본다.", "personality": "활기찬 겁쟁이 — “저, 저기 저거 보이세요? 보이죠? 저도 보여요!” 독수리 별인데 높은 곳을 무서워한다. 남의 과자를 몇 개 먹는지 다 세고, 과자를 부수면서 먹으며, 무서운 얘기에는 웃음으로 버틴다. 늘 먼 곳만 보느라 가까이 있는 사람의 표정을 놓친다.", "looks": "삐죽삐죽한 짙은 청록 숏, 호박안, 건강한 피부, 178cm. 1학년 교복, 목에 작은 망원경, 주머니에 과자.", "tone": "빠르고 들뜬 해요체", "quote": "독수리는 먼 걸 다 봐요! 근데… 높은 데는 무서워요. 그리고 당연히, 선배 표정은 가까이서 봐야 하잖아요.", "oneLine": "저, 저기 저거 보이세요? 보이죠? 저도 보여요!", "img": "https://pomf2.lain.la/f/h0lrkes9.png", "ev": "https://pomf2.lain.la/f/mdkfq8x5.png", "evAlt": "토비 이벤트 컷"}, {"i": 22, "name": "아셔", "en": "ASHER", "sex": "♂ 남성", "tierLabel": "입문", "tier": "entry", "featured": false, "role": "1학년 · 신입 동기 · 18세", "grade": "성아(星芽)", "ability": "염소", "sign": "山羊", "abilityDesc": "‘오를 수 있는 것은 무엇이든 오른다’ — 올라갈 곳을 정하면 그 면은 ‘오를 수 있는 것’이 된다. 하늘·서열 같은 보이지 않는 높이도 기어오른다. 약점: 발을 내딛을 면이 사라지면 그 자리에서 내려온다.", "personality": "말수 적은 산양 — “...높은 데는, 다 올라갈 수 있어.” 밤마다 뒷산 바위를 오르고, 승부욕이 엄청나다. 사탕보다 단단한 엿을 좋아한다. 뒷산 꼭대기 ‘별이 보이지 않는 곳’에서 별이 꺼지는 것을 처음 보았지만 아무에게도 말하지 않았다.", "looks": "짧고 단단한 밤색 숏, 짙은 보랏빛 눈, 흰 피부, 177cm. 1학년 교복, 턱에 작은 흉터, 손바닥에 굳은살.", "tone": "짧은 해요체·반말", "quote": "저는, 어떤 높이도 오를 수 있어요. …그런데 별이 안 보이는 데까지 오르니까, 별이 꺼지는 게 보였어요.", "oneLine": "…높은 데는, 다 올라갈 수 있어.", "img": "https://pomf2.lain.la/f/xamp8t7j.png", "ev": "https://pomf2.lain.la/f/s8ak6owp.png", "evAlt": "아셔 이벤트 컷"}];
+  var REL = [["신시아", "엘리자", "bond"], ["신시아", "일레인", "ally"], ["신시아", "시릴", "ally"], ["신시아", "카르멘", "rival"], ["신시아", "루시안", "rival"], ["신시아", "리디아", "ally"], ["신시아", "펠릭스", "ally"], ["엘리자", "리디아", "ally"], ["엘리자", "카르멘", "rival"], ["엘리자", "시릴", "ally"], ["엘리자", "젬마", "ally"], ["엘리자", "토비", "ally"], ["엘리자", "테사", "ally"], ["카르멘", "루시안", "rival"], ["카르멘", "펠릭스", "friend"], ["리디아", "마벨", "friend"], ["리디아", "젬마", "ally"], ["마벨", "시릴", "friend"], ["마벨", "루시안", "friend"], ["마벨", "로빈", "rival"], ["노라", "테사", "friend"], ["노라", "토비", "friend"], ["노라", "아셔", "friend"], ["테사", "토비", "friend"], ["테사", "아셔", "friend"], ["토비", "아셔", "friend"], ["노라", "오데트", "ally"], ["노라", "수잔나", "ally"], ["일레인", "젬마", "ally"], ["일레인", "올리버", "ally"], ["일레인", "오데트", "ally"], ["일레인", "레지나", "ally"], ["젬마", "오데트", "family"], ["오데트", "나이아", "ally"], ["오데트", "올리버", "ally"], ["테사", "오데트", "ally"], ["수잔나", "비올렛", "friend"], ["수잔나", "루시안", "rival"], ["수잔나", "나이아", "friend"], ["수잔나", "다프네", "villain"], ["나이아", "토비", "friend"], ["나이아", "올리버", "ally"], ["비올렛", "올리버", "ally"], ["비올렛", "다프네", "villain"], ["시릴", "루시안", "friend"], ["루시안", "로빈", "ally"], ["펠릭스", "테사", "friend"], ["펠릭스", "루시안", "rival"], ["로빈", "토비", "ally"], ["토비", "올리버", "ally"], ["아셔", "올리버", "ally"], ["레지나", "다프네", "villain"], ["레지나", "실라스", "villain"], ["레지나", "루시안", "villain"], ["실라스", "다프네", "villain"], ["실라스", "젬마", "villain"], ["실라스", "토비", "villain"], ["실라스", "테사", "villain"]];
+  var REL_INFO = {"레지나": {"idx": 0, "tierLabel": "개념급 · 세계 최강", "role": "교무처장 · 성도식 주례 · 29세"}, "일레인": {"idx": 1, "tierLabel": "개념급 · 세계 2위", "role": "관측학 강사 · 26세"}, "신시아": {"idx": 2, "tierLabel": "개념급 · 학생 최강", "role": "3학년 · 학생회장"}, "다프네": {"idx": 3, "tierLabel": "사기급 · 식성회 사도", "role": "식성회 사도 · 감사관 위장"}, "실라스": {"idx": 4, "tierLabel": "사기급 · 식성회 첩자", "role": "3학년 · 성도 전당 밤당번"}, "엘리자": {"idx": 5, "tierLabel": "최상위", "role": "3학년 · 부회장 · 관측부장"}, "카르멘": {"idx": 6, "tierLabel": "최상위", "role": "3학년 · 대련부 주장"}, "시릴": {"idx": 7, "tierLabel": "최상위", "role": "3학년 · 학생회 총무"}, "리디아": {"idx": 8, "tierLabel": "최상위", "role": "3학년 · 관측부 부부장"}, "루시안": {"idx": 9, "tierLabel": "최상위", "role": "3학년 · 대련부 대표"}, "마벨": {"idx": 10, "tierLabel": "최상위", "role": "2학년 · 이론 수석"}, "펠릭스": {"idx": 11, "tierLabel": "최상위", "role": "2학년 · 성술대련부"}, "올리버": {"idx": 12, "tierLabel": "최상위", "role": "4학년 · 관측부 조교"}, "젬마": {"idx": 13, "tierLabel": "중위", "role": "2학년 · 관측부"}, "오데트": {"idx": 14, "tierLabel": "중위", "role": "4학년 · 관측부 조교"}, "수잔나": {"idx": 15, "tierLabel": "중위", "role": "2학년 · 성광회"}, "비올렛": {"idx": 16, "tierLabel": "중위", "role": "2학년 · 대천문관 사서"}, "로빈": {"idx": 17, "tierLabel": "중위", "role": "2학년 · 성술대련부"}, "노라": {"idx": 18, "tierLabel": "입문", "role": "1학년 · 신입 동기"}, "테사": {"idx": 19, "tierLabel": "입문", "role": "1학년 · 신입 동기"}, "나이아": {"idx": 20, "tierLabel": "입문", "role": "2학년 · 교환학생"}, "토비": {"idx": 21, "tierLabel": "입문", "role": "1학년 · 신입 동기"}, "아셔": {"idx": 22, "tierLabel": "입문", "role": "1학년 · 신입 동기"}};
+
+  /* ---------- 배경음악 (BGM) ---------- */
+  var BGM_EXT = "https://pomf2.lain.la/f/neccmf6c.mp3";
+  var bgm = document.getElementById('bgm');
+  var bgmBtn = document.getElementById('bgmBtn');
+  var BGM_KEY = 'seongdo_bgm_on';
+  var BGM_VOL = 0.45;
+  var bgmOn = true;
+  try { bgmOn = localStorage.getItem(BGM_KEY) !== 'off'; } catch(e){}
+  var bgmFadeT = null;
+  function bgmSrcs() {
+    var arr = ['site_bgm.mp3'];
+    if (BGM_EXT) arr.push(BGM_EXT);
+    return arr;
+  }
+  function bgmFade(to, ms) {
+    ms = ms || 900;
+    clearInterval(bgmFadeT);
+    var from = bgm.volume, steps = 24, dt = ms / steps, i = 0;
+    bgmFadeT = setInterval(function(){
+      i++;
+      bgm.volume = Math.min(1, Math.max(0, from + (to - from) * (i / steps)));
+      if (i >= steps) clearInterval(bgmFadeT);
+    }, dt);
+  }
+  function bgmReflect() {
+    if (!bgmBtn) return;
+    bgmBtn.setAttribute('aria-pressed', bgmOn ? 'true' : 'false');
+    bgmBtn.setAttribute('aria-label', bgmOn ? '배경음악 끄기' : '배경음악 켜기');
+  }
+  function bgmStart() {
+    if (!bgm || !bgmBtn || bgmBtn.classList.contains('hide')) return;
+    if (!bgmOn || !bgm.paused) return;
+    if (!bgm.getAttribute('src')) bgm.src = bgmSrcs()[0];
+    bgm.volume = 0;
+    var pr = bgm.play();
+    if (pr && pr.then) pr.then(function(){ bgmFade(BGM_VOL); }, function(){});
+  }
+  function bgmStop() {
+    if (!bgm) return;
+    bgmFade(0, 400);
+    setTimeout(function(){ if (bgm.volume <= 0.001) bgm.pause(); }, 430);
+  }
+  (function initBgm(){
+    if (!bgm || !bgmBtn) return;
+    var list = bgmSrcs(), si = 0;
+    bgm.addEventListener('error', function(){
+      si++;
+      if (si < list.length) { bgm.src = list[si]; if (!bgm.paused) { var pp = bgm.play(); if (pp && pp.catch) pp.catch(function(){}); } }
+      else bgmBtn.classList.add('hide');
+    });
+    bgm.addEventListener('play', function(){ bgmBtn.classList.add('playing'); if (bgmOn) bgmFade(BGM_VOL); });
+    bgm.addEventListener('pause', function(){ bgmBtn.classList.remove('playing'); });
+    bgmBtn.hidden = false;
+    bgmReflect();
+    bgmBtn.addEventListener('click', function(e){
+      e.stopPropagation();
+      bgmOn = !bgmOn;
+      try { localStorage.setItem(BGM_KEY, bgmOn ? 'on' : 'off'); } catch(err){}
+      bgmReflect();
+      if (bgmOn) bgmStart(); else bgmStop();
+    });
+  })();
+  function startBgm() { bgmStart(); }
+  function bgmKick(e) {
+    if (e && e.target && e.target.closest && e.target.closest('#bgmBtn')) return;
+    bgmStart();
+    document.removeEventListener('pointerdown', bgmKick, true);
+    document.removeEventListener('keydown', bgmKick, true);
+  }
+  document.addEventListener('pointerdown', bgmKick, true);
+  document.addEventListener('keydown', bgmKick, true);
+
+  /* ---------- 별 배경 ---------- */
+  var stars = document.getElementById('stars');
+  if (stars) {
+    var n = window.innerWidth < 600 ? 55 : 100, frag = document.createDocumentFragment();
+    for (var i = 0; i < n; i++) {
+      var s = document.createElement('i');
+      var sz = (Math.random() * 2 + 0.6).toFixed(1);
+      s.style.left = (Math.random() * 100).toFixed(2) + '%';
+      s.style.top = (Math.random() * 100).toFixed(2) + '%';
+      s.style.width = sz + 'px'; s.style.height = sz + 'px';
+      s.style.animationDelay = (Math.random() * 4).toFixed(2) + 's';
+      s.style.animationDuration = (2.8 + Math.random() * 3.5).toFixed(2) + 's';
+      if (Math.random() > 0.82) s.style.background = '#ffe9b0';
+      frag.appendChild(s);
+    }
+    stars.appendChild(frag);
+  }
+
+  /* ---------- 교문 (gate) ---------- */
+  var gate = document.getElementById('gate');
+  var GATE_KEY = 'sd_gate_seen';
+  function closeGate(save) {
+    if (!gate || gate.classList.contains('gone')) return;
+    gate.classList.add('gone');
+    document.body.classList.remove('gate-open');
+    if (save) { try { sessionStorage.setItem(GATE_KEY, '1'); } catch(e){} }
+    setTimeout(function(){ if (gate && gate.parentNode) gate.parentNode.removeChild(gate); }, 800);
+  }
+  function openLetter() { if (gate) gate.classList.add('letter'); startBgm(); }
+  (function initGate(){
+    var seen = false;
+    try { seen = sessionStorage.getItem(GATE_KEY) === '1'; } catch(e){}
+    if (seen || location.hash) { closeGate(false); return; }
+    document.body.classList.add('gate-open');
+    document.getElementById('openGate').addEventListener('click', function(e){ e.stopPropagation(); openLetter(); });
+    document.getElementById('enterGate').addEventListener('click', function(e){ e.stopPropagation(); startBgm(); closeGate(true); });
+    document.getElementById('skipGate').addEventListener('click', function(e){ e.stopPropagation(); startBgm(); closeGate(true); });
+    gate.addEventListener('click', function(e){
+      if (e.target.closest('button')) return;
+      if (gate.classList.contains('letter')) { startBgm(); closeGate(true); } else { startBgm(); closeGate(true); }
+    });
+    document.addEventListener('keydown', function(e){
+      if (e.key === 'Escape') { startBgm(); closeGate(true); }
+      if (e.key === 'Enter' && gate.classList.contains('letter')) { startBgm(); closeGate(true); }
+    });
+  })();
+
+  /* ---------- 복사 ---------- */
+  function copyText(t, btn) {
+    function done(ok) {
+      if (!btn) return;
+      var old = btn.dataset.label || btn.textContent;
+      btn.dataset.label = old;
+      btn.textContent = ok ? '✓ 복사됨' : '복사 실패';
+      btn.classList.add('ok');
+      clearTimeout(btn._t);
+      btn._t = setTimeout(function(){ btn.textContent = old; btn.classList.remove('ok'); }, 1500);
+    }
+    function fallback() {
+      var ta = document.createElement('textarea');
+      ta.value = t; ta.setAttribute('readonly',''); ta.style.position = 'fixed'; ta.style.opacity = '0';
+      document.body.appendChild(ta); ta.select(); ta.setSelectionRange(0, t.length);
+      var ok = false; try { ok = document.execCommand('copy'); } catch(e){}
+      document.body.removeChild(ta); done(ok);
+    }
+    if (navigator.clipboard && window.isSecureContext) {
+      navigator.clipboard.writeText(t).then(function(){ done(true); }, fallback);
+    } else fallback();
+  }
+  document.addEventListener('click', function(e){
+    var b = e.target.closest('[data-copy]');
+    if (b) { e.preventDefault(); copyText(b.getAttribute('data-copy'), b); }
+  });
+
+  /* ---------- 상태창 ---------- */
+  var sw = document.getElementById('sw'), swBody = document.getElementById('swBody');
+  var cur = 0;
+  function esc(s){ return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;'); }
+  function renderSW(i) {
+    var c = CHARS[(i + CHARS.length) % CHARS.length]; cur = c.i;
+    var html = ''
+      + '<div class="sw-top">'
+      +   '<div class="sw-portrait"><img src="' + c.img + '" alt="' + esc(c.name) + '" width="864" height="1152" referrerpolicy="no-referrer"><span class="sw-tier t-' + c.tier + '">' + esc(c.tierLabel) + '</span></div>'
+      +   '<div class="sw-head">'
+      +     '<p class="sw-no">No.' + String((c.i + 1)).padStart(2, '0') + ' · ' + esc(c.en) + (c.featured ? ' · 상위 10인' : '') + '</p>'
+      +     '<div class="sw-name"><h3>' + esc(c.name) + '</h3></div>'
+      +     '<p class="sw-role">' + esc(c.role) + '</p>'
+      +     '<div class="sw-chips"><span class="sex-' + (c.sex.indexOf('♀') >= 0 ? 'f' : 'm') + '">' + esc(c.sex) + '</span><span>' + esc(c.tierLabel) + '</span></div>'
+      +     '<div class="sw-grade"><span class="lbl">경지</span> <b>' + esc(c.grade) + '</b> · <b class="ab">' + esc(c.ability) + '</b>' + (c.sign ? ' <span class="sign">' + esc(c.sign) + '</span>' : '') + '</div>'
+      +     '<p class="sw-one">“' + esc(c.oneLine) + '”</p>'
+      +   '</div>'
+      + '</div>'
+      + '<div class="sw-sec"><h4>능력 — ' + esc(c.ability) + '</h4><p>' + esc(c.abilityDesc) + '</p></div>'
+      + '<div class="sw-facts">'
+      +   '<div><h4>성격</h4><p>' + esc(c.personality) + '</p></div>'
+      +   '<div><h4>외모</h4><p>' + esc(c.looks) + '</p></div>'
+      +   '<div class="wide"><h4>말투</h4><p><span class="tone">' + esc(c.tone) + '</span><q>“' + esc(c.quote) + '”</q></p></div>'
+      + '</div>'
+      + (c.ev ? '<div class="sw-event"><h4>이벤트 컷</h4><figure><img src="' + c.ev + '" alt="' + esc(c.evAlt) + '" width="864" height="1152" loading="lazy" referrerpolicy="no-referrer"><figcaption>' + esc(c.name) + ' · 이벤트 컷</figcaption></figure></div>' : '')
+      + '<div class="sw-foot"><span>' + String(cur + 1) + ' / ' + CHARS.length + ' — ← → 키로 다른 인물</span><button type="button" data-swclose>닫기 ✕</button></div>';
+    swBody.innerHTML = html;
+    sw.querySelector('.sw-win').scrollTop = 0;
+  }
+  function openSW(i) {
+    renderSW(i);
+    sw.classList.add('open');
+    document.body.style.overflow = 'hidden';
+  }
+  function closeSW() {
+    sw.classList.remove('open');
+    document.body.style.overflow = '';
+  }
+  document.addEventListener('click', function(e){
+    var o = e.target.closest('[data-idx]');
+    if (o) { openSW(parseInt(o.dataset.idx, 10)); return; }
+    if (e.target.closest('[data-swclose]')) closeSW();
+    var co = e.target.closest('[data-open]');
+    if (co) { e.preventDefault(); var nm = co.getAttribute('data-open'); for (var k = 0; k < CHARS.length; k++) if (CHARS[k].name === nm) { openSW(k); break; } }
+  });
+  document.getElementById('swPrev').addEventListener('click', function(){ renderSW(cur - 1); });
+  document.getElementById('swNext').addEventListener('click', function(){ renderSW(cur + 1); });
+  document.getElementById('swClose').addEventListener('click', closeSW);
+  sw.addEventListener('click', function(e){ if (e.target === sw) closeSW(); });
+  document.addEventListener('keydown', function(e){
+    if (!sw.classList.contains('open')) return;
+    if (e.key === 'Escape') closeSW();
+    if (e.key === 'ArrowLeft') renderSW(cur - 1);
+    if (e.key === 'ArrowRight') renderSW(cur + 1);
+  });
+
+
+  /* ---------- 딥링크: ?char=이름 또는 #c-이름 → 상태창 열기 ---------- */
+  (function deepLink(){
+    var nm = '';
+    var m = location.search.match(/[?&]char=([^&]+)/);
+    if (m) { try { nm = decodeURIComponent(m[1]); } catch(e){ nm = m[1]; } }
+    if (!nm && location.hash.indexOf('#c-') === 0) { try { nm = decodeURIComponent(location.hash.slice(3)); } catch(e){ nm = location.hash.slice(3); } }
+    if (!nm) return;
+    for (var k = 0; k < CHARS.length; k++) {
+      if (CHARS[k].name === nm) { setTimeout(function(){ openSW(k); }, 420); break; }
+    }
+  })();
+
+  /* ---------- 학생 명부 필터 ---------- */
+  var state = { gender: 'all', tier: 'all' };
+  var pcards = Array.prototype.slice.call(document.querySelectorAll('.pcard'));
+  var gridSep = document.getElementById('gridSep');
+  var countEl = document.getElementById('fcount');
+  function applyFilter() {
+    var shown = 0;
+    pcards.forEach(function(c){
+      var g = c.dataset.gender, t = c.dataset.tier, feat = c.dataset.featured === '1';
+      var okG = state.gender === 'all' || g === state.gender;
+      var okT = state.tier === 'all' || t === state.tier || (state.tier === 'top10' && feat);
+      var ok = okG && okT;
+      c.classList.toggle('hidden', !ok);
+      if (ok) shown++;
+    });
+    if (gridSep) gridSep.style.display = (state.gender === 'all' && state.tier === 'all') ? '' : 'none';
+    if (countEl) countEl.innerHTML = '표시 <b>' + shown + '</b> / 23인';
+  }
+  document.querySelectorAll('.fbtn').forEach(function(b){
+    b.addEventListener('click', function(){
+      var f = b.dataset.f, v = b.dataset.v;
+      state[f] = v;
+      document.querySelectorAll('.fbtn[data-f="' + f + '"]').forEach(function(x){ x.classList.toggle('on', x === b); });
+      applyFilter();
+    });
+  });
+
+  /* ---------- 경지 단계 ---------- */
+  var stgBtns = Array.prototype.slice.call(document.querySelectorAll('.stg-btn'));
+  var stgPanels = Array.prototype.slice.call(document.querySelectorAll('.stg-panel'));
+  function setStage(key) {
+    stgBtns.forEach(function(b){ var on = b.dataset.stage === key; b.classList.toggle('on', on); b.setAttribute('aria-selected', on ? 'true' : 'false'); });
+    stgPanels.forEach(function(p){ p.hidden = (p.dataset.panel !== key); });
+  }
+  stgBtns.forEach(function(b){ b.addEventListener('click', function(){ setStage(b.dataset.stage); }); });
+  if (stgBtns.length) setStage(stgBtns[0].dataset.stage);
+
+  /* ---------- 관계도 ---------- */
+  var svg = document.querySelector('.rel-svg');
+  var relInfo = document.getElementById('relInfo');
+  if (svg) {
+    var edges = Array.prototype.slice.call(svg.querySelectorAll('.edge'));
+    var nodes = Array.prototype.slice.call(svg.querySelectorAll('.node'));
+    var adj = {};
+    CHARS.forEach(function(c){ adj[c.name] = []; });
+    REL.forEach(function(r){ adj[r[0]].push([r[1], r[2]]); adj[r[1]].push([r[0], r[2]]); });
+    function clearRel() {
+      svg.classList.remove('sel');
+      edges.forEach(function(e){ e.classList.remove('hl'); });
+      nodes.forEach(function(n){ n.classList.remove('hl', 'self'); });
+      relInfo.innerHTML = '<span>인물을 눌러 관계를 확인해 보세요.</span>';
+    }
+    function selectRel(name) {
+      svg.classList.add('sel');
+      var linked = {};
+      adj[name].forEach(function(p){ linked[p[0]] = 1; });
+      edges.forEach(function(e){
+        var on = e.dataset.a === name || e.dataset.b === name;
+        e.classList.toggle('hl', on);
+      });
+      nodes.forEach(function(n){
+        var nm = n.dataset.name;
+        n.classList.toggle('hl', !!linked[nm]);
+        n.classList.toggle('self', nm === name);
+      });
+      var info = REL_INFO[name] || {};
+      var chips = adj[name].map(function(p){
+        return '<span>' + esc(p[0]) + '<i style="color:var(--dim)">' + ({bond:'궁합', friend:'친구', ally:'동료', rival:'라이벌', villain:'식성회', family:'가족'}[p[1]] || '') + '</i></span>';
+      }).join('');
+      relInfo.innerHTML = '<b>' + esc(name) + '</b><span style="font-size:12px;color:var(--dim)">' + esc(info.role || '') + ' · ' + esc(info.tierLabel || '') + '</span>'
+        + '<div class="rels">' + (chips || '<span>이어진 줄이 없습니다</span>') + '</div>'
+        + '<button class="btn gold sm" type="button" data-idx="' + info.idx + '">상태창 열기 →</button>'
+        + '<button class="rel-clear" type="button" id="relClear">전체 보기</button>';
+      var rc = document.getElementById('relClear');
+      if (rc) rc.addEventListener('click', function(e){ e.stopPropagation(); clearRel(); });
+    }
+    nodes.forEach(function(n){
+      n.addEventListener('click', function(){ selectRel(n.dataset.name); });
+      n.addEventListener('keydown', function(e){ if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); selectRel(n.dataset.name); } });
+    });
+    svg.addEventListener('click', function(e){ if (!e.target.closest('.node')) clearRel(); });
+  }
+
+  /* ---------- 내비 활성 + 등장 애니메이션 ---------- */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.nav a'));
+  var targets = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  function setActive() {
+    var y = window.scrollY + 130, curI = -1;
+    targets.forEach(function(t, i){ if (t && t.offsetTop <= y) curI = i; });
+    navLinks.forEach(function(a, i){ a.classList.toggle('active', i === curI); });
+  }
+  window.addEventListener('scroll', setActive, { passive: true });
+  setActive();
+
+  if ('IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    var rv = Array.prototype.slice.call(document.querySelectorAll('main .panel, main .step, main .rule, main .act, main .strong-card, main .dlc-card, main .cult-card, main .cmd, .cover-card'));
+    rv.forEach(function(el){ el.classList.add('reveal'); });
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){ if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); } });
+    }, { rootMargin: '0px 0px -8% 0px', threshold: 0.04 });
+    rv.forEach(function(el){ io.observe(el); });
+  }
+})();
+</script>
+</body>
+</html>
